@@ -76341,5 +76341,187 @@
     "type": "repo",
     "repoUrl": "https://github.com/synapseorch-ai/synapse-ai",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1466445960",
+    "title": "apify-b2b-ecom-automation-kit",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "automation",
+      "b2b",
+      "b2b-lead-generation",
+      "ecommerce",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n",
+      "shopify",
+      "soc2",
+      "web-scraping"
+    ],
+    "description": "Zero-proxy 128MB Apify Actors for Shopify price/stock monitoring, SaaS SOC 2/AI subprocessor TPRM, and B2B lead enrichment — with ready-to-import n8n workflows & MCP config.",
+    "path": "n8n/wonderpick-apify-b2b-ecom-automation-kit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/wonderpick/apify-b2b-ecom-automation-kit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1437229722",
+    "title": "n8n-ai-prospecting-apollo",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "apollo",
+      "google-sheets",
+      "n8n",
+      "n8n-workflow",
+      "openai",
+      "pipedrive",
+      "slack",
+      "workflow-automation"
+    ],
+    "description": "n8n workflow: Researched, scored prospects with a draft email ready to approve, from one form.",
+    "path": "n8n/ramonaljr-n8n-ai-prospecting-apollo/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ramonaljr/n8n-ai-prospecting-apollo",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1437229894",
+    "title": "n8n-employee-onboarding",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "airtable",
+      "gmail",
+      "google-calendar",
+      "google-drive",
+      "n8n",
+      "n8n-workflow",
+      "openai",
+      "slack",
+      "workflow-automation"
+    ],
+    "description": "n8n workflow: A new hire is fully set up from one form, and followed up for their first 30 days.",
+    "path": "n8n/ramonaljr-n8n-employee-onboarding/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ramonaljr/n8n-employee-onboarding",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1367982316",
+    "title": "newsflow",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI news bulletin: n8n scheduled workflow + a LangChain tool-calling agent with local RAG retrieval",
+    "path": "n8n/fouzanahmed-newsflow/",
+    "type": "repo",
+    "repoUrl": "https://github.com/fouzanahmed/newsflow",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1437229566",
+    "title": "n8n-lead-scoring-follow-up",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "airtable",
+      "gmail",
+      "n8n",
+      "n8n-workflow",
+      "openai",
+      "slack",
+      "workflow-automation"
+    ],
+    "description": "n8n workflow: Every good lead has a rep on it within 15 working minutes, or the manager knows.",
+    "path": "n8n/ramonaljr-n8n-lead-scoring-follow-up/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ramonaljr/n8n-lead-scoring-follow-up",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1437229125",
+    "title": "n8n-ai-invoice-processing-approval",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "airtable",
+      "gmail",
+      "n8n",
+      "n8n-workflow",
+      "openai",
+      "quickbooks",
+      "slack",
+      "workflow-automation"
+    ],
+    "description": "n8n workflow: Every invoice checked against the PO and delivery record before anyone approves it.",
+    "path": "n8n/ramonaljr-n8n-ai-invoice-processing-approval/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ramonaljr/n8n-ai-invoice-processing-approval",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1400619714",
+    "title": "n8n-nodes-prismcrawl",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n community node for PrismCrawl: Google search, Google Maps places, and reviews as structured data in your n8n workflows.",
+    "path": "n8n/prismcrawl-developer-n8n-nodes-prismcrawl/",
+    "type": "repo",
+    "repoUrl": "https://github.com/prismcrawl-developer/n8n-nodes-prismcrawl",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1467081765",
+    "title": "clearstack-data-automation-templates",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "ashby",
+      "automation",
+      "google-ads",
+      "greenhouse",
+      "mcp",
+      "n8n",
+      "n8n-templates",
+      "telegram",
+      "vies-vat"
+    ],
+    "description": "Ready-to-import n8n workflow templates and Claude/Cursor MCP guides for ClearStack Data Apify Actors (Google Ads Transparency, Telegram Monitor, 25K+ ATS Jobs, EU VAT/KYB, EU Public Tenders)",
+    "path": "n8n/wordhalm-clearstack-data-automation-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Wordhalm/clearstack-data-automation-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1466327815",
+    "title": "n8n-service-business-workflows",
+    "tool": "n8n",
+    "tags": [
+      "gmail",
+      "google-sheets",
+      "n8n",
+      "n8n-workflows",
+      "property-management",
+      "small-business",
+      "workflow-automation"
+    ],
+    "description": "Free, tested n8n workflows for contractors, property managers and agencies (Google Sheets + Gmail): missed-call text-back, review requests, invoice reminders and more.",
+    "path": "n8n/clearlinelabs-n8n-service-business-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/clearlinelabs/n8n-service-business-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1467016318",
+    "title": "Aardvarkland-Lead-Desk",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Zpracování poptávek, CRM a schvalování odpovědí s workflow n8n.",
+    "path": "n8n/michalmachalik-aardvarkland-lead-desk/",
+    "type": "repo",
+    "repoUrl": "https://github.com/MichalMachalik/Aardvarkland-Lead-Desk",
+    "source": "github-discovery"
   }
 ]

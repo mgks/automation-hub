@@ -29323,5 +29323,45 @@
     "type": "repo",
     "repoUrl": "https://github.com/open-winmale/agent-skills",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1467051820",
+    "title": "lego-moc",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skill",
+      "claude-code",
+      "ldraw",
+      "lego",
+      "moc",
+      "openclaw"
+    ],
+    "description": "Agent skill: scan LEGO parts from photos into an inventory, then design a MOC and get it verified with a 3D preview and building steps",
+    "path": "openclaw/garmanwu-lego-moc/",
+    "type": "repo",
+    "repoUrl": "https://github.com/garmanwu/lego-moc",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1467076723",
+    "title": "ai-dev-wrapped",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Cross-agent AI Developer Year-End Wrapped skill (Claude Code/Desktop, Codex, Antigravity, Kimi, OpenClaw, Cursor) with minimalist Linear/Apple Notes UI",
+    "path": "openclaw/cuiyucheng0104-afk-ai-dev-wrapped/",
+    "type": "repo",
+    "repoUrl": "https://github.com/cuiyucheng0104-afk/ai-dev-wrapped",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1158185167",
+    "title": "agentsec",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Security scanner and hardener for agentic AI installations - OpenClaw, MCP servers, and AI agent skill ecosystems",
+    "path": "openclaw/debu-sinha-agentsec/",
+    "type": "repo",
+    "repoUrl": "https://github.com/debu-sinha/agentsec",
+    "source": "github-discovery"
   }
 ]
