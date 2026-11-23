@@ -76523,5 +76523,140 @@
     "type": "repo",
     "repoUrl": "https://github.com/MichalMachalik/Aardvarkland-Lead-Desk",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468325567",
+    "title": "48-workflow-automation-eb",
+    "tool": "n8n",
+    "tags": [],
+    "description": "ACRYL Workflow Automation on Electrobun (system webview, Bun): n8n-class workflow automation as an ACRYL Blend. Built on Qadam Flow (MIT).",
+    "path": "n8n/acrylblends-48-workflow-automation-eb/",
+    "type": "repo",
+    "repoUrl": "https://github.com/acrylblends/48-workflow-automation-eb",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468323949",
+    "title": "48-workflow-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "ACRYL Workflow Automation: n8n-class workflow automation as an ACRYL Blend (Electron), with the ACRYL agent building workflows. Built on Qadam Flow (MIT).",
+    "path": "n8n/acrylblends-48-workflow-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/acrylblends/48-workflow-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1448929949",
+    "title": "n8n-nodes-agent-ready",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "ai-crawlers",
+      "ai-search",
+      "geo",
+      "llms-txt",
+      "mcp",
+      "n8n",
+      "n8n-community-node-package",
+      "n8n-node",
+      "n8n-nodes",
+      "robots-txt",
+      "seo",
+      "seo-audit",
+      "seo-automation",
+      "website-audit",
+      "workflow-automation"
+    ],
+    "description": "n8n SEO audit node: run SEO and AI search audits of any web page from n8n workflows and the AI Agent. Checks AI crawler access, robots.txt, sitemaps and llms.txt, compares competitors and crawls sites. No account or API key.",
+    "path": "n8n/workpodsagents-n8n-nodes-agent-ready/",
+    "type": "repo",
+    "repoUrl": "https://github.com/WorkPodsAgents/n8n-nodes-agent-ready",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468280955",
+    "title": "week4-day2-linkedin-post-approval",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow for drafting, reviewing, and approving LinkedIn posts",
+    "path": "n8n/pksmagi-week4-day2-linkedin-post-approval/",
+    "type": "repo",
+    "repoUrl": "https://github.com/pksmagi/week4-day2-linkedin-post-approval",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1461974566",
+    "title": "sctec-aperfeicoar-n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Workflows n8n das aulas do Aperfeiçoar SCTEC no SENAI",
+    "path": "n8n/kelvisdev-sctec-aperfeicoar-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/kelvisdev/sctec-aperfeicoar-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1466996393",
+    "title": "n8n-nodes-penfield",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n community node for Penfield: long-term memory and a knowledge graph for n8n workflows and AI agents",
+    "path": "n8n/penfieldlabs-n8n-nodes-penfield/",
+    "type": "repo",
+    "repoUrl": "https://github.com/penfieldlabs/n8n-nodes-penfield",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468232754",
+    "title": "N8n-Automation-Project",
+    "tool": "n8n",
+    "tags": [],
+    "description": "A collection of n8n workflows that handle the busywork and help my apps work better together.",
+    "path": "n8n/tagascristian09-n8n-automation-project/",
+    "type": "repo",
+    "repoUrl": "https://github.com/tagascristian09/N8n-Automation-Project",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1453105521",
+    "title": "b2b-sec-mcp-and-n8n-workflows",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "b2b-leads",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n-workflow",
+      "sec-edgar",
+      "shopify-scraper"
+    ],
+    "description": "n8n Workflow Repository",
+    "path": "n8n/vesperlabs-dev-b2b-sec-mcp-and-n8n-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/vesperlabs-dev/b2b-sec-mcp-and-n8n-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468197435",
+    "title": "week4-day1-n8n-gmail-ai-agent",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow export for summarizing five unread Gmail messages with an AI agent.",
+    "path": "n8n/pksmagi-week4-day1-n8n-gmail-ai-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/pksmagi/week4-day1-n8n-gmail-ai-agent",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468198223",
+    "title": "n8n-genai-automations",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Four n8n workflows combining OpenAI LLMs, voice (STT/TTS) and AI agents with Telegram, Slack, Gmail and Google Sheets",
+    "path": "n8n/vino2203-n8n-genai-automations/",
+    "type": "repo",
+    "repoUrl": "https://github.com/vino2203/n8n-genai-automations",
+    "source": "github-discovery"
   }
 ]
