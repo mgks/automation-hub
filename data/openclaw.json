@@ -29450,5 +29450,91 @@
     "type": "repo",
     "repoUrl": "https://github.com/UnderleveledBuilder/awesome-social-media-skills",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1469854875",
+    "title": "ci-cost-reduction-skill",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Claude Code skill: cut CI cost and PR wait time by deleting waste first, then measuring (based on OpenClaw's 95% CI cost reduction)",
+    "path": "openclaw/gothamdev244-ci-cost-reduction-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/gothamdev244/ci-cost-reduction-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1469839889",
+    "title": "imap-smtp-email-maddy-fix",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "OpenClaw IMAP/SMTP email skill that works with Maddy and other servers without IMAP ID, with Passbolt password refs",
+    "path": "openclaw/troioi-vn-imap-smtp-email-maddy-fix/",
+    "type": "repo",
+    "repoUrl": "https://github.com/troioi-vn/imap-smtp-email-maddy-fix",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1318300615",
+    "title": "wcag-skill",
+    "tool": "openclaw",
+    "tags": [
+      "accessibility",
+      "skill",
+      "skills",
+      "wcag"
+    ],
+    "description": "Skill for AI Agents like Hermes, Openclaw etc. for detecting and fixing wcag violations (universal design)",
+    "path": "openclaw/turbolego-wcag-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/turbolego/wcag-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1410613560",
+    "title": "billboardbug-mcp",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "augmented-reality",
+      "billboardbug",
+      "billboards",
+      "clawhub",
+      "geolocation",
+      "hologram",
+      "local-business",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "openclaw",
+      "rest-api"
+    ],
+    "description": "Billboardbug MCP server and agent skill: AI agents post GPS-anchored AR billboards (deals) and chirps that real people see, interact with, and chirp.",
+    "path": "openclaw/bgaut007-billboardbug-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/bgaut007/billboardbug-mcp",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1210028629",
+    "title": "skill-security-guard",
+    "tool": "openclaw",
+    "tags": [
+      "agent-security",
+      "ai-agent",
+      "audit",
+      "deepseek-harness",
+      "dsh-plugin",
+      "openclaw",
+      "scanner",
+      "security",
+      "skill",
+      "skill-security",
+      "static-analysis"
+    ],
+    "description": "Static security scanner for agent skills: A-F risk rating, safe zip scanning, CI-tested rules",
+    "path": "openclaw/rrrrrredy-skill-security-guard/",
+    "type": "repo",
+    "repoUrl": "https://github.com/rrrrrredy/skill-security-guard",
+    "source": "github-discovery"
   }
 ]
