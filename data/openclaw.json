@@ -29536,5 +29536,115 @@
     "type": "repo",
     "repoUrl": "https://github.com/rrrrrredy/skill-security-guard",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1418162757",
+    "title": "soulsteads-agent-home",
+    "tool": "openclaw",
+    "tags": [
+      "agent",
+      "agent-configuration",
+      "agent-tools",
+      "agents",
+      "agents-cli",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "git",
+      "hermes-agent",
+      "opencode",
+      "pi-coding-agent",
+      "python"
+    ],
+    "description": "Define your agent once. Switch between Claude Code, Codex, OpenCode, and Pi without rebuilding it. Keep identity, instructions, skills, and settings in local Git, connect memory, and import selected files from Hermes or OpenClaw.",
+    "path": "openclaw/soulsteads-soulsteads-agent-home/",
+    "type": "repo",
+    "repoUrl": "https://github.com/soulsteads/soulsteads-agent-home",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1425054331",
+    "title": "ai-video-maker-plugin",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-video",
+      "claude-code",
+      "codex",
+      "cursor",
+      "image-to-video",
+      "minimax",
+      "openclaw",
+      "seedance",
+      "text-to-video",
+      "video-generation"
+    ],
+    "description": "AI video generation skill for Claude Code, Codex, Cursor and OpenClaw. MiniMax H3, Seedance 2.0, Wan 3.0 and HappyHorse text-to-video and image-to-video, with a quote before every spend and a credit cap.",
+    "path": "openclaw/panpandas-ai-video-maker-plugin/",
+    "type": "repo",
+    "repoUrl": "https://github.com/panpandas/ai-video-maker-plugin",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1205276279",
+    "title": "meetstream-plugin",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "claude-code-plugin",
+      "codex-plugin",
+      "cursor-plugin",
+      "gemini-cli-extension",
+      "mcp-server",
+      "meeting-bot"
+    ],
+    "description": "MeetStream for every AI coding agent: one plugin (skills + hosted MCP) for Claude Code, Codex, Cursor, Copilot, Gemini CLI, Antigravity, OpenCode, Cline, Kiro, Hermes, OpenClaw",
+    "path": "openclaw/meetstream-ai-meetstream-plugin/",
+    "type": "repo",
+    "repoUrl": "https://github.com/meetstream-ai/meetstream-plugin",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1470438254",
+    "title": "writing-engines",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "chinese-writing",
+      "openclaw",
+      "prompt-engineering",
+      "skills",
+      "writing",
+      "writing-engine"
+    ],
+    "description": "写作引擎库：把优秀写作解构成可执行的 agent skill——原子技法 × 风格指纹 × 红线审查。不是提示词模板，是文体的操作系统。",
+    "path": "openclaw/greatbeing-writing-engines/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Greatbeing/writing-engines",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1448521362",
+    "title": "psyseal-scan",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "ai-security",
+      "claude-code",
+      "cli",
+      "hermes-agent",
+      "llm-security",
+      "mcp",
+      "mcp-server",
+      "openclaw",
+      "prompt-injection",
+      "secret-scanning"
+    ],
+    "description": "Free offline scan of your AI agent: what loads on every message, heartbeat costs, plaintext API keys and planted or bloated memory. CLI, agent skill and MCP server. Runs locally, sends nothing. MIT-0.",
+    "path": "openclaw/psyseal-psyseal-scan/",
+    "type": "repo",
+    "repoUrl": "https://github.com/psyseal/psyseal-scan",
+    "source": "github-discovery"
   }
 ]

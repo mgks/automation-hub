@@ -76840,5 +76840,137 @@
     "type": "repo",
     "repoUrl": "https://github.com/yangyayun2016/mindwill",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1471389931",
+    "title": "ghl-ai-speed-to-lead",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n + Gemini workflow that rates every new GoHighLevel lead hot, warm, cold or spam in seconds and adds tags, an AI note with a reply draft, the pipeline stage and a call-back task. Fictional demo data.",
+    "path": "n8n/mkaku2400-lang-ghl-ai-speed-to-lead/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mkaku2400-lang/ghl-ai-speed-to-lead",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1470117850",
+    "title": "tokenbuddy-ecosystem",
+    "tool": "n8n",
+    "tags": [
+      "ai-gateway",
+      "litellm",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "n8n",
+      "openai-compatible",
+      "vercel-ai-sdk"
+    ],
+    "description": "Official TokenBuddy AI Gateway ecosystem: Vercel AI SDK provider, OAuth MCP Registry manifests, n8n workflow templates, LiteLLM/Dify guides & Agent Skills.",
+    "path": "n8n/swing99527-tokenbuddy-ecosystem/",
+    "type": "repo",
+    "repoUrl": "https://github.com/swing99527/tokenbuddy-ecosystem",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468426825",
+    "title": "automation-portfolio",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Practical workflow automation and AI agent projects built with n8n, APIs, and business integrations.",
+    "path": "n8n/cenozoicwu-automation-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/cenozoicwu/automation-portfolio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1471386435",
+    "title": "lead-workflow-compare",
+    "tool": "n8n",
+    "tags": [],
+    "description": "One AI lead-qualification workflow built on n8n, Make and Zapier, measured on the same 20 labelled leads",
+    "path": "n8n/mmoshabe-lead-workflow-compare/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mmoshabe/lead-workflow-compare",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1470938842",
+    "title": "sayod111-n8n-templates",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Sayod 111 n8n workflows for storefront diagnostics, DNS audits, and hiring analytics",
+    "path": "n8n/sayod111-sayod111-n8n-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/sayod111/sayod111-n8n-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1471385002",
+    "title": "UCS-AI-Powered-Email-Assistant",
+    "tool": "n8n",
+    "tags": [],
+    "description": "HWB UCS AI-Powered Email Assistant - n8n workflows",
+    "path": "n8n/ayushgurtu-ucs-ai-powered-email-assistant/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ayushgurtu/UCS-AI-Powered-Email-Assistant",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1471384455",
+    "title": "Rice-Farming-Telegram-AI-Workflow",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n Telegram AI workflow for rice farming assistance with external knowledge workflow documentation and schema notes.",
+    "path": "n8n/kittipos-sun-rice-farming-telegram-ai-workflow/",
+    "type": "repo",
+    "repoUrl": "https://github.com/kittipos-sun/Rice-Farming-Telegram-AI-Workflow",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1469883070",
+    "title": "lead-order-automation-gateway",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "docker",
+      "fastapi",
+      "n8n",
+      "python"
+    ],
+    "description": "A beginner-friendly FastAPI + n8n starter for validating order and lead submissions, then routing structured events into automation workflows",
+    "path": "n8n/gajanpar-lead-order-automation-gateway/",
+    "type": "repo",
+    "repoUrl": "https://github.com/gajanpar/lead-order-automation-gateway",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1041412126",
+    "title": "n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflows",
+    "path": "n8n/tactik8-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/tactik8/n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1470438895",
+    "title": "ai-front-desk",
+    "tool": "n8n",
+    "tags": [
+      "ai-agent",
+      "elevenlabs",
+      "n8n",
+      "nextjs",
+      "openai",
+      "voice-agent"
+    ],
+    "description": "AI front desk for a dental clinic: a voice agent that books real free times, AI lead scoring and 10 n8n workflows.",
+    "path": "n8n/mdasifmyself-ai-front-desk/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mdasifmyself/ai-front-desk",
+    "source": "github-discovery"
   }
 ]
