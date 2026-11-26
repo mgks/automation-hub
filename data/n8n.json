@@ -76972,5 +76972,142 @@
     "type": "repo",
     "repoUrl": "https://github.com/mdasifmyself/ai-front-desk",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1472697152",
+    "title": "open-data-kits",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Free SDKs, n8n workflows, Google Sheets/Excel BI connectors, Postman/Bruno collections & interactive API playground for SEC EDGAR, ClinicalTrials, openFDA, Global Tenders & ATS Jobs APIs.",
+    "path": "n8n/rainy-fall-end-open-data-kits/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Rainy-fall-end/open-data-kits",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1472768707",
+    "title": "n8n-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Self-hosted n8n workflows: AI agents with memory and tools, RAG over Pinecone, email automation and a WhatsApp AI assistant with image analysis.",
+    "path": "n8n/rlankelahotmail-n8n-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/rlankelahotmail/n8n-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1472765185",
+    "title": "real-estate-ai-saas-architecture",
+    "tool": "n8n",
+    "tags": [],
+    "description": "System architecture, multi-tenant database design, and n8n RAG automation workflows for a Real Estate AI Lead Management SaaS.",
+    "path": "n8n/shohan-rhaman-real-estate-ai-saas-architecture/",
+    "type": "repo",
+    "repoUrl": "https://github.com/shohan-rhaman/real-estate-ai-saas-architecture",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1321231678",
+    "title": "portfolio-site",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Official portfolio website for Shaikh Qasim — AI Automation Engineer & RevOps Specialist. Showcasing n8n workflows, lead enrichment logic, and CRM automation.",
+    "path": "n8n/qasimbuilds-portfolio-site/",
+    "type": "repo",
+    "repoUrl": "https://github.com/qasimbuilds/portfolio-site",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1466901562",
+    "title": "conduit",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "mongodb",
+      "nextjs",
+      "no-code",
+      "ollama",
+      "self-hosted",
+      "telegram-bot",
+      "typescript",
+      "whatsapp-bot",
+      "workflow-automation"
+    ],
+    "description": "Free, self-hosted workflow automation (like Zapier/n8n): drag-and-drop editor, Telegram & WhatsApp bots, Google apps, local AI via Ollama.",
+    "path": "n8n/dexicism-conduit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/dexicism/conduit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1397862075",
+    "title": "lead-assistant",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "gemini",
+      "lead-qualification",
+      "llm",
+      "n8n",
+      "notion",
+      "telegram-bot"
+    ],
+    "description": "n8n workflow that qualifies iamhery.dev contact-form leads with Gemini, files them in a Notion CRM and notifies on Telegram ; self-hosted, free tiers only",
+    "path": "n8n/hery0019-lead-assistant/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Hery0019/lead-assistant",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1283659420",
+    "title": "gektor",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Experimental terminal coding agent (harness) with support of creating and running workflows (n8n-alike). Connect a local model server, an API, or an eligible ChatGPT account.",
+    "path": "n8n/keshon-gektor/",
+    "type": "repo",
+    "repoUrl": "https://github.com/keshon/gektor",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1472656614",
+    "title": "b2b-buying-signals-n8n-clay-templates",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Free n8n workflow templates & Clay HTTP recipes for B2B buying signals (Google News real URLs, SEC Form D funded startups, ATS hiring radar) and pre-Claygent domain contact/tech enrichment.",
+    "path": "n8n/arshen6-b2b-buying-signals-n8n-clay-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/arShen6/b2b-buying-signals-n8n-clay-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1472736603",
+    "title": "JARVIS-Multi-Company-AI-Voice-Chat-Operations-Platform",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Automated staff email updates for ticket and appointment workflows using n8n, linking dashboard activity with email notifications",
+    "path": "n8n/kanyaraashi-jarvis-multi-company-ai-voice-chat-operations-platform/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Kanyaraashi/JARVIS-Multi-Company-AI-Voice-Chat-Operations-Platform",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1472710672",
+    "title": "clinic-call-center-swarm",
+    "tool": "n8n",
+    "tags": [
+      "call-center-automation",
+      "clinic-management",
+      "multi-agent-systems",
+      "n8n",
+      "openai",
+      "swarm-agents",
+      "workflow-automation"
+    ],
+    "description": "An experimental multi-agent workflow system for clinic call-center and patient operations using n8n, OpenAI and PostgreSQL. An ongoing side project developed with ChatGPT assistance.",
+    "path": "n8n/psoufizadeh-clinic-call-center-swarm/",
+    "type": "repo",
+    "repoUrl": "https://github.com/PSoufizadeh/clinic-call-center-swarm",
+    "source": "github-discovery"
   }
 ]
