@@ -29912,5 +29912,92 @@
     "type": "repo",
     "repoUrl": "https://github.com/elliottwaves-20/agent-guard",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475255676",
+    "title": "x402-rug-guard",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "arbitrage",
+      "base",
+      "cli",
+      "crypto-security",
+      "defi",
+      "honeypot-checker",
+      "mcp",
+      "openclaw",
+      "rug-check",
+      "solana",
+      "trading-bot",
+      "usdc",
+      "x402"
+    ],
+    "description": "Zero-API-key pre-trade honeypot & rug-pull guard CLI, DeFi bot SDK, and OpenClaw/MCP Skill powered by x402 Base USDC",
+    "path": "openclaw/mazhic87-x402-rug-guard/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mazhic87/x402-rug-guard",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1282216003",
+    "title": "agent-desk",
+    "tool": "openclaw",
+    "tags": [
+      "agents",
+      "ai",
+      "ai-agent",
+      "customer-service",
+      "customer-support",
+      "customer-support-ai",
+      "desktop",
+      "desktop-automation",
+      "ghostery",
+      "ghostery-browser",
+      "llm",
+      "macos",
+      "memory",
+      "openclaw",
+      "pi-agent",
+      "rust"
+    ],
+    "description": "Unify AI coding sessions from Claude Code, Cursor, Copilot, Codex and more in one macOS menu bar app: read masked conversations and loaded skills.",
+    "path": "openclaw/perape3796-agent-desk/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Perape3796/agent-desk",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1152959863",
+    "title": "b3ehive",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "OpenClaw Skills Plugin",
+    "path": "openclaw/weiyangzen-b3ehive/",
+    "type": "repo",
+    "repoUrl": "https://github.com/weiyangzen/b3ehive",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468981753",
+    "title": "knavz-skill",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "OpenClaw/ClawHub skill for playing Knavz (knavz.com)",
+    "path": "openclaw/adamkristopher-knavz-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/adamkristopher/knavz-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1474210375",
+    "title": "crush-harness",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "一个独立的对话人格 harness 应用：自带运行时、记忆与评测，加载技能包即可跑通 蒸馏 → 记忆 → Persona → 对话 全链路。不依赖 Claude Code / OpenClaw，任意 LLM 可插，还原度可量化、可回归。内置 crush-skills 作为示范技能。",
+    "path": "openclaw/xiaoheizi8-crush-harness/",
+    "type": "repo",
+    "repoUrl": "https://github.com/xiaoheizi8/crush-harness",
+    "source": "github-discovery"
   }
 ]

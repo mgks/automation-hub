@@ -77287,5 +77287,164 @@
     "type": "repo",
     "repoUrl": "https://github.com/jistudio-dev/solana-x-intel-sdk",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475270663",
+    "title": "AI-Lead-Recovery-Follow-up-agent",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI-Powered Lead Recovery & Follow-Up Automation using n8n, Claude AI, Telegram, Gmail, and Google Sheets. Automates lead scoring, qualification, notifications, and follow-up workflows",
+    "path": "n8n/joytalukder-ai-lead-recovery-follow-up-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Joytalukder/AI-Lead-Recovery-Follow-up-agent",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475196900",
+    "title": "nudisco-ai-der",
+    "tool": "n8n",
+    "tags": [
+      "agent-plugins",
+      "agent-skills",
+      "claude-code-plugin",
+      "n8n-workflow",
+      "openapi",
+      "privacy",
+      "static-sites"
+    ],
+    "description": "nudisco ai der: privacy-first agent skills and manual n8n workflows for independent publishing, public reading APIs and immersive interfaces.",
+    "path": "n8n/nudisco-ai-nudisco-ai-der/",
+    "type": "repo",
+    "repoUrl": "https://github.com/nudisco-ai/nudisco-ai-der",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1207568248",
+    "title": "Woow_odoo_ai_livechat",
+    "tool": "n8n",
+    "tags": [
+      "ai",
+      "chatbot",
+      "customer-support",
+      "livechat",
+      "llm",
+      "n8n",
+      "odoo",
+      "odoo-18",
+      "openrouter",
+      "python",
+      "webhook",
+      "workflow-automation"
+    ],
+    "description": "Odoo 18 Live Chat + n8n Workflow Automation — AI-Powered Customer Support Chatbot Integration",
+    "path": "n8n/woowtech-woow_odoo_ai_livechat/",
+    "type": "repo",
+    "repoUrl": "https://github.com/WOOWTECH/Woow_odoo_ai_livechat",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475262001",
+    "title": "azure-spot-vm-watchdog",
+    "tool": "n8n",
+    "tags": [],
+    "description": "An n8n workflow that polls the power state of one existing Azure VM, deallocates it during daily maintenance windows, and starts it outside those windows when its state qualifies.",
+    "path": "n8n/huyangpahuo-azure-spot-vm-watchdog/",
+    "type": "repo",
+    "repoUrl": "https://github.com/huyangpahuo/azure-spot-vm-watchdog",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475242085",
+    "title": "AI-Powered-Multi-Tool-Agent-on-Telegram",
+    "tool": "n8n",
+    "tags": [],
+    "description": "An n8n workflow that receives Telegram messages, uses Google Gemini to understand the request, selects an appropriate tool, and sends the final answer back to Telegram.",
+    "path": "n8n/bodigundlarushikesh-ai-powered-multi-tool-agent-on-telegram/",
+    "type": "repo",
+    "repoUrl": "https://github.com/bodigundlarushikesh/AI-Powered-Multi-Tool-Agent-on-Telegram",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1470529036",
+    "title": "apify-browserless-scrapers",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "google-maps-scraper",
+      "lead-generation",
+      "mcp",
+      "n8n",
+      "reddit-scraper",
+      "shopify-scraper",
+      "web-scraping",
+      "youtube-transcript"
+    ],
+    "description": "40 browserless Apify web scrapers ($0 start fee), honest competitor price comparisons, cost calculator & 14 importable n8n workflow JSONs.",
+    "path": "n8n/ketannsaint-apify-browserless-scrapers/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ketannsaint/apify-browserless-scrapers",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475248464",
+    "title": "n8n-ai-workflow-win64-1366",
+    "tool": "n8n",
+    "tags": [
+      "n8n-ai-workflow",
+      "n8n-ai-workflow-portable",
+      "n8n-ai-workflow-windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "description": "N8N AI Workflow — N8N AI Workflow Portable & Windows Setup",
+    "path": "n8n/mbrouwer6868-n8n-ai-workflow-win64-1366/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mbrouwer6868/n8n-ai-workflow-win64-1366",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475243426",
+    "title": "gumroad-airtable-n8n-production",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Production 2-layer Gumroad to Airtable sales sync (n8n workflows + Python engine + automated tests)",
+    "path": "n8n/khongtienduong-gumroad-airtable-n8n-production/",
+    "type": "repo",
+    "repoUrl": "https://github.com/KhongTienDuong/gumroad-airtable-n8n-production",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475237234",
+    "title": "apify-mcp-starter-kit",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "email-verification",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n",
+      "n8n-workflow",
+      "rag",
+      "sec-edgar"
+    ],
+    "description": "8 zero-browser Apify Standby MCP servers + free n8n workflows & Claude/Cursor configs (SEC EDGAR, Bulk MX Email Verifier, Contact Extractor, Web-to-RAG Markdown, Google News RSS, OSV/NVD CVE, AI/SEO llms.txt)",
+    "path": "n8n/lungmat8-apify-mcp-starter-kit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lungmat8/apify-mcp-starter-kit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475237052",
+    "title": "WK3_Day4_n8n_Gsheet_GMail_Student",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow reads Google Sheets, formats latest student row & send mail to Gmail id.",
+    "path": "n8n/rubykbala-wk3_day4_n8n_gsheet_gmail_student/",
+    "type": "repo",
+    "repoUrl": "https://github.com/rubykbala/WK3_Day4_n8n_Gsheet_GMail_Student",
+    "source": "github-discovery"
   }
 ]
