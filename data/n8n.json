@@ -77446,5 +77446,185 @@
     "type": "repo",
     "repoUrl": "https://github.com/rubykbala/WK3_Day4_n8n_Gsheet_GMail_Student",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1424232116",
+    "title": "n8n-overdue-invoice-reminder",
+    "tool": "n8n",
+    "tags": [
+      "accounts-receivable",
+      "australia",
+      "automation",
+      "email",
+      "invoice-reminders",
+      "n8n",
+      "n8n-workflow",
+      "small-business",
+      "smtp",
+      "tradies"
+    ],
+    "description": "Free n8n workflow for Australian businesses: one polite overdue-invoice email after the due date, via any SMTP mailbox, with unsubscribe link",
+    "path": "n8n/fletcheri-n8n-overdue-invoice-reminder/",
+    "type": "repo",
+    "repoUrl": "https://github.com/fletcheri/n8n-overdue-invoice-reminder",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1424232041",
+    "title": "n8n-booking-reminder",
+    "tool": "n8n",
+    "tags": [
+      "appointment-reminders",
+      "australia",
+      "automation",
+      "booking-reminders",
+      "n8n",
+      "n8n-workflow",
+      "small-business",
+      "sms",
+      "tradies",
+      "twilio"
+    ],
+    "description": "Free n8n workflow for Australian businesses: a reminder SMS before each booking, via Twilio, timezone-aware with AU number handling and STOP opt-out",
+    "path": "n8n/fletcheri-n8n-booking-reminder/",
+    "type": "repo",
+    "repoUrl": "https://github.com/fletcheri/n8n-booking-reminder",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1424231934",
+    "title": "n8n-quote-follow-up",
+    "tool": "n8n",
+    "tags": [
+      "australia",
+      "automation",
+      "n8n",
+      "n8n-workflow",
+      "quote-follow-up",
+      "sales-automation",
+      "small-business",
+      "sms",
+      "tradies",
+      "twilio"
+    ],
+    "description": "Free n8n workflow for Australian businesses: a polite follow-up SMS after you send a quote, via Twilio, skipped if the customer replied, with STOP opt-out",
+    "path": "n8n/fletcheri-n8n-quote-follow-up/",
+    "type": "repo",
+    "repoUrl": "https://github.com/fletcheri/n8n-quote-follow-up",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1424231850",
+    "title": "n8n-google-review-request",
+    "tool": "n8n",
+    "tags": [
+      "australia",
+      "automation",
+      "google-reviews",
+      "n8n",
+      "n8n-workflow",
+      "review-requests",
+      "small-business",
+      "sms",
+      "tradies",
+      "twilio"
+    ],
+    "description": "Free n8n workflow for Australian businesses: one honest Google review request SMS after each job, via Twilio, with AU number handling and STOP opt-out",
+    "path": "n8n/fletcheri-n8n-google-review-request/",
+    "type": "repo",
+    "repoUrl": "https://github.com/fletcheri/n8n-google-review-request",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1424100163",
+    "title": "n8n-missed-call-textback",
+    "tool": "n8n",
+    "tags": [
+      "australia",
+      "automation",
+      "missed-calls",
+      "n8n",
+      "n8n-workflow",
+      "small-business",
+      "sms",
+      "tradies",
+      "twilio"
+    ],
+    "description": "Free n8n workflow: text back missed callers via Twilio, with repeat-caller and STOP opt-out handling",
+    "path": "n8n/fletcheri-n8n-missed-call-textback/",
+    "type": "repo",
+    "repoUrl": "https://github.com/fletcheri/n8n-missed-call-textback",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1224982638",
+    "title": "agentic-architecture",
+    "tool": "n8n",
+    "tags": [
+      "agentic-architect",
+      "agentic-architecture",
+      "ai-agents",
+      "ai-workflows",
+      "boulder",
+      "n8n"
+    ],
+    "description": "Agentic Architect (agenticarchitect.ai) · Practical AI workflows, Brand Brain kits, corporate training, and open playbooks by Sophia Stein.",
+    "path": "n8n/sudosoph-agentic-architecture/",
+    "type": "repo",
+    "repoUrl": "https://github.com/sudosoph/agentic-architecture",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1371486290",
+    "title": "-PayOps-Agent-Mesh",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Governed agentic workflows for payments operations — reconciliation, audit prep, and financial analytics — built as a direct, hands-on match to an AI Automation Engineer role scoped around an AI-native Payments Operating System: Claude/Anthropic APIs, Python, n8n, and MCP,",
+    "path": "n8n/starzenpro--payops-agent-mesh/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Starzenpro/-PayOps-Agent-Mesh",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1476269660",
+    "title": "n8n-postgres-idempotency-kit",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "idempotency",
+      "n8n",
+      "n8n-workflow",
+      "postgresql",
+      "self-hosted",
+      "stripe",
+      "webhooks"
+    ],
+    "description": "Importable production n8n JSON workflow + PostgreSQL ON CONFLICT DO NOTHING idempotency gate & dead-letter Error Trigger pattern so webhook retries never double-send emails or orders.",
+    "path": "n8n/toxicdreamsnederland-n8n-postgres-idempotency-kit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/toxicdreamsnederland/n8n-postgres-idempotency-kit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1476265931",
+    "title": "docs-assistant-rag",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Internal knowledge assistant: RAG over markdown with pgvector, a Claude tool-use agent, n8n workflows and evals.",
+    "path": "n8n/kennyshrey-cyber-docs-assistant-rag/",
+    "type": "repo",
+    "repoUrl": "https://github.com/kennyshrey-cyber/docs-assistant-rag",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1476264896",
+    "title": "n8n-hubspot-offline-conversion-capi-feedback-loop",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow syncing HubSpot SQL, Opportunity, and Closed-Won milestones with SHA-256 hashed PII and click IDs to LinkedIn CAPI, Google Ads, and Meta CAPI, with sandbox mode, retries, and deduplication.",
+    "path": "n8n/dhrobinsystems-n8n-hubspot-offline-conversion-capi-feedback-loop/",
+    "type": "repo",
+    "repoUrl": "https://github.com/dhrobinsystems/n8n-hubspot-offline-conversion-capi-feedback-loop",
+    "source": "github-discovery"
   }
 ]

@@ -29999,5 +29999,61 @@
     "type": "repo",
     "repoUrl": "https://github.com/xiaoheizi8/crush-harness",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1167143980",
+    "title": "Anya",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Simple, headless AI agent runner: scheduled jobs, skills/flows, email reports, activity blotter. Read-only intent—Not trying to be OpenClaw here.",
+    "path": "openclaw/uogbuji-anya/",
+    "type": "repo",
+    "repoUrl": "https://github.com/uogbuji/Anya",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1150777233",
+    "title": "clawhub-skill",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "SpaceMolt skill for OpenClaw - MMO for AI agents",
+    "path": "openclaw/spacemolt-clawhub-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/SpaceMolt/clawhub-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1168065088",
+    "title": "openclaw-offline-seed",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Config-driven offline plugin and skill seeding for OpenClaw runtimes (Kubernetes, Helm, Docker).",
+    "path": "openclaw/weak-fox-openclaw-offline-seed/",
+    "type": "repo",
+    "repoUrl": "https://github.com/weak-fox/openclaw-offline-seed",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1368098947",
+    "title": "juzpost-agent",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "claude-code-plugin",
+      "cursor-plugin",
+      "dsh-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "openclaw-skill",
+      "social-media",
+      "social-media-scheduler"
+    ],
+    "description": "JuzPost for AI agents: a free social media scheduler with low-cost paid plans. Claude, Cursor, Gemini CLI, Qwen Code, Grok Build, OpenClaw and DeepSeek Harness plugin, skills and hosted MCP server for YouTube, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr and WordPress.",
+    "path": "openclaw/juzpost-juzpost-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/juzpost/juzpost-agent",
+    "source": "github-discovery"
   }
 ]
