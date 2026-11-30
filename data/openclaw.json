@@ -30055,5 +30055,153 @@
     "type": "repo",
     "repoUrl": "https://github.com/juzpost/juzpost-agent",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1149407062",
+    "title": "agent-selfie",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Agent Selfie — OpenClaw skill for AI agent self-portraits, avatars, and visual identity using Gemini. Mood-based, seasonal themes, personality config.",
+    "path": "openclaw/sweetheart-dev-agent-selfie/",
+    "type": "repo",
+    "repoUrl": "https://github.com/sweetheart-dev/agent-selfie",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1158309552",
+    "title": "opencode-omo",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Monorepo for my OpenClaw/ClawHub skills",
+    "path": "openclaw/sweetheart-dev-opencode-omo/",
+    "type": "repo",
+    "repoUrl": "https://github.com/sweetheart-dev/opencode-omo",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1149400142",
+    "title": "gemini-image-gen",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Gemini Image Gen — OpenClaw skill for generating and editing images via Google Gemini API. Supports Gemini native + Imagen 3. Zero dependencies.",
+    "path": "openclaw/sweetheart-dev-gemini-image-gen/",
+    "type": "repo",
+    "repoUrl": "https://github.com/sweetheart-dev/gemini-image-gen",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1476749632",
+    "title": "unprompted",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "anti-slop",
+      "antigravity",
+      "claude-code",
+      "cursor-rules",
+      "design-tokens",
+      "hermes-agent",
+      "openclaw",
+      "ui-design",
+      "web-design"
+    ],
+    "description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+    "path": "openclaw/mocasus-unprompted/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mocasus/unprompted",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1477395808",
+    "title": "a-better-12306-skill",
+    "tool": "openclaw",
+    "tags": [
+      "12306",
+      "china-railway",
+      "clawhub",
+      "cli",
+      "openclaw",
+      "skills",
+      "train-tickets",
+      "travel"
+    ],
+    "description": "A better 12306 skill for AI agents: full seat classes, train-model flags, stops, transfers, booking",
+    "path": "openclaw/mirr0ch1-a-better-12306-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Mirr0ch1/a-better-12306-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1477359532",
+    "title": "openclaw-skill-chinese-metaphysics",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Chinese Metaphysics (中国五术) skill for OpenClaw",
+    "path": "openclaw/liangtovi-debug-openclaw-skill-chinese-metaphysics/",
+    "type": "repo",
+    "repoUrl": "https://github.com/liangtovi-debug/openclaw-skill-chinese-metaphysics",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1475835574",
+    "title": "liber_openclaw",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "OpenClaw ClawHub skills/plugins maintenance mirror for @liberalchang",
+    "path": "openclaw/liberalchang-liber_openclaw/",
+    "type": "repo",
+    "repoUrl": "https://github.com/liberalchang/liber_openclaw",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1477335294",
+    "title": "Genius-Agent",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Genius Agent (Aetheris OS) - Omni-Autonomous Neuro-Symbolic Agent Operating System (OpenClaw + Hermes + 24 Always-On Core Skills + 4000+ Skills Ecosystem)",
+    "path": "openclaw/shahinjk-cpu-genius-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/shahinjk-cpu/Genius-Agent",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1477240282",
+    "title": "awesome-tdx-finance-toolbox",
+    "tool": "openclaw",
+    "tags": [
+      "a-shares",
+      "agent-skills",
+      "antigravity-cli",
+      "claude-code",
+      "codex",
+      "dsh-plugin",
+      "investment-research",
+      "market-data",
+      "mcp-server",
+      "openclaw",
+      "tongdaxin"
+    ],
+    "description": "TongDaXin (TDX) market data and research skills for Chinese A-shares, available through MCP and plugins for conventional Agents.",
+    "path": "openclaw/matrevi-awesome-tdx-finance-toolbox/",
+    "type": "repo",
+    "repoUrl": "https://github.com/matrevi/awesome-tdx-finance-toolbox",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1321213830",
+    "title": "build-your-harness",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "developer-tools"
+    ],
+    "description": "两个配套的 Agent Skill：一个搭 harness，一个给 harness 体检。标准 SKILL.md 格式，Claude Code / Codex / Cursor / OpenClaw 通用，脚本也能直接当 CLI 跑。五层框架 + 可视化报告，破坏性动作一律先出方案等你点头。零依赖。",
+    "path": "openclaw/spacezephyr-build-your-harness/",
+    "type": "repo",
+    "repoUrl": "https://github.com/SpaceZephyr/build-your-harness",
+    "source": "github-discovery"
   }
 ]
