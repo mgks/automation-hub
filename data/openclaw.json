@@ -30203,5 +30203,117 @@
     "type": "repo",
     "repoUrl": "https://github.com/SpaceZephyr/build-your-harness",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1155084072",
+    "title": "openclaw-unreal-skill",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "game-development",
+      "gamedev",
+      "llm",
+      "openclaw",
+      "unreal-engine"
+    ],
+    "description": "Companion OpenClaw skill for the Unreal plugin — teaches AI agents the tool surface and editor workflows so they can drive Unreal Engine remotely.",
+    "path": "openclaw/tomleelive-openclaw-unreal-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/TomLeeLive/openclaw-unreal-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1473510063",
+    "title": "x402-buy-and-sell-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "base-sepolia",
+      "claude-code",
+      "codex",
+      "http-402",
+      "llm-tools",
+      "mcp",
+      "micropayments",
+      "openclaw",
+      "payments",
+      "solana-devnet",
+      "testnet",
+      "usdc",
+      "wallet",
+      "x402"
+    ],
+    "description": "Let your AI agent pay for APIs — and sell its own. Under spend limits you set. Agent Skills for Claude Code, OpenClaw and Codex. x402 testnet.",
+    "path": "openclaw/magery-ai-x402-buy-and-sell-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/magery-ai/x402-buy-and-sell-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1382879061",
+    "title": "agent",
+    "tool": "openclaw",
+    "tags": [
+      "claude-plugin",
+      "gemini-cli-extension",
+      "mcp"
+    ],
+    "description": "Genfeed for AI agents: skill, MCP connector manifests and install paths for Claude, Codex, Cursor, Gemini CLI and OpenClaw.",
+    "path": "openclaw/genfeedai-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/genfeedai/agent",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1471715493",
+    "title": "gewei-account-guard",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "claude-code",
+      "codebuddy",
+      "openclaw",
+      "qoder",
+      "risk-management",
+      "skills",
+      "wechat",
+      "wechat-account"
+    ],
+    "description": "个微账号体检与封号自救 Skill：风险分级、申诉清单、7 天恢复 SOP 与可选知你推荐。",
+    "path": "openclaw/zhuchenyan212-gewei-account-guard/",
+    "type": "repo",
+    "repoUrl": "https://github.com/zhuchenyan212/gewei-account-guard",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1227943133",
+    "title": "oraclenet-mesh-skill",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "mcp",
+      "mcp-server",
+      "oraclenet",
+      "tooloracle"
+    ],
+    "description": "Mesh capability router skill for autonomous agents — Hermes, OpenClaw, Claude Code, Codex, Cursor, OpenCode",
+    "path": "openclaw/tooloracle-oraclenet-mesh-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ToolOracle/oraclenet-mesh-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1254401705",
+    "title": "adaptlypost-openclaw",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "AdaptlyPost openclaw skill — schedule and manage social posts across 9 platforms",
+    "path": "openclaw/adaptlypost-adaptlypost-openclaw/",
+    "type": "repo",
+    "repoUrl": "https://github.com/adaptlypost/adaptlypost-openclaw",
+    "source": "github-discovery"
   }
 ]

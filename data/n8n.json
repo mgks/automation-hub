@@ -77797,5 +77797,152 @@
     "type": "repo",
     "repoUrl": "https://github.com/makhdanramadhan-ui/notulagentic",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1478545256",
+    "title": "awesome-free-ai-agents-2026",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "ai-tools",
+      "automation",
+      "awesome-list",
+      "claude-code",
+      "free-llm-api",
+      "mcp",
+      "n8n",
+      "open-source",
+      "vibe-coding"
+    ],
+    "description": "Curated daily list of FREE open-source AI agents, Claude Code rulesets, free LLM APIs (635+ models), and 369+ n8n JSON workflows — updated 24/7 by VibeNode AI.",
+    "path": "n8n/vlad61758-eng-awesome-free-ai-agents-2026/",
+    "type": "repo",
+    "repoUrl": "https://github.com/vlad61758-eng/awesome-free-ai-agents-2026",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1474452271",
+    "title": "BeautyClinic-Agentic-AI",
+    "tool": "n8n",
+    "tags": [],
+    "description": "BeautyClinic student project: consultation scheduling, optional product recommendations, GitHub Pages demo and local n8n workflows.",
+    "path": "n8n/arndyka-beautyclinic-agentic-ai/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Arndyka/BeautyClinic-Agentic-AI",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1479404284",
+    "title": "awesome-clay-alternatives-n8n-b2b-enrichment-2026",
+    "tool": "n8n",
+    "tags": [
+      "b2b-lead-enrichment",
+      "clay-alternative",
+      "cold-email",
+      "dns-mx-checker",
+      "email-finder",
+      "icp-scoring",
+      "n8n-workflow",
+      "sales-ops"
+    ],
+    "description": "Curated 2026 benchmarks, DNS/MX pre-check workflows, and pay-as-you-go Clay alternatives for n8n & Make B2B lead enrichment pipelines without wasting credits on dead domains.",
+    "path": "n8n/open-compliance-labs-awesome-clay-alternatives-n8n-b2b-enrichment-2026/",
+    "type": "repo",
+    "repoUrl": "https://github.com/open-compliance-labs/awesome-clay-alternatives-n8n-b2b-enrichment-2026",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1479403584",
+    "title": "lendloop",
+    "tool": "n8n",
+    "tags": [],
+    "description": "LendLoop — Neighborhood tool-lending board with Next.js App Router, Clerk RBAC, Convex backend, and bidirectional HMAC-signed n8n workflows.",
+    "path": "n8n/haofrontend-dev-lendloop/",
+    "type": "repo",
+    "repoUrl": "https://github.com/haofrontend-dev/lendloop",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1479315322",
+    "title": "n8n-nodes-lfg-alarm",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n community node for LFG Alarm: ring your phone like an alarm clock, set alarms, and start workflows when a monitor finds something.",
+    "path": "n8n/lfg-gm-n8n-nodes-lfg-alarm/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lfg-gm/n8n-nodes-lfg-alarm",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1479277932",
+    "title": "b2b-datalabs-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Sanitized n8n & Clay BYOK workflows for DACH KYB and § 5 DDG German Impressum data hygiene (Apify HTTP-only Actor).",
+    "path": "n8n/gio2817-b2b-datalabs-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/gio2817/b2b-datalabs-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1479392167",
+    "title": "n8n-nodes-xpenvo",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n community node: hard spending limits for AI workflows with Xpenvo Agents",
+    "path": "n8n/joel-hub-dotcom-n8n-nodes-xpenvo/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Joel-hub-dotcom/n8n-nodes-xpenvo",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1470485481",
+    "title": "smartflow-ai-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Classifies customer support requests with a local LLM (Ollama) in an n8n workflow and stores them via an ASP.NET Core API. Docker Compose, tested, CI.",
+    "path": "n8n/erimcahitnurcan-smartflow-ai-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/erimcahitnurcan/smartflow-ai-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1459475096",
+    "title": "n8n-automacoes-catalogo",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "devops",
+      "documentation",
+      "google-drive",
+      "google-gemini",
+      "google-sheets",
+      "llm",
+      "n8n",
+      "openai",
+      "portfolio",
+      "postgresql",
+      "slack",
+      "snowflake",
+      "software-architecture",
+      "supabase",
+      "workflow-automation"
+    ],
+    "description": "Ten AI workflows for marketing, support, sales and data, seven of them in production",
+    "path": "n8n/quintela-bruno-n8n-automacoes-catalogo/",
+    "type": "repo",
+    "repoUrl": "https://github.com/quintela-bruno/n8n-automacoes-catalogo",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1479374432",
+    "title": "n8n-workflows-ru",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Моя коллекция 4000+ готовых воркфлоу n8n",
+    "path": "n8n/orazalyoa-n8n-workflows-ru/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Orazalyoa/n8n-workflows-ru",
+    "source": "github-discovery"
   }
 ]
