@@ -78095,5 +78095,155 @@
     "type": "repo",
     "repoUrl": "https://github.com/francogb/apify-official-data-mcp-n8n-suite",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1480647198",
+    "title": "microearn-api-toolkit",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "api",
+      "apify",
+      "audio-converter",
+      "csv",
+      "data-cleaning",
+      "developer-tools",
+      "image-processing",
+      "json",
+      "mcp",
+      "n8n",
+      "pdf-extraction",
+      "python",
+      "rest-api",
+      "workflow-automation"
+    ],
+    "description": "Pay-per-use APIs for PDF extraction, CSV and JSON cleaning, image processing and audio conversion. Built for developers, AI agents and workflow automation.",
+    "path": "n8n/airanrossicoach-del-microearn-api-toolkit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/airanrossicoach-del/microearn-api-toolkit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1482777785",
+    "title": "n8n-nodes-getabrain",
+    "tool": "n8n",
+    "tags": [
+      "human-in-the-loop",
+      "n8n",
+      "n8n-community-node-package"
+    ],
+    "description": "n8n community node for GetABrain: ask verified humans a question mid-workflow and get structured answers back",
+    "path": "n8n/guitarmaniac24-n8n-nodes-getabrain/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Guitarmaniac24/n8n-nodes-getabrain",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1448857201",
+    "title": "N8n-YouTube-Pipeline",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflows for YouTube viral-video collection, storyboard splitting and AI image/video generation | 用于YouTube爆款采集、分镜拆解与AI图片/视频生成的n8n工作流",
+    "path": "n8n/shengdabai-n8n-youtube-pipeline/",
+    "type": "repo",
+    "repoUrl": "https://github.com/shengdabai/N8n-YouTube-Pipeline",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1476091132",
+    "title": "n8n-nodes-socialtap",
+    "tool": "n8n",
+    "tags": [
+      "n8n",
+      "n8n-community-node-package",
+      "n8n-node",
+      "social-media-data",
+      "socialtap"
+    ],
+    "description": "n8n community node for SocialTap: public social media data (profiles, posts, comments, transcripts, ads) in n8n workflows and AI agents.",
+    "path": "n8n/socialtapdev-n8n-nodes-socialtap/",
+    "type": "repo",
+    "repoUrl": "https://github.com/SocialTapDev/n8n-nodes-socialtap",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1477657939",
+    "title": "apify-data-workflows",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "mcp",
+      "n8n",
+      "public-data",
+      "sec-edgar"
+    ],
+    "description": "Ready-to-run n8n workflows, MCP configs and starter scripts for OmniLertLab Apify data Actors (SEC filings, FDA recalls, federal spending, clinical trials, tenders). Each folder links to the paid Apify Store page.",
+    "path": "n8n/omnilertlab-apify-data-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/omnilertlab/apify-data-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-995450814",
+    "title": "n8n-dashboard",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Dashboard to manage n8n workflows with Coda-like docs and tables",
+    "path": "n8n/forjoa-n8n-dashboard/",
+    "type": "repo",
+    "repoUrl": "https://github.com/forjoa/n8n-dashboard",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1249334012",
+    "title": "raycast-n8n-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Raycast extension to search and browse n8n workflows, folders, and executions",
+    "path": "n8n/idokraicer-raycast-n8n-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/idokraicer/raycast-n8n-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1440818482",
+    "title": "Veille-ia-n8n",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "discord",
+      "gemini",
+      "llm",
+      "n8n",
+      "rss"
+    ],
+    "description": "Workflow n8n de veille IA automatisée : collecte RSS, filtrage, résumé par LLM et envoi quotidien sur Discord",
+    "path": "n8n/thomas-richardleclerc-veille-ia-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Thomas-RichardLeclerc/Veille-ia-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1472314052",
+    "title": "inbox-to-crm-agent",
+    "tool": "n8n",
+    "tags": [],
+    "description": "An n8n + LLM workflow that reads inbound emails, qualifies leads and extracts contact details into a structured format. Updates Google Sheets or HubSpot automatically and alerts Slack about hot leads. Runs locally with one command.",
+    "path": "n8n/usman9114-inbox-to-crm-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/usman9114/inbox-to-crm-agent",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1482728406",
+    "title": "Lead-Generation-Outreach-Automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow that automates lead generation and outreach: scrapes Google Maps (Apify), enriches contacts from websites (Firecrawl), cleans and dedupes leads in Google Sheets, and sends multilingual WhatsApp and email messages.",
+    "path": "n8n/farislashen7-hub-lead-generation-outreach-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/farislashen7-hub/Lead-Generation-Outreach-Automation",
+    "source": "github-discovery"
   }
 ]
