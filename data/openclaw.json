@@ -30667,5 +30667,111 @@
     "type": "repo",
     "repoUrl": "https://github.com/PHY041/claude-agent-skills",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1481601263",
+    "title": "TimeSkill",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "TimeSkill 是供 Codex 和 OpenClaw 调用的日程管理 Skill，支持 iCloud 日历、个人排程规则和配套工作台。",
+    "path": "openclaw/lyf-workshop-timeskill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lyf-workshop/TimeSkill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1209268581",
+    "title": "darwin-skill",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "autoresearch",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "evaluation",
+      "huashu-skills",
+      "llm",
+      "openclaw",
+      "prompt-optimization",
+      "self-improving",
+      "skills"
+    ],
+    "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.",
+    "path": "openclaw/alchaincyf-darwin-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/alchaincyf/darwin-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1140946310",
+    "title": "huashu-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "huashu-skills",
+      "openclaw",
+      "prompt-engineering",
+      "skills"
+    ],
+    "description": "花叔全部开源 Agent Skills 总目录：16 旗舰 + 14 人物视角 + 22 内置共 52 个 skill，分层分类 + AI Agent 安装协议 + 机器可读 skills.json + 更新检查机制",
+    "path": "openclaw/alchaincyf-huashu-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/alchaincyf/huashu-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1433104925",
+    "title": "callin-agents",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "ai-voice-agent",
+      "crewai",
+      "langchain",
+      "llm",
+      "mcp",
+      "n8n",
+      "phone-calls",
+      "python",
+      "typescript",
+      "voice-ai"
+    ],
+    "description": "Give your AI agent a real phone line: Python/Node SDKs, LangChain & CrewAI tools, MCP, OpenClaw and Claude skills for Callin.io",
+    "path": "openclaw/callin-io-callin-agents/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Callin-io/callin-agents",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483273676",
+    "title": "motion3d-mcp",
+    "tool": "openclaw",
+    "tags": [
+      "claude-code",
+      "cursor",
+      "glsl",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "motion-graphics",
+      "threejs",
+      "video-skills",
+      "webgl"
+    ],
+    "description": "Official Motion3D MCP Server — search & install 76+ Three.js/WebGL2 3D website blueprints & 195+ HTML-to-MP4 Visual Video Agent Skills in Claude Code, Cursor, Codex, Antigravity & OpenClaw (34 free, zero key).",
+    "path": "openclaw/maomyu-motion3d-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/maomyu/motion3d-mcp",
+    "source": "github-discovery"
   }
 ]

@@ -78245,5 +78245,151 @@
     "type": "repo",
     "repoUrl": "https://github.com/farislashen7-hub/Lead-Generation-Outreach-Automation",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1482118080",
+    "title": "murad-shaikh-ai-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI Automation Engineer Portfolio | n8n Workflows, AI Agents, API Integrations & Business Process Automation.",
+    "path": "n8n/murad-shaikh-n8n-murad-shaikh-ai-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/murad-shaikh-n8n/murad-shaikh-ai-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1482991220",
+    "title": "apify-b2b-intelligence-examples",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "b2b-leads",
+      "clay",
+      "ebay-api",
+      "greenhouse",
+      "kyb",
+      "mcp",
+      "mcp-server",
+      "n8n-workflow",
+      "sec-xbrl",
+      "workday"
+    ],
+    "description": "Python, TypeScript, n8n workflow JSONs, Clay HTTP API playbooks & MCP configs for B2B hiring signals, 10-registry KYB/LEI, government LMIA jobs, eBay sold comps & Decimal SEC XBRL APIs.",
+    "path": "n8n/violettttee-apify-b2b-intelligence-examples/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Violettttee/apify-b2b-intelligence-examples",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483498215",
+    "title": "n8n-ai-youtube-automation-pipeline",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Two-stage n8n workflow automating script generation, scene image prompts, Kling AI video, ElevenLabs voiceover, FFmpeg merge, and YouTube upload",
+    "path": "n8n/glitch-shamsurrahman-n8n-ai-youtube-automation-pipeline/",
+    "type": "repo",
+    "repoUrl": "https://github.com/glitch-shamsurRahman/n8n-ai-youtube-automation-pipeline",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483000624",
+    "title": "n8n-workflow",
+    "tool": "n8n",
+    "tags": [
+      "aitools",
+      "n8n",
+      "n8n-workflow",
+      "python"
+    ],
+    "description": "About This Repository  This repository showcases my learning and practical experiments with workflow automation using n8n.  The main objective is to explore how repetitive tasks can be simplified through automated workflows, integrations and logical processing.  Each project includes its purpose, workflow structure, technologies used and implementa",
+    "path": "n8n/karanamsupraja-n8n-workflow/",
+    "type": "repo",
+    "repoUrl": "https://github.com/karanamsupraja/n8n-workflow",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1192226413",
+    "title": "N8nWithAntigravityAndClaudeCode",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Three workflows created with Claude Code, Antigravity and N8n MCP Server",
+    "path": "n8n/carrizoja-n8nwithantigravityandclaudecode/",
+    "type": "repo",
+    "repoUrl": "https://github.com/carrizoja/N8nWithAntigravityAndClaudeCode",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1177106627",
+    "title": "AI-automation-portfolio",
+    "tool": "n8n",
+    "tags": [
+      "ai",
+      "ai-agents",
+      "ai-automation",
+      "automation",
+      "business-automation",
+      "chatbot",
+      "n8n",
+      "n8n-workflow",
+      "nextjs",
+      "process-automation",
+      "rag",
+      "zapier"
+    ],
+    "description": "Production-ready automation workflows built with n8n and other AI tools- lead qualification, RAG chatbots, voice agents, and business process automation for B2B, agencies and service businesses",
+    "path": "n8n/chibugoohanyiri-ai-automation-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ChibugoOhanyiri/AI-automation-portfolio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483490105",
+    "title": "complaint-triage-api",
+    "tool": "n8n",
+    "tags": [],
+    "description": "The application receives customer complaints, stores them, makes them available to an n8n automation workflow for AI analysis, and routes them to the appropriate operational queue based on their priority. Critical complaints require human approval before they can proceed.",
+    "path": "n8n/hwajahattv-complaint-triage-api/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hwajahattv/complaint-triage-api",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1480506627",
+    "title": "n8n-nodes-reseeko",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "n8n",
+      "n8n-community-node-package",
+      "reseeko",
+      "verification"
+    ],
+    "description": "n8n community nodes for Reseeko: verify that payments, refunds and emails really happened before a workflow continues",
+    "path": "n8n/reseeko-n8n-nodes-reseeko/",
+    "type": "repo",
+    "repoUrl": "https://github.com/reseeko/n8n-nodes-reseeko",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1343285930",
+    "title": "Project-2",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI-powered lead qualification workflow built with n8n, using LLM scoring, conditional routing, automated sales notifications, Google Sheets logging, and failure handling.",
+    "path": "n8n/muznain-project-2/",
+    "type": "repo",
+    "repoUrl": "https://github.com/muznain/Project-2",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483473194",
+    "title": "solar-operations-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Living case study: 25+ n8n workflows and AI systems built for a commercial solar company — sales, project delivery, finance and admin",
+    "path": "n8n/chibugoohanyiri-solar-operations-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ChibugoOhanyiri/solar-operations-automation",
+    "source": "github-discovery"
   }
 ]
