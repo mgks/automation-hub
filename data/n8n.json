@@ -78391,5 +78391,162 @@
     "type": "repo",
     "repoUrl": "https://github.com/ChibugoOhanyiri/solar-operations-automation",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1471660037",
+    "title": "n8n-ai-automation-projects",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Production style AI agents built with n8n: WhatsApp order agent, website chatbot, AI client acquisition on Gmail, vision AI clip naming and scheduled upload workflows. Import ready workflow exports.",
+    "path": "n8n/mustafakhanaiautomation-source-n8n-ai-automation-projects/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mustafakhanaiautomation-source/n8n-ai-automation-projects",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483558986",
+    "title": "raidforge",
+    "tool": "n8n",
+    "tags": [],
+    "description": "An n8n-style visual workflow engine for crash-proof Clash of Clans raid automation, featuring state persistence, idempotency keys, and instant recovery after disconnects or restarts.",
+    "path": "n8n/bhavesh-ram-g-v-raidforge/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Bhavesh-Ram-G-V/raidforge",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1482111633",
+    "title": "structmint-b2b-automation-kit",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "ats-jobs",
+      "b2b-data",
+      "b2b-leads",
+      "data-cleaning",
+      "email-verification",
+      "eu-procurement",
+      "gleif",
+      "job-aggregator",
+      "jobicy",
+      "make-com",
+      "mcp",
+      "mcp-server",
+      "n8n",
+      "n8n-workflow",
+      "remote-jobs",
+      "remoteok",
+      "sec-edgar",
+      "typescript",
+      "weworkremotely"
+    ],
+    "description": "Zero-PII Remote Jobs Watch (Jobicy, Remote OK, We Work Remotely), ATS Hiring & SEC EDGAR automation kit for Apify Store — n8n workflows, Make blueprints, MCP configs & TypeScript SDK",
+    "path": "n8n/stqnbapxao-source-structmint-b2b-automation-kit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/stqnbapxao-source/structmint-b2b-automation-kit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484320715",
+    "title": "ai-appointment-waitlist-filler",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI Appointment Waitlist Filler — an n8n workflow that ranks a clinic's waitlist deterministically and drafts the offer for the freed slot. Live-tested 5/5.",
+    "path": "n8n/fahadaiforge-ai-appointment-waitlist-filler/",
+    "type": "repo",
+    "repoUrl": "https://github.com/FahadAIForge/ai-appointment-waitlist-filler",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484308930",
+    "title": "n8n-workflows-json-sample",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Top 500 n8n public workflows sample JSON, CSV & AI-node ecosystem benchmarks (by Gridline Labs)",
+    "path": "n8n/kasparlam-n8n-workflows-json-sample/",
+    "type": "repo",
+    "repoUrl": "https://github.com/kasparlam/n8n-workflows-json-sample",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1476392366",
+    "title": "nhannt-studio",
+    "tool": "n8n",
+    "tags": [],
+    "description": "nhannt Studio — Python Automation, n8n & Google Sheets Workflows, and Fast Landing Pages",
+    "path": "n8n/ngrey9-nhannt-studio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/NGrey9/nhannt-studio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1019121318",
+    "title": "AEC-Tenders",
+    "tool": "n8n",
+    "tags": [
+      "aec",
+      "automation",
+      "brazil",
+      "construction-tech",
+      "govtech",
+      "n8n",
+      "n8n-community-node",
+      "pncp",
+      "public-procurement",
+      "typescript"
+    ],
+    "description": "Custom n8n node for automating public procurement workflows via PNCP API in Brazil. Ideal for engineering, construction, and gov sales automation.",
+    "path": "n8n/tjsasakifln-aec-tenders/",
+    "type": "repo",
+    "repoUrl": "https://github.com/tjsasakifln/AEC-Tenders",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1479982043",
+    "title": "b2b-permits-formd-mcp-workflows",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "b2b-leads",
+      "claude-desktop",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n",
+      "sec-edgar"
+    ],
+    "description": "Official MCP Registry configs & n8n Slack workflows for US Building Permits, TX Sales Tax & SEC Form D KYB",
+    "path": "n8n/luxiaolei-b2b-permits-formd-mcp-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483116616",
+    "title": "apify-n8n-b2b-lead-pipeline",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "automation",
+      "b2b",
+      "lead-generation",
+      "n8n"
+    ],
+    "description": "Free n8n workflow & Python pipeline chaining Google Maps Scraper -> B2B Domain/WhatsApp Enricher -> ATS Hiring Tech Stack Extractor (Apify).",
+    "path": "n8n/utkarshvithal-apify-n8n-b2b-lead-pipeline/",
+    "type": "repo",
+    "repoUrl": "https://github.com/utkarshvithal/apify-n8n-b2b-lead-pipeline",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483523482",
+    "title": "n8n-social-media-assistant",
+    "tool": "n8n",
+    "tags": [],
+    "description": "A set of three n8n workflows that help a small shop run its social media. They write captions, sort customer comments, draft replies, and tell the owner when a post is ready. A human approves everything. Nothing is posted automatically.",
+    "path": "n8n/janjocefjuan-n8n-social-media-assistant/",
+    "type": "repo",
+    "repoUrl": "https://github.com/janjocefjuan/n8n-social-media-assistant",
+    "source": "github-discovery"
   }
 ]

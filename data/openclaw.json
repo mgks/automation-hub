@@ -30773,5 +30773,119 @@
     "type": "repo",
     "repoUrl": "https://github.com/maomyu/motion3d-mcp",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483832158",
+    "title": "jnbox-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "antigravity-skills",
+      "claude-code",
+      "deepseek-harness",
+      "email-automation",
+      "human-in-the-loop",
+      "jnbox",
+      "nextclaw",
+      "openclaw",
+      "rfq-automation",
+      "wechat-draft",
+      "wechat-official-account",
+      "workflow-automation"
+    ],
+    "description": "让 AI Agent 通过 jnbox 准备公众号草稿、整理留言待审和汇总线索，在工作台核对结果。 Agent Skill for WeChat Official Account drafts and comment review, with email and lead workflows.",
+    "path": "openclaw/liangyouyiji-dev-jnbox-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/liangyouyiji-dev/jnbox-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484271656",
+    "title": "meshnet-tls-front-door",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "meshnet",
+      "nordvpn",
+      "openclaw",
+      "tls"
+    ],
+    "description": "OpenClaw skill: HTTPS in front of a loopback-only service, reached over NordVPN Meshnet (not Tailscale).",
+    "path": "openclaw/phyrex-net-meshnet-tls-front-door/",
+    "type": "repo",
+    "repoUrl": "https://github.com/phyrex-net/meshnet-tls-front-door",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1253353088",
+    "title": "github-publisher",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "github-publishing",
+      "openclaw"
+    ],
+    "description": "Publish local agent skills as clean, installable, promotion-ready single-skill GitHub repositories.",
+    "path": "openclaw/chemny-github-publisher/",
+    "type": "repo",
+    "repoUrl": "https://github.com/chemny/github-publisher",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484275673",
+    "title": "remote-cdp-browser-profile",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "mcp",
+      "openclaw"
+    ],
+    "description": "OpenClaw skill: drive a remote Chrome over CDP from another machine.",
+    "path": "openclaw/phyrex-net-remote-cdp-browser-profile/",
+    "type": "repo",
+    "repoUrl": "https://github.com/phyrex-net/remote-cdp-browser-profile",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484275597",
+    "title": "honest-checks",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "mcp",
+      "openclaw"
+    ],
+    "description": "OpenClaw skill: health checks, monitors and gates that cannot return a plausible nothing.",
+    "path": "openclaw/phyrex-net-honest-checks/",
+    "type": "repo",
+    "repoUrl": "https://github.com/phyrex-net/honest-checks",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484248549",
+    "title": "public-domain-match-cut",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "cc0",
+      "claude-code",
+      "cursor",
+      "ffmpeg",
+      "match-cut",
+      "montage",
+      "museum",
+      "openclaw",
+      "public-domain",
+      "video-editing",
+      "wikimedia-commons"
+    ],
+    "description": "Agent skill that builds a short match-cut video from public-domain and CC0 museum and archive images. One shape stays in the same spot while the picture changes. It checks each licence, aligns the shots, and renders an mp4 plus credits. Works with Claude Code, Cursor and similar agents.",
+    "path": "openclaw/arm-pz-public-domain-match-cut/",
+    "type": "repo",
+    "repoUrl": "https://github.com/arm-pz/public-domain-match-cut",
+    "source": "github-discovery"
   }
 ]
