@@ -78548,5 +78548,166 @@
     "type": "repo",
     "repoUrl": "https://github.com/janjocefjuan/n8n-social-media-assistant",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484447096",
+    "title": "b2b-web-intel-mcp-n8n-templates",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "mcp-server",
+      "n8n",
+      "rapidapi",
+      "sec-edgar",
+      "seo-audit",
+      "shopify-scraper"
+    ],
+    "description": "MCP Server configs, n8n workflows & REST API templates for B2B Website SEO/GEO Audits, Shopify Store Intel, SEC EDGAR & Broken Link Monitoring",
+    "path": "n8n/rodman682262-b2b-web-intel-mcp-n8n-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/rodman682262/b2b-web-intel-mcp-n8n-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485397323",
+    "title": "school-supplies-inventory-and-purchasing-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflows for inventory tracking, owner-approved purchase orders, and delivery confirmation.",
+    "path": "n8n/gn-codes-school-supplies-inventory-and-purchasing-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/gn-codes/school-supplies-inventory-and-purchasing-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485422426",
+    "title": "n8n-b2b-lead-gen-templates",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "automation",
+      "b2b-leads",
+      "enrichment",
+      "lead-generation",
+      "mcp",
+      "n8n",
+      "n8n-templates",
+      "open-data",
+      "shopify"
+    ],
+    "description": "Free zero-proxy n8n B2B lead generation & enrichment workflows (10 templates + Standby MCP endpoints)",
+    "path": "n8n/akramsemekte-n8n-b2b-lead-gen-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Akramsemekte/n8n-b2b-lead-gen-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1438177428",
+    "title": "Cargo-Email-Automation",
+    "tool": "n8n",
+    "tags": [
+      "ai",
+      "automation",
+      "excel",
+      "n8n",
+      "outlook"
+    ],
+    "description": "n8n workflow that classifies shipment emails with AI, logs them to Excel and sends customer reports",
+    "path": "n8n/sandhya192005-cargo-email-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Sandhya192005/Cargo-Email-Automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485410929",
+    "title": "ai-food-safety-temperature-checker",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI Food Safety Temperature Checker — n8n workflow that checks a restaurant's daily temperature log against FDA Food Code thresholds and writes a corrective-action brief for flagged units. Live tests 5/5 PASS.",
+    "path": "n8n/fahadaiforge-ai-food-safety-temperature-checker/",
+    "type": "repo",
+    "repoUrl": "https://github.com/FahadAIForge/ai-food-safety-temperature-checker",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1482140297",
+    "title": "Mini-Agent",
+    "tool": "n8n",
+    "tags": [],
+    "description": "N8N Workflow AI ",
+    "path": "n8n/nazim-assdi-mini-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/nazim-assdi/Mini-Agent",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1473791911",
+    "title": "railwatch-webhook-starter",
+    "tool": "n8n",
+    "tags": [
+      "bestbuy-monitor",
+      "change-detection",
+      "discord-monitor",
+      "hmac-sha256",
+      "n8n",
+      "n8n-workflow",
+      "price-drop-alert",
+      "restock-monitor",
+      "webhook-signature",
+      "website-change-monitor"
+    ],
+    "description": "Verify RailWatch signed webhooks (HMAC-SHA256) and relay Best Buy open-box, price drop, restock and rent drop alerts to Discord or n8n. Python and Node receivers, importable n8n workflow, no dependencies.",
+    "path": "n8n/benthepythondev00-railwatch-webhook-starter/",
+    "type": "repo",
+    "repoUrl": "https://github.com/benthepythondev00/railwatch-webhook-starter",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485260035",
+    "title": "outreach-engine",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "email-outreach",
+      "google-sheets",
+      "n8n",
+      "workflow"
+    ],
+    "description": "n8n workflows + Google Sheets templates for approval-gated, rate-limited cold email outreach with opt-outs and reply detection (MIT)",
+    "path": "n8n/tomasarancibia1-outreach-engine/",
+    "type": "repo",
+    "repoUrl": "https://github.com/TomasArancibia1/outreach-engine",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1481531485",
+    "title": "foxapis-n8n-funding-to-slack",
+    "tool": "n8n",
+    "tags": [
+      "api",
+      "automation",
+      "foxapis",
+      "n8n",
+      "n8n-workflow",
+      "sec-filings",
+      "slack"
+    ],
+    "description": "n8n workflows: new SEC Form D raises and US layoff notices to Slack or Google Sheets, using the FoxAPIs API",
+    "path": "n8n/osakasaul-foxapis-n8n-funding-to-slack/",
+    "type": "repo",
+    "repoUrl": "https://github.com/OsakaSaul/foxapis-n8n-funding-to-slack",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485376106",
+    "title": "AI-Social-Media-Agent",
+    "tool": "n8n",
+    "tags": [],
+    "description": "An n8n-based AI social media workflow for HF.STACK, designed to generate LinkedIn, X and Instagram posts with branded images, human approval, content scheduling and automated validation. Developed using the SpecFirst approach for IEC Agentic AI Portfolio Project 01.",
+    "path": "n8n/hijabfareed-ai-social-media-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hijabfareed/AI-Social-Media-Agent",
+    "source": "github-discovery"
   }
 ]

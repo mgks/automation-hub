@@ -30887,5 +30887,59 @@
     "type": "repo",
     "repoUrl": "https://github.com/arm-pz/public-domain-match-cut",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484855056",
+    "title": "muse-wechat-ilink-client",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Muse skill：自研薄客户端把个人微信接到 Muse，只调腾讯官方 iLink API，不用 OpenClaw、不用第三方桥",
+    "path": "openclaw/billwonghk-muse-wechat-ilink-client/",
+    "type": "repo",
+    "repoUrl": "https://github.com/billwonghk/muse-wechat-ilink-client",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1179037910",
+    "title": "XyvaClaw",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agent",
+      "ai-assistant",
+      "automation",
+      "chatbot",
+      "chinese",
+      "deepseek",
+      "email-automation",
+      "feishu",
+      "lark",
+      "llm",
+      "one-click-deploy",
+      "open-source",
+      "openclaw",
+      "pdf-processor",
+      "ppt-generator",
+      "productivity",
+      "self-evolution",
+      "skills",
+      "tts",
+      "voice-assistant"
+    ],
+    "description": "Self-evolving AI assistant platform with 42+ skills, 5-level model fallback, lossless context, deep Feishu/Lark integration. One-click deploy. 自我进化的 AI 助手平台，一键部署。",
+    "path": "openclaw/xyva-yuangui-xyvaclaw/",
+    "type": "repo",
+    "repoUrl": "https://github.com/xyva-yuangui/XyvaClaw",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1481311905",
+    "title": "agents",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "OpenClaw workspace: sub-agents and skills",
+    "path": "openclaw/otium-hq-agents/",
+    "type": "repo",
+    "repoUrl": "https://github.com/otium-hq/agents",
+    "source": "github-discovery"
   }
 ]
