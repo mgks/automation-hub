@@ -78709,5 +78709,161 @@
     "type": "repo",
     "repoUrl": "https://github.com/hijabfareed/AI-Social-Media-Agent",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468408388",
+    "title": "n8n-automation-portfolio",
+    "tool": "n8n",
+    "tags": [],
+    "description": "My journey building workflow automation projects using n8n.",
+    "path": "n8n/atikasetiyawati-n8n-automation-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/atikasetiyawati/n8n-automation-portfolio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486607856",
+    "title": "martech-stack-cost-optimizer",
+    "tool": "n8n",
+    "tags": [],
+    "description": "MBA capstone concept: analysing a marketing tool stack (sample data) to cut unused seats. Offline calculator + n8n/Claude workflow design. Built with AI assistance.",
+    "path": "n8n/sumanthkouloju-martech-stack-cost-optimizer/",
+    "type": "repo",
+    "repoUrl": "https://github.com/sumanthkouloju/martech-stack-cost-optimizer",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486597090",
+    "title": "AI-Workflow-AI-Powered-LinkedIn-Post-Generator",
+    "tool": "n8n",
+    "tags": [],
+    "description": " build an AI-Powered LinkedIn Post Generator using Lovable. The application should take an article URL from the user and send it to n8n through a webhook. The n8n workflow should use AI to read and summarize the article, turn it into an interesting LinkedIn post, and then publish it automatically to LinkedIn.",
+    "path": "n8n/pooja650650-ai-workflow-ai-powered-linkedin-post-generator/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Pooja650650/AI-Workflow-AI-Powered-LinkedIn-Post-Generator",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486590586",
+    "title": "n8n-workflows",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "integration",
+      "json",
+      "low-code",
+      "n8n",
+      "scraping",
+      "telegram-bot",
+      "workflow"
+    ],
+    "description": "Готовые n8n-воркфлоу: TG-уведомления, RSS в Telegram, вебхук-алерты, парсинг по расписанию. Импорт одним файлом + валидатор",
+    "path": "n8n/geregor-n8n-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/geregor/n8n-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1195993152",
+    "title": "n8n-ai-agent-delegator",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "llm",
+      "multi-agent",
+      "n8n",
+      "orchestration"
+    ],
+    "description": "Example n8n request routing and specialist workflows. Approval points need implementation and testing.",
+    "path": "n8n/lorenzespinosa-n8n-ai-agent-delegator/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lorenzespinosa/n8n-ai-agent-delegator",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1195992358",
+    "title": "n8n-error-handling-pattern",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "error-handling",
+      "n8n",
+      "reliability",
+      "retry"
+    ],
+    "description": "Example n8n retry, dead-letter, fallback and audit-event workflow patterns. Configure and test before use.",
+    "path": "n8n/lorenzespinosa-n8n-error-handling-pattern/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lorenzespinosa/n8n-error-handling-pattern",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1197031262",
+    "title": "openclaw-n8n-stack",
+    "tool": "n8n",
+    "tags": [
+      "docker",
+      "mcp",
+      "multi-agent",
+      "n8n",
+      "openclaw"
+    ],
+    "description": "Example Docker Compose setup combining OpenClaw, n8n and PostgreSQL. Review configuration and workflow behavior before use.",
+    "path": "n8n/lorenzespinosa-openclaw-n8n-stack/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lorenzespinosa/openclaw-n8n-stack",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1196612981",
+    "title": "openphone-n8n-connector",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "n8n",
+      "openphone",
+      "sms",
+      "telephony"
+    ],
+    "description": "Example n8n workflows for OpenPhone events, contact sync and SMS drafting. Review consent and approval handling before use.",
+    "path": "n8n/lorenzespinosa-openphone-n8n-connector/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lorenzespinosa/openphone-n8n-connector",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484011952",
+    "title": "flowvault-by-zylix",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "b2b",
+      "digital-products",
+      "n8n",
+      "python"
+    ],
+    "description": "Production-ready AI automation workflows, clinic print kits, and B2B outbound systems.",
+    "path": "n8n/zylix-lab-flowvault-by-zylix/",
+    "type": "repo",
+    "repoUrl": "https://github.com/zylix-lab/flowvault-by-zylix",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486570207",
+    "title": "n8n-ops-agent",
+    "tool": "n8n",
+    "tags": [
+      "ai-agent",
+      "automation",
+      "claude",
+      "human-in-the-loop",
+      "mcp",
+      "n8n"
+    ],
+    "description": "A Claude operations agent inside n8n whose tools are n8n workflows. Reads run freely, every write waits for a person to approve, every call is logged, and the read tools are served over MCP.",
+    "path": "n8n/isaiahbjork-n8n-ops-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/isaiahbjork/n8n-ops-agent",
+    "source": "github-discovery"
   }
 ]

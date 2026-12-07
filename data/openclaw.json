@@ -30941,5 +30941,172 @@
     "type": "repo",
     "repoUrl": "https://github.com/otium-hq/agents",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486604660",
+    "title": "outrcore-mcp",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Official OutrCore MCP server, OpenClaw ClawHub skill, and ERC-8004 agent manifest (Strict ZDR, x402 Base USDC)",
+    "path": "openclaw/outrcore-outrcore-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/outrcore/outrcore-mcp",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486593870",
+    "title": "mailbox-bot-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "certified-mail",
+      "claude-code",
+      "cursor",
+      "mcp",
+      "openclaw",
+      "postal-mail",
+      "skills-sh",
+      "usps"
+    ],
+    "description": "Official Agent Skills (skills.sh + Context7) for mailbox.bot — send USPS & FedEx letters, certified mail, batch postcards, and manage AI agent physical mailboxes.",
+    "path": "openclaw/arbengine-mailbox-bot-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/arbengine/mailbox-bot-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486600118",
+    "title": "monthly-annual-report-ppt",
+    "tool": "openclaw",
+    "tags": [
+      "openclaw",
+      "openclaw-skill",
+      "ppt",
+      "presentation",
+      "report",
+      "skill"
+    ],
+    "description": "月度/年度工作汇报PPT制作技能（OpenClaw Skill）：公司模版+ppt-master骨架+图文并茂+微软雅黑+大字体高对比+3D玻璃化+深浅双风格，含完整流程、内容纪律与踩坑清单",
+    "path": "openclaw/huliangfox-monthly-annual-report-ppt/",
+    "type": "repo",
+    "repoUrl": "https://github.com/huliangfox/monthly-annual-report-ppt",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484929335",
+    "title": "gskills",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Opinionated open-source personal agent skill set and @gskills/core local skill resolver for Claude Code, Codex, and OpenClaw.",
+    "path": "openclaw/garrytan-gskills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/garrytan/gskills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1480059157",
+    "title": "openclaw-posttu-skills",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "clawhub",
+      "fansly-api",
+      "fanvue-api",
+      "mcp",
+      "onlyfans-api",
+      "openclaw",
+      "posttu",
+      "social-media-api",
+      "social-media-scraper"
+    ],
+    "description": "First-party modular OpenClaw & ClawHub skills (posttu, posttu-platform, posttu-scraper) for Posttu's 650+ MCP tools across 18+ platforms.",
+    "path": "openclaw/posttu-openclaw-posttu-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/posttu/openclaw-posttu-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486560172",
+    "title": "skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "cursor",
+      "deploy",
+      "mcp",
+      "rss",
+      "wechat"
+    ],
+    "description": "让 AI agent 会追公众号、追十个平台的博主、会部署上线 | Agent Skills for Claude Code, Codex, Cursor, OpenClaw",
+    "path": "openclaw/tmwgsicp-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/tmwgsicp/skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1222221500",
+    "title": "FTAgentSkills",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "op ReactUnity with ai( opencode,openclaw)",
+    "path": "openclaw/redcool-ftagentskills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/redcool/FTAgentSkills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1249113627",
+    "title": "115-netdisk-skill",
+    "tool": "openclaw",
+    "tags": [
+      "115",
+      "ai-agent",
+      "codex",
+      "openclaw",
+      "skill"
+    ],
+    "description": "给 Codex / AI Agent 使用的 115 网盘 Skill，支持扫码登录、目录浏览、文件搜索与离线下载。",
+    "path": "openclaw/chongchong59699-115-netdisk-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/chongchong59699/115-netdisk-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1167247257",
+    "title": "opus-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "openclaw",
+      "openclaw-skills",
+      "short-form-video",
+      "social-media",
+      "video-editing"
+    ],
+    "description": "Official OpusClip skill for AI coding agents — clip long videos and post to social, from Claude Code, Codex, OpenClaw, or Claude.ai. Bundled CLI, bring your own API key.",
+    "path": "openclaw/opus-pro-opus-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/opus-pro/opus-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486517827",
+    "title": "openclawzhangchong",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "AI agent skills: one-click Douyin voice-clone video (Seed-VC + Whisper + red subtitle + talking-head)",
+    "path": "openclaw/openclawzhangchong-openclawzhangchong/",
+    "type": "repo",
+    "repoUrl": "https://github.com/openclawzhangchong/openclawzhangchong",
+    "source": "github-discovery"
   }
 ]
