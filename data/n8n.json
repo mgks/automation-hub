@@ -78865,5 +78865,134 @@
     "type": "repo",
     "repoUrl": "https://github.com/isaiahbjork/n8n-ops-agent",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1488247640",
+    "title": "flowforge",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Natural-language automations as Flowise flows, n8n workflows and Python scripts — validated, self-correcting, dry-run.",
+    "path": "n8n/geetichahal-flowforge/",
+    "type": "repo",
+    "repoUrl": "https://github.com/geetichahal/flowforge",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1488246136",
+    "title": "n8n-customer-order-processing-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "End-to-end n8n order processing automation with order validation, inventory checks, approval workflows, Google Sheets tracking, Gmail notifications, and error responses.",
+    "path": "n8n/ayshaakhtar-n8n-customer-order-processing-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Ayshaakhtar/n8n-customer-order-processing-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1480445254",
+    "title": "lead-approval-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow that qualifies website leads, saves them in Supabase and gets sales approval in Slack before replying",
+    "path": "n8n/mohamadsfares-lead-approval-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mohamadsfares/lead-approval-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485065948",
+    "title": "MaherAlghazawi.github.io",
+    "tool": "n8n",
+    "tags": [
+      "ai-engineering",
+      "bilingual",
+      "github-pages",
+      "jekyll",
+      "n8n",
+      "portfolio",
+      "workflow-automation"
+    ],
+    "description": "Bilingual portfolio of AI applications, workflow automation, and integration case studies.",
+    "path": "n8n/maheralghazawi-maheralghazawi.github.io/",
+    "type": "repo",
+    "repoUrl": "https://github.com/MaherAlghazawi/MaherAlghazawi.github.io",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1488229312",
+    "title": "n8n-anzahlungsrechnung",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n-Workflow: Anzahlungsrechnung nach gewonnenem Auftrag in Pipedrive, mit KI-Prüfung",
+    "path": "n8n/vlabogac-png-n8n-anzahlungsrechnung/",
+    "type": "repo",
+    "repoUrl": "https://github.com/vlabogac-png/n8n-anzahlungsrechnung",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1488213239",
+    "title": "lead-intake-n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow: captures website leads, validates them, saves to Google Sheets, alerts the owner by email and replies instantly.",
+    "path": "n8n/zahidai234-lead-intake-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/zahidai234/lead-intake-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1173407082",
+    "title": "n8n-workflow-collection",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Automated collection of n8n workflows from official API and community GitHub repositories",
+    "path": "n8n/creativeunbound-n8n-workflow-collection/",
+    "type": "repo",
+    "repoUrl": "https://github.com/creativeunbound/n8n-workflow-collection",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1474557036",
+    "title": "signalradar-n8n-workflow",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Ready-to-import n8n workflow template for B2B competitor churn & buying intent radar",
+    "path": "n8n/seanxin126-signalradar-n8n-workflow/",
+    "type": "repo",
+    "repoUrl": "https://github.com/seanxin126/signalradar-n8n-workflow",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1488073057",
+    "title": "jistudiodev",
+    "tool": "n8n",
+    "tags": [
+      "1688-scraper",
+      "apify",
+      "ecommerce-api",
+      "goofish",
+      "mcp-server",
+      "n8n-workflows",
+      "shopee-scraper",
+      "tiktok-shop",
+      "tokopedia-scraper",
+      "vinted-scraper"
+    ],
+    "description": "JiStudio Developer Hub — 25+ Zero-Proxy Apify Scrapers (Vinted, Tokopedia, Shopee, TikTok Shop, Goofish, 1688, B2B), MCP Servers & n8n Workflows",
+    "path": "n8n/jistudiodev-jistudiodev/",
+    "type": "repo",
+    "repoUrl": "https://github.com/jistudiodev/jistudiodev",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1488209007",
+    "title": "n8n-node-onoffice",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Nœud n8n privé pour l'API onOffice : signe chaque requête (HMAC v2) avec un jeton et un secret rangés dans un credential chiffré, jamais visibles dans un workflow ni une exécution",
+    "path": "n8n/aden-pixel30-n8n-node-onoffice/",
+    "type": "repo",
+    "repoUrl": "https://github.com/aden-pixel30/n8n-node-onoffice",
+    "source": "github-discovery"
   }
 ]
