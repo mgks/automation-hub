@@ -31616,5 +31616,183 @@
     "type": "repo",
     "repoUrl": "https://github.com/maxgfr/harness-action",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1356896652",
+    "title": "openclaw-study",
+    "tool": "openclaw",
+    "tags": [
+      "agent-tuning",
+      "ai-agent",
+      "llm",
+      "openclaw",
+      "skill-enhancement",
+      "troubleshooting"
+    ],
+    "description": "Personal practice notes for enhancing OpenClaw Agent. Configuration tuning, skill modification, troubleshooting and optimization records. Not official repository.   增强 OpenClaw Agent 的个人实践笔记，包含配置调优、技能修改、故障排查与优化记录，非官方仓库。",
+    "path": "openclaw/hdlinj-openclaw-study/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hdlinj/openclaw-study",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1167296906",
+    "title": "marketing-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "cursor",
+      "growth-marketing",
+      "marketing",
+      "seo",
+      "skills-sh",
+      "vibe-coding"
+    ],
+    "description": "Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, paid ads, channels, and strategies. Add project context; get tailored, production-ready output. Cursor, Claude Code, OpenClaw — no lock-in.",
+    "path": "openclaw/kostja94-marketing-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/kostja94/marketing-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492040869",
+    "title": "haix-skills",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "brokerage",
+      "claude-skills",
+      "insurance",
+      "openclaw"
+    ],
+    "description": "Open-source insurance brokerage skills for AI agents (SKILL.md format), extracted and generalized from Heysen AIX.",
+    "path": "openclaw/chy3xyz-haix-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/chy3xyz/haix-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1182308792",
+    "title": "aisense-free-public-rest-apis",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "claude-skill",
+      "claude-skills",
+      "free-api",
+      "free-apis",
+      "javascript",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "no-auth",
+      "openai-tools",
+      "openclaw-skill",
+      "openclaw-skills",
+      "public-api",
+      "public-apis",
+      "python",
+      "python3",
+      "rest-api",
+      "rest-apis"
+    ],
+    "description": "Free public REST APIs from AI SENSE AS, with no account or API key: encoding, hashing, time, QR codes and barcodes, images, PDF, audio and music, and agent workflows, plus a free MCP server, skills for Claude and OpenClaw, and clients for Python, JavaScript and OpenAI function calling.",
+    "path": "openclaw/aisenseapi-aisense-free-public-rest-apis/",
+    "type": "repo",
+    "repoUrl": "https://github.com/aisenseapi/aisense-free-public-rest-apis",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492569740",
+    "title": "mushroom-forecast",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "claude-skills",
+      "foraging",
+      "gpt-actions",
+      "mushroom-forecast",
+      "mycology",
+      "openapi",
+      "openclaw",
+      "python"
+    ],
+    "description": "Open AI Agent Skill for Mushroom Forecast — query daily wild mushroom fruiting forecasts across 51 countries and control the mobile app via LAN/Tailscale. Ready for Claude, OpenClaw, Antigravity, and Custom GPTs.",
+    "path": "openclaw/askie-mushroom-forecast/",
+    "type": "repo",
+    "repoUrl": "https://github.com/askie/mushroom-forecast",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1489222237",
+    "title": "openclaw-x-apikey",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "comfyui",
+      "image-generation",
+      "openai-compatible",
+      "openclaw",
+      "openclaw-skill",
+      "tts"
+    ],
+    "description": "OpenClaw & AI Agent Skill for X-APIKEY (x-apikey.com) — Live OpenAI-compatible LLMs, 4K Image Gen, XVoice TTS/STT, ComfyUI & B2B Digital SKUs",
+    "path": "openclaw/thieuhoangviet-openclaw-x-apikey/",
+    "type": "repo",
+    "repoUrl": "https://github.com/thieuhoangviet/openclaw-x-apikey",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1133972882",
+    "title": "skills",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "个人 Agent Skills 集合，兼容 Claude Code / Codex / OpenClaw",
+    "path": "openclaw/zkl2333-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/zkl2333/skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1483623638",
+    "title": "rostido-agent-plugins",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "cursor-plugin",
+      "gemini-cli-extension",
+      "mcp",
+      "social-media"
+    ],
+    "description": "Rostido for AI agents: Gemini CLI extension, Cursor plugin and SKILL.md for Hermes and OpenClaw. Schedule posts, reply to comments and DMs, read analytics.",
+    "path": "openclaw/mmriz16-rostido-agent-plugins/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mmriz16/rostido-agent-plugins",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1237690786",
+    "title": "antwork-skills",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "antwork",
+      "claude-code",
+      "claude-skills",
+      "mcp",
+      "mcp-server",
+      "openclaw",
+      "scheduling",
+      "social-media",
+      "social-media-scheduler"
+    ],
+    "description": "Agent skills for the Antwork MCP server: plan, schedule, publish and analyze social posts from Claude, ChatGPT, OpenClaw or any MCP agent. Router + 8 skills + 5 audit agents.",
+    "path": "openclaw/polynode-co-antwork-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/polynode-co/antwork-skills",
+    "source": "github-discovery"
   }
 ]

@@ -79372,5 +79372,142 @@
     "type": "repo",
     "repoUrl": "https://github.com/alexandrmotologa/sop2flow",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492712810",
+    "title": "genmagic-n8n-video-workflows",
+    "tool": "n8n",
+    "tags": [
+      "ai-video",
+      "genmagic",
+      "n8n",
+      "n8n-workflow",
+      "seedance",
+      "veo-3",
+      "video-automation"
+    ],
+    "description": "5 production multi-node n8n AI video workflow templates (Veo 3.1 Lite, Seedance 2.5, HappyWan, Grok Imagine) with async polling & cost logging",
+    "path": "n8n/founden-bot-genmagic-n8n-video-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/founden-bot/genmagic-n8n-video-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485773200",
+    "title": "dataengine-examples",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "automation",
+      "data-engineering",
+      "data-quality",
+      "data-validation",
+      "deduplication",
+      "developer-tools",
+      "n8n",
+      "workflow-testing"
+    ],
+    "description": "Ready-to-run example inputs for DataEngine Apify Actors: Dataset Quality Gate (dedup, validation, quality score) and AI Crash Simulator (n8n workflow failure simulation).",
+    "path": "n8n/dataenginehq-dataengine-examples/",
+    "type": "repo",
+    "repoUrl": "https://github.com/dataenginehq/dataengine-examples",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492697592",
+    "title": "Xero-accounting-software-ai-financial-automation-and-reporting",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI-powered financial reporting and workflow automation integrating Xero, n8n, GroqCloud, QuickChart, Slack and Gmail. Features automated financial analysis, visual dashboards, scheduled reporting and error monitoring.",
+    "path": "n8n/cindy3885-xero-accounting-software-ai-financial-automation-and-reporting/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Cindy3885/Xero-accounting-software-ai-financial-automation-and-reporting",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492706448",
+    "title": "youtube-video-summary-pdf-n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow that turns a YouTube video link into a PDF summary using Apify, Google Gemini, Google Docs and Google Drive.",
+    "path": "n8n/shukranticpatil-23-youtube-video-summary-pdf-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/shukranticpatil-23/youtube-video-summary-pdf-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1158313195",
+    "title": "n8n-Quotes-Automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Generates quotes everyday pushed to the repository using an n8n workflow. Purpose is to learn GitHub integrations in n8n.",
+    "path": "n8n/glyphicguy-n8n-quotes-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/GlyphicGuy/n8n-Quotes-Automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492697104",
+    "title": "recruitment-workflow-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n-based HR recruitment workflow automation",
+    "path": "n8n/anikaranth-29-recruitment-workflow-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/anikaranth-29/recruitment-workflow-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1489689598",
+    "title": "n8n-lead-capture-crm-whatsapp",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow",
+    "path": "n8n/teamcaligex-eng-n8n-lead-capture-crm-whatsapp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/teamcaligex-eng/n8n-lead-capture-crm-whatsapp",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492655504",
+    "title": "ai-customer-feedback-tool",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI-powered automated review analytics workflow automation pipeline in N8N that uses Gemini API to analyze customer feedback for sentiment, recurring issues and insights, with results organized and stored in a Google Sheets for review and analysis",
+    "path": "n8n/aaryankalra-ai-customer-feedback-tool/",
+    "type": "repo",
+    "repoUrl": "https://github.com/aaryankalra/ai-customer-feedback-tool",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492697922",
+    "title": "mcp-vin-integrations",
+    "tool": "n8n",
+    "tags": [
+      "n8n",
+      "node-red",
+      "open-webui",
+      "postman",
+      "vehicle-data",
+      "vin-decoder",
+      "windmill"
+    ],
+    "description": "Free MCP.vin vehicle research workflows and tools for n8n, Node-RED, Postman, Open WebUI and Windmill",
+    "path": "n8n/keptlive-mcp-vin-integrations/",
+    "type": "repo",
+    "repoUrl": "https://github.com/keptlive/mcp-vin-integrations",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492588434",
+    "title": "n8n-automation-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Production n8n workflows: Slack lead routing, WhatsApp-Slack bridge, AI calling agent tools, monitoring",
+    "path": "n8n/thanushri37-n8n-automation-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/thanushri37/n8n-automation-workflows",
+    "source": "github-discovery"
   }
 ]
