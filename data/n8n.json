@@ -79670,5 +79670,189 @@
     "type": "repo",
     "repoUrl": "https://github.com/yeyouya2-eng/ai-procurement-recon-copilot",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1286720135",
+    "title": "kunavo-examples",
+    "tool": "n8n",
+    "tags": [
+      "ai-gateway",
+      "claude-api",
+      "gemini-api",
+      "llm-gateway",
+      "openai-compatible",
+      "openrouter-alternative"
+    ],
+    "description": "Runnable examples for Kunavo — Claude, GPT and media through one API; migration scripts, endpoint checks and n8n workflows",
+    "path": "n8n/cooldk-kunavo-examples/",
+    "type": "repo",
+    "repoUrl": "https://github.com/cooldk/kunavo-examples",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1494941522",
+    "title": "token-unlock-alert",
+    "tool": "n8n",
+    "tags": [
+      "bitquery",
+      "bnb-chain",
+      "crypto-alerts",
+      "graphql",
+      "n8n",
+      "python",
+      "solana",
+      "telegram-bot",
+      "token-unlock"
+    ],
+    "description": "Telegram alert when a token leaves a team or presale wallet before its announced unlock date. n8n workflow and Python stream script for Solana and BNB Chain.",
+    "path": "n8n/bitquery-token-unlock-alert/",
+    "type": "repo",
+    "repoUrl": "https://github.com/bitquery/token-unlock-alert",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1476857344",
+    "title": "autonomiq",
+    "tool": "n8n",
+    "tags": [],
+    "description": "An AI-native, open-source workflow automation platform and n8n alternative. Build visual workflows, orchestrate autonomous AI agents, integrate APIs, and automate complex tasks using a powerful execution engine.",
+    "path": "n8n/srujan3208-autonomiq/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Srujan3208/autonomiq",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1494323639",
+    "title": "n8n-nodes-netlicensing",
+    "tool": "n8n",
+    "tags": [
+      "entitlement",
+      "floating-licenses",
+      "labs64",
+      "license-management",
+      "licensing",
+      "licensing-as-a-service",
+      "n8n",
+      "n8n-community-node-package",
+      "n8n-node",
+      "n8n-nodes",
+      "netlicensing",
+      "no-code",
+      "node-locked",
+      "pay-per-use",
+      "software-licensing",
+      "subscription",
+      "typescript",
+      "validation",
+      "workflow-automation"
+    ],
+    "description": "Official n8n community node for Labs64 NetLicensing: validate licenses and manage products, licensees and licenses in your workflows.",
+    "path": "n8n/labs64-n8n-nodes-netlicensing/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Labs64/n8n-nodes-netlicensing",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1494919487",
+    "title": "google-ads-creative-review",
+    "tool": "n8n",
+    "tags": [
+      "ads-transparency-center",
+      "apify",
+      "competitor-analysis",
+      "csv-viewer",
+      "google-ads",
+      "n8n-workflow"
+    ],
+    "description": "Review Google Ads Transparency Center exports by first shown date and format. Offline CSV/JSON viewer, 40 example ads and an optional n8n workflow by AdScope Data.",
+    "path": "n8n/lookfree-google-ads-creative-review/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lookfree/google-ads-creative-review",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1406236835",
+    "title": "AI-Automated-Projects",
+    "tool": "n8n",
+    "tags": [
+      "ai",
+      "api",
+      "api-client",
+      "api-gateway",
+      "api-integration",
+      "apis-json",
+      "automation",
+      "automation-tools",
+      "n8n-automation",
+      "n8n-workflow",
+      "workflow-automation"
+    ],
+    "description": "n8n workflow automation projects that connect REST APIs, Google Sheets and Gmail to automate form intake, client data enrichment and email notifications.",
+    "path": "n8n/divyabasantray-ai-automated-projects/",
+    "type": "repo",
+    "repoUrl": "https://github.com/DivyaBasantray/AI-Automated-Projects",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1438092860",
+    "title": "ai-model-retirement-scanner",
+    "tool": "n8n",
+    "tags": [
+      "anthropic",
+      "cli",
+      "deprecation",
+      "github-actions",
+      "gpt-4o",
+      "llm",
+      "n8n",
+      "openai"
+    ],
+    "description": "Find AI model IDs being shut down (gpt-4o, gpt-4.1, whisper-1, Claude Sonnet 4.5, Gemini previews) in code, config and n8n workflows. Offline CLI with a CI exit code.",
+    "path": "n8n/donrulezz-ai-model-retirement-scanner/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Donrulezz/ai-model-retirement-scanner",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1493676091",
+    "title": "Integrated-business-operations-and-AI-intelligence",
+    "tool": "n8n",
+    "tags": [],
+    "description": "End-to-end business integration & automation project using Hubspot, Make, GroqCloud, Xero, Zendesk, n8n, Google Sheets, Gmail, Slack & Telegram. Demonstrates connected marketing, lead management, sales, customer support, & financial workflows, with AI-powered business intelligence, performance analysis, insights & automated management reporting.",
+    "path": "n8n/cindy3885-integrated-business-operations-and-ai-intelligence/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Cindy3885/Integrated-business-operations-and-AI-intelligence",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1494905908",
+    "title": "n8n-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n Workflow Repository",
+    "path": "n8n/surekha2000-n8n-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/surekha2000/n8n-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1477707953",
+    "title": "autopilotever-n8n-templates",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "ai-automation",
+      "automation",
+      "n8n",
+      "n8n-automation",
+      "n8n-templates",
+      "n8n-workflows",
+      "small-businesses"
+    ],
+    "description": "Free n8n workflow templates for small business and agency automation, with step-by-step setup guides.",
+    "path": "n8n/autopilotever-autopilotever-n8n-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/autopilotever/autopilotever-n8n-templates",
+    "source": "github-discovery"
   }
 ]
