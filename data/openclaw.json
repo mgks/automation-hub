@@ -32186,5 +32186,27 @@
     "type": "repo",
     "repoUrl": "https://github.com/ApatheticMioz/clawguard",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1494586765",
+    "title": "jikeyan-plugin-codex",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Multi-harness AI agent plugin for the Jikeyan Scholar ecosystem: 36 zero-auth MCP tools, 42 R-verified clinical CLIs, 8 research skills for Codex, Claude Code, OpenClaw, Cursor, Windsurf, VS Code and A2A.",
+    "path": "openclaw/871922384-jikeyan-plugin-codex/",
+    "type": "repo",
+    "repoUrl": "https://github.com/871922384/jikeyan-plugin-codex",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1470940245",
+    "title": "openclaw-impeccable",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Unofficial OpenClaw plugin for Impeccable (impeccable.style): design skill, detector tools and a native design gate",
+    "path": "openclaw/theangrypit-openclaw-impeccable/",
+    "type": "repo",
+    "repoUrl": "https://github.com/TheAngryPit/openclaw-impeccable",
+    "source": "github-discovery"
   }
 ]

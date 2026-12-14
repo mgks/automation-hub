@@ -79854,5 +79854,179 @@
     "type": "repo",
     "repoUrl": "https://github.com/autopilotever/autopilotever-n8n-templates",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1496275874",
+    "title": "n8n-automation-portfolio",
+    "tool": "n8n",
+    "tags": [
+      "deduplication",
+      "excel",
+      "invoice-processing",
+      "n8n",
+      "pdf-extraction",
+      "workflow-automation"
+    ],
+    "description": "Tested n8n workflows for PDF invoice processing, Excel reporting and event registration deduplication. Includes English and Turkish demos, sample inputs and repeatable tests.",
+    "path": "n8n/ondercanmurat-n8n-automation-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ondercanmurat/n8n-automation-portfolio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1487123498",
+    "title": "awesome-n8n-agentes-ia-es",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "automation",
+      "espanol",
+      "json",
+      "latam",
+      "n8n",
+      "workflows"
+    ],
+    "description": "36 flujos JSON de n8n + Agentes IA en español listos para importar con guardrails de producción y simulador gratis.",
+    "path": "n8n/normateo-awesome-n8n-agentes-ia-es/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Normateo/awesome-n8n-agentes-ia-es",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1495171091",
+    "title": "n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "my n8n workflow for insta post automation",
+    "path": "n8n/sangramgotke-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/SangramGotke/n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1496279489",
+    "title": "survey-round-tracker",
+    "tool": "n8n",
+    "tags": [
+      "data-validation",
+      "google-sheets",
+      "looker-studio",
+      "monitoring-and-evaluation",
+      "n8n",
+      "portfolio-project",
+      "survey-data",
+      "workflow-automation"
+    ],
+    "description": "n8n workflow that validates each survey round, detects new, changed and missing respondents, and keeps an auditable review trail. Google Sheets, Looker Studio. Synthetic data only.",
+    "path": "n8n/mayombwe93-survey-round-tracker/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Mayombwe93/survey-round-tracker",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1481275404",
+    "title": "b2b-saas-apify-mcp-scrapers",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "apify-actor",
+      "aws",
+      "b2b-lead-generation",
+      "bigcommerce",
+      "google-cloud",
+      "hubspot",
+      "mcp",
+      "model-context-protocol",
+      "monday-com",
+      "n8n",
+      "saas",
+      "stripe",
+      "web-scraping",
+      "webflow"
+    ],
+    "description": "9 ultra-fast HTTP Apify Actors & n8n workflows for AWS, Google Cloud, monday.com, HubSpot, Stripe, Webflow, BigCommerce, Quiet Light & Nature Careers (MCP-ready)",
+    "path": "n8n/hassilva-ui-b2b-saas-apify-mcp-scrapers/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hassilva-ui/b2b-saas-apify-mcp-scrapers",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1496275338",
+    "title": "n8n-integration-triage",
+    "tool": "n8n",
+    "tags": [],
+    "description": "A TypeScript-defined n8n workflow that triages integration failures, recommends safe retries, and uses an AI agent to gather context for human review.",
+    "path": "n8n/jasabino-n8n-integration-triage/",
+    "type": "repo",
+    "repoUrl": "https://github.com/jasabino/n8n-integration-triage",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1496243564",
+    "title": "n8n-nodes-ead-enterprise-suite",
+    "tool": "n8n",
+    "tags": [
+      "certified-notifications",
+      "digital-trust",
+      "e-signature",
+      "ead-enterprise-suite",
+      "eidas",
+      "electronic-evidence",
+      "legaltech",
+      "n8n",
+      "n8n-community-node-package",
+      "n8n-nodes",
+      "timestamping"
+    ],
+    "description": "EAD Enterprise Suite for n8n — Digital Trust services for your workflows and AI agents: e-signature, certified notifications and certified evidence, with legal validity backed by EADTrust, an eIDAS-qualified trust service provider.",
+    "path": "n8n/g-digital-by-garrigues-n8n-nodes-ead-enterprise-suite/",
+    "type": "repo",
+    "repoUrl": "https://github.com/g-digital-by-Garrigues/n8n-nodes-ead-enterprise-suite",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1484788832",
+    "title": "n8n-production-automation-templates",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "automation",
+      "crm",
+      "crm-automation",
+      "google-apps-script",
+      "n8n",
+      "n8n-workflows",
+      "nocode",
+      "self-hosted",
+      "webhook",
+      "zapier-alternative"
+    ],
+    "description": "Production n8n Workflow Templates (CRM Upsert, Zapier Migration Error Handler, AI Triage) + Free Starter: https://monneystudio.online/dung-thu",
+    "path": "n8n/cuonggluu2006-sudo-n8n-production-automation-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/cuonggluu2006-sudo/n8n-production-automation-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1454003681",
+    "title": "n8n-nodes-prisma",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n community node for Prisma Postgres: provision and manage databases from n8n workflows",
+    "path": "n8n/prisma-n8n-nodes-prisma/",
+    "type": "repo",
+    "repoUrl": "https://github.com/prisma/n8n-nodes-prisma",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1494829662",
+    "title": "TriagePilot-AI",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI-powered customer support automation using agents, RAG, n8n workflows, and human-in-the-loop verification",
+    "path": "n8n/boutsoniya-triagepilot-ai/",
+    "type": "repo",
+    "repoUrl": "https://github.com/boutsoniya/TriagePilot-AI",
+    "source": "github-discovery"
   }
 ]
