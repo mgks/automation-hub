@@ -32208,5 +32208,151 @@
     "type": "repo",
     "repoUrl": "https://github.com/TheAngryPit/openclaw-impeccable",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1490198038",
+    "title": "auto-research",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "auto-research— Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
+    "path": "openclaw/julianjun-auto-research/",
+    "type": "repo",
+    "repoUrl": "https://github.com/julianjun/auto-research",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485106962",
+    "title": "NextLife",
+    "tool": "openclaw",
+    "tags": [
+      "automation",
+      "fastapi",
+      "inventory-management",
+      "marketplace",
+      "postgresql",
+      "python",
+      "recommerce",
+      "reselling",
+      "rest-api"
+    ],
+    "description": "Open-source recommerce management platform and OpenClaw skill for multi-marketplace inventory selling, listing management, customer communications, and deal tracking.",
+    "path": "openclaw/alexolvin-nextlife/",
+    "type": "repo",
+    "repoUrl": "https://github.com/alexolvin/NextLife",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1232949136",
+    "title": "open-claw-continuous-work",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Codex/OpenClaw skill for autonomous long-running work with context checkpoints, goal contracts, and safety boundaries.",
+    "path": "openclaw/2161825991-dot-open-claw-continuous-work/",
+    "type": "repo",
+    "repoUrl": "https://github.com/2161825991-dot/open-claw-continuous-work",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1404714315",
+    "title": "zut-openclaw",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Free stateless MCP & Agent Skills hub: verify npm/PyPI/GitHub packages against hallucinations, sanitize prompt injections, and lazy-load 1,730+ MCP servers.",
+    "path": "openclaw/zut1331-hub-zut-openclaw/",
+    "type": "repo",
+    "repoUrl": "https://github.com/zut1331-hub/zut-openclaw",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1181164729",
+    "title": "x-bookmarks-digest",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agent-skill",
+      "bookmarks",
+      "cli",
+      "oauth2",
+      "openclaw",
+      "productivity",
+      "python",
+      "twitter",
+      "x-api"
+    ],
+    "description": "AI agent skill and Python CLI that fetches your X (Twitter) bookmarks and turns them into an actionable to-do digest.",
+    "path": "openclaw/0xcosmosly-x-bookmarks-digest/",
+    "type": "repo",
+    "repoUrl": "https://github.com/0xCosmosly/x-bookmarks-digest",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1193341782",
+    "title": "spam-decoy",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agent-skill",
+      "anti-scam",
+      "imessage",
+      "macos",
+      "openclaw",
+      "python",
+      "scam-baiting",
+      "sms",
+      "spam"
+    ],
+    "description": "OpenClaw AI agent skill and macOS daemon that spots scam texts, asks for your approval, and wastes scammers' time with a fake persona.",
+    "path": "openclaw/0xcosmosly-spam-decoy/",
+    "type": "repo",
+    "repoUrl": "https://github.com/0xCosmosly/spam-decoy",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1448922990",
+    "title": "skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "ai-image-generator",
+      "ai-video-generator",
+      "claude-code",
+      "claude-code-plugin",
+      "codex",
+      "cursor",
+      "image-generation",
+      "kling",
+      "mcp",
+      "nano-banana",
+      "openclaw",
+      "veo",
+      "video-generation"
+    ],
+    "description": "Agent skill and plugin for AI image and video generation in Claude Code, Cursor, Codex and OpenClaw",
+    "path": "openclaw/makemidas-ai-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/makemidas-ai/skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1497929669",
+    "title": "chipinsight-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "bom",
+      "claude-skills",
+      "electronics",
+      "hardware",
+      "openclaw",
+      "pin-to-pin",
+      "semiconductor",
+      "supply-chain"
+    ],
+    "description": "AI Agent Skill for 95,000+ IC price trends, 12M price percentiles, supply-demand tightness & Pin-to-Pin cross-references (chip.suntaim.com)",
+    "path": "openclaw/dtdxg-chipinsight-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/DTDXG/chipinsight-skills",
+    "source": "github-discovery"
   }
 ]
