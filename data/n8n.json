@@ -80396,5 +80396,183 @@
     "type": "repo",
     "repoUrl": "https://github.com/Satyanderkaushik2004/n8n-v3-fixer",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1353537663",
+    "title": "leadpilot-whatsapp-ai",
+    "tool": "n8n",
+    "tags": [
+      "ai",
+      "automation",
+      "whatsapp"
+    ],
+    "description": "🤖 WhatsApp AI Sales Rep — answers leads in seconds, scores them 0-100, escalates hot leads. Official Cloud API + QR mode + n8n workflow pack + drag & drop CRM dashboard.",
+    "path": "n8n/agra-aarav15-leadpilot-whatsapp-ai/",
+    "type": "repo",
+    "repoUrl": "https://github.com/agra-aarav15/leadpilot-whatsapp-ai",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1496366201",
+    "title": "n8n-tiktok-youtube-trend-radar",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "content-ideas",
+      "n8n",
+      "n8n-workflow",
+      "tiktok",
+      "youtube",
+      "youtube-shorts"
+    ],
+    "description": "A free n8n workflow: every weekday, this week's top TikToks and YouTube Shorts in your niche, the top video's transcript, and an AI brief on why they spread and what to shoot. One InsightSocial key.",
+    "path": "n8n/insightsocial-n8n-tiktok-youtube-trend-radar/",
+    "type": "repo",
+    "repoUrl": "https://github.com/insightsocial/n8n-tiktok-youtube-trend-radar",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1496366350",
+    "title": "n8n-tiktok-youtube-creator-list",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "influencer-marketing",
+      "lead-generation",
+      "n8n",
+      "n8n-workflow",
+      "tiktok",
+      "youtube"
+    ],
+    "description": "A free n8n workflow: TikTok creators and YouTube channels in your niche, inside your follower range, with the public business email from their bio, link in bio or YouTube email button, in Google Sheets or CSV. One InsightSocial key.",
+    "path": "n8n/insightsocial-n8n-tiktok-youtube-creator-list/",
+    "type": "repo",
+    "repoUrl": "https://github.com/insightsocial/n8n-tiktok-youtube-creator-list",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1500120343",
+    "title": "rlab-n8n-workflows",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "dmarc",
+      "einvoice",
+      "n8n",
+      "n8n-workflows",
+      "rlab-works",
+      "sec-edgar",
+      "wcag"
+    ],
+    "description": "Free n8n workflow templates for EU E-Invoicing (DATEV), SEC Form D startup funding alerts, and weekly DMARC/WCAG monitoring — by rlab.works",
+    "path": "n8n/seanbabalala-rlab-n8n-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/seanbabalala/rlab-n8n-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1499561094",
+    "title": "radar-n8n-ai-gateway-templates",
+    "tool": "n8n",
+    "tags": [
+      "ai-gateway",
+      "google-sheets",
+      "json-extract",
+      "llm",
+      "n8n",
+      "n8n-workflow",
+      "pay-per-call",
+      "web-scraping",
+      "whisper",
+      "x402"
+    ],
+    "description": "Copy-paste n8n workflows + Google Sheets add-on for Radar AI Gateway: 100 free calls, LLM chat, URL->JSON, Whisper, SERP, invoice->accounting JSON. $5 USDC Pass / EUR99-149 Agency Bulk.",
+    "path": "n8n/radarbg-radar-n8n-ai-gateway-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Radarbg/radar-n8n-ai-gateway-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1500066208",
+    "title": "lendloop",
+    "tool": "n8n",
+    "tags": [],
+    "description": "LendLoop: a neighborhood tool-lending board with automated n8n workflows (Next.js, Clerk, Convex)",
+    "path": "n8n/chukky9-lendloop/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Chukky9/lendloop",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1485448693",
+    "title": "onyxcine-pdf-mcp",
+    "tool": "n8n",
+    "tags": [
+      "html-to-pdf",
+      "markdown-to-pdf",
+      "mcp",
+      "model-context-protocol",
+      "n8n",
+      "og-image",
+      "pdf-api"
+    ],
+    "description": "Zero-dependency MIT MCP server and n8n workflow kit for Onyxcine PDF API (JSON templates, Markdown & HTML to PDF + 1200x630 OG cards).",
+    "path": "n8n/thanghyper-onyxcine-pdf-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/THANGHYPER/onyxcine-pdf-mcp",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1495414989",
+    "title": "holosol-skills",
+    "tool": "n8n",
+    "tags": [
+      "agent-skills",
+      "claude-skills",
+      "dify",
+      "mcp",
+      "n8n",
+      "openclaw",
+      "solana",
+      "x402"
+    ],
+    "description": "Agent Skills (SKILL.md) for npx skills add, Dify OpenAPI 3.0.3 YAML, n8n HTTP/MCP workflows, and OpenClaw MCP configs for Holosol SuperRPC, Pulse SSE, FTL 37-DEX Composer, and toroSOL Arena.",
+    "path": "n8n/staccdotsol-holosol-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/staccDOTsol/holosol-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1500087468",
+    "title": "n8n-automation-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "automation using n8n",
+    "path": "n8n/imdoingmybest-mp4-n8n-automation-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/imdoingmybest-mp4/n8n-automation-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1497601370",
+    "title": "micro-apis",
+    "tool": "n8n",
+    "tags": [
+      "cloudflare-workers",
+      "email-validation",
+      "gstin",
+      "india",
+      "llm",
+      "markdown",
+      "n8n",
+      "openapi",
+      "rapidapi",
+      "upi"
+    ],
+    "description": "OpenAPI 3.0.3 specs, n8n workflows & docs for CleanMD (URL-to-LLM Markdown), MailGuard (Email/DMARC Hygiene) & IndiaBiz (GSTIN/PAN/IFSC/UPI) RapidAPI edge APIs.",
+    "path": "n8n/swarajt2-micro-apis/",
+    "type": "repo",
+    "repoUrl": "https://github.com/swarajt2/micro-apis",
+    "source": "github-discovery"
   }
 ]

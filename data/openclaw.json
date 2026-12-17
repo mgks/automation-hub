@@ -32449,5 +32449,108 @@
     "type": "repo",
     "repoUrl": "https://github.com/fyx2490451297/wechat-personal-assistant",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1478805376",
+    "title": "groupai",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "A universal multi-agent group collaboration skill for OpenClaw — deterministic turn-taking, A2A serial relay, shared context, and collaborative image generation.",
+    "path": "openclaw/straniero44-groupai/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Straniero44/groupai",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1495414989",
+    "title": "holosol-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "claude-skills",
+      "dify",
+      "mcp",
+      "n8n",
+      "openclaw",
+      "solana",
+      "x402"
+    ],
+    "description": "Agent Skills (SKILL.md) for npx skills add, Dify OpenAPI 3.0.3 YAML, n8n HTTP/MCP workflows, and OpenClaw MCP configs for Holosol SuperRPC, Pulse SSE, FTL 37-DEX Composer, and toroSOL Arena.",
+    "path": "openclaw/staccdotsol-holosol-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/staccDOTsol/holosol-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1500093777",
+    "title": "claw-deadline-guard",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "OpenClaw skill that watches deadlines from calendars, task lists and challenge feeds, remembers what it flagged, and drafts reminders before anything slips",
+    "path": "openclaw/khizzcr7-claw-deadline-guard/",
+    "type": "repo",
+    "repoUrl": "https://github.com/khizzcr7/claw-deadline-guard",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1241375896",
+    "title": "spec-kit-coding-skill",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "spec-kit openclaw skill for coding based on github/spec-kit. 在 OpenClaw 中编排 用于编码的 github/spec-kit 的完整 Spec-Driven Development 工作流。",
+    "path": "openclaw/staok-spec-kit-coding-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Staok/spec-kit-coding-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1500032828",
+    "title": "openclaw-job-radar",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "OpenClaw skill: a daily Telegram digest of new tech jobs in Vietnam from techjobs.vn",
+    "path": "openclaw/zohuyhieuzo03-openclaw-job-radar/",
+    "type": "repo",
+    "repoUrl": "https://github.com/zohuyhieuzo03/openclaw-job-radar",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1499036702",
+    "title": "madbrief-mcp",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "china-marketing",
+      "marketing-intelligence",
+      "mcp",
+      "mcp-server",
+      "openclaw"
+    ],
+    "description": "Official Streamable HTTP MCP server & Agent Skill package for MADBRiEF — China & global marketing intelligence, brand campaign cases, and 16-category marketing tender radar (14 tools).",
+    "path": "openclaw/qomob-madbrief-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/qomob/madbrief-mcp",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1497128605",
+    "title": "openorange",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "mcp",
+      "openclaw",
+      "openorange",
+      "python"
+    ],
+    "description": "Official OpenOrange CLI (oo) & Agent Skill — manage AI agents, Sunports, VMs, models, secrets, and billing",
+    "path": "openclaw/openorangeai-openorange/",
+    "type": "repo",
+    "repoUrl": "https://github.com/OpenOrangeAI/openorange",
+    "source": "github-discovery"
   }
 ]
