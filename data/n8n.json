@@ -80574,5 +80574,161 @@
     "type": "repo",
     "repoUrl": "https://github.com/swarajt2/micro-apis",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492316281",
+    "title": "ChainOS",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "n8n"
+    ],
+    "description": "A lightweight, self-hosted workflow automation platform, an alternative to n8n",
+    "path": "n8n/ahm0xc-chainos/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ahm0xc/ChainOS",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1482824999",
+    "title": "automation-ai-portfolio",
+    "tool": "n8n",
+    "tags": [
+      "ai-safety",
+      "aiagents",
+      "automation",
+      "copilot-studio",
+      "llm-evaluation",
+      "n8n",
+      "power-automate",
+      "python",
+      "rag",
+      "zapier"
+    ],
+    "description": "Nine automation & AI projects (DE/EN): AI agents with evals and guardrails, n8n and Zapier workflows, a Power Automate approval flow, Copilot Studio agents and review analysis",
+    "path": "n8n/shahidkhn23-automation-ai-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/shahidkhn23/automation-ai-portfolio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1501505192",
+    "title": "n8n-lead-instant-response",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow: webhook lead capture, HOT/WARM/COLD scoring, Sheets log, instant email reply, Telegram alert. No paid APIs.",
+    "path": "n8n/fh-6-n8n-lead-instant-response/",
+    "type": "repo",
+    "repoUrl": "https://github.com/FH-6/n8n-lead-instant-response",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1501501880",
+    "title": "contentskills-n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Local faceless & talking-head video factory + ContentSkills Studio wired to self-hosted n8n workflows (no Blotato required)",
+    "path": "n8n/price-digital-contentskills-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Price-Digital/contentskills-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1501497595",
+    "title": "apify-n8n-b2b-lead-workflows",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "apify-actor",
+      "automation",
+      "b2b-leads",
+      "fmcsa",
+      "healthcare-npi",
+      "lead-generation",
+      "n8n",
+      "n8n-workflow",
+      "sec-edgar"
+    ],
+    "description": "Ready-to-import n8n V2 B2B lead generation workflows powered by Apify Store Actors",
+    "path": "n8n/johnmontilla-apify-n8n-b2b-lead-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/johnMontilla/apify-n8n-b2b-lead-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1501463318",
+    "title": "veridocket-workflows",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "insolvency",
+      "lead-generation",
+      "mcp",
+      "model-context-protocol",
+      "n8n",
+      "n8n-workflows",
+      "public-data",
+      "regulatory-data",
+      "website-audit"
+    ],
+    "description": "Free n8n templates and Apify MCP setup for Google Maps website audits, Canadian CCAA filings and merger reviews, UK HSE fines and US Copyright Claims Board dockets. Includes offline examples.",
+    "path": "n8n/veridocket-veridocket-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/veridocket/veridocket-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1395343985",
+    "title": "n8n-automation-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Production-ready n8n workflows with setup guides, sample data and tested error handling. Document extraction, lead sourcing and more.",
+    "path": "n8n/abdullahmjamal-n8n-automation-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/AbdullahMJamal/n8n-automation-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1474079230",
+    "title": "n8n-apify-workflows",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "automation",
+      "data-api",
+      "n8n",
+      "n8n-templates",
+      "n8n-workflow",
+      "n8n-workflows",
+      "no-code",
+      "web-scraping"
+    ],
+    "description": "n8n workflows ready to import, one per vøiddo Apify Actor: jobs, marketplaces, app stores, real estate and public data. Manual trigger, Apify node, rows out",
+    "path": "n8n/voidd0-n8n-apify-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/voidd0/n8n-apify-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1500251038",
+    "title": "juntak-api-starter",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Zero-dependency MCP server and importable n8n workflow JSONs for deterministic-first PDF parsing (cell bboxes), table-to-Excel, contract diff, and PII redaction audit.",
+    "path": "n8n/juntak45-juntak-api-starter/",
+    "type": "repo",
+    "repoUrl": "https://github.com/juntak45/juntak-api-starter",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1501470229",
+    "title": "n8n-nodes-website-auditor",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Website Auditor nodes for n8n: run website and AI-visibility audits, get reports and fixes, and trigger workflows on weekly re-audits.",
+    "path": "n8n/website-auditor-n8n-nodes-website-auditor/",
+    "type": "repo",
+    "repoUrl": "https://github.com/website-auditor/n8n-nodes-website-auditor",
+    "source": "github-discovery"
   }
 ]

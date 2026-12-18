@@ -32552,5 +32552,122 @@
     "type": "repo",
     "repoUrl": "https://github.com/OpenOrangeAI/openorange",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1412389774",
+    "title": "IDX-Exchange-Agent",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Multi-agent real estate assistant on OpenClaw: WhatsApp → skills → tools → MLS data in MySQL (IDX Exchange internship)",
+    "path": "openclaw/kevinzhou0519-idx-exchange-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/KevinZhou0519/IDX-Exchange-Agent",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1354293328",
+    "title": "openclaw-skills-lab",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "openclaw"
+    ],
+    "description": "Reusable OpenClaw skills developed from practical workflows",
+    "path": "openclaw/honnychen-openclaw-skills-lab/",
+    "type": "repo",
+    "repoUrl": "https://github.com/HonnyChen/openclaw-skills-lab",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1353487257",
+    "title": "awesome-agent-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "cjk-alignment",
+      "claude-code",
+      "developer-tools",
+      "hermes-agent",
+      "llm-tools",
+      "markdown-tables",
+      "openclaw",
+      "prompt-engineering",
+      "telegram-bot",
+      "zero-ops"
+    ],
+    "description": "🧰 精选 AI Agent 生产力实战技能包与工具集 · 涵盖多媒体提取、万行大表格分析、去AI味写作、杂志级报告生成、全平台分发与 Telegram 富文本表格对齐 | Production-ready skills & tools for AI Agents",
+    "path": "openclaw/shali10-awesome-agent-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/shali10/awesome-agent-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1359999624",
+    "title": "workbuddy-guide-zh",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agent",
+      "ai-office",
+      "openclaw",
+      "tencent",
+      "workbuddy"
+    ],
+    "description": "腾讯 AI 办公工作台 WorkBuddy 的中文教程与使用指南合集：安装、Skill、提示词、日常办公实战。内容整理自老手村官网。",
+    "path": "openclaw/laoshoucun-workbuddy-guide-zh/",
+    "type": "repo",
+    "repoUrl": "https://github.com/laoshoucun/workbuddy-guide-zh",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1242009225",
+    "title": "xworkspace-core-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-workspace",
+      "codex",
+      "devops",
+      "engineering-standards",
+      "gitops",
+      "opencode"
+    ],
+    "description": "面向 XWorkmate / OpenClaw / Codex 等 AI Workspace 的生产级工程规范与技能聚合库（覆盖工程、运维、开发规范、绑定引擎及上游多模态与市场技能生态）。",
+    "path": "openclaw/ai-workspace-lab-xworkspace-core-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ai-workspace-lab/xworkspace-core-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1498683015",
+    "title": "openthink",
+    "tool": "openclaw",
+    "tags": [
+      "agent",
+      "ai",
+      "antigravity",
+      "chatgpt",
+      "claude",
+      "cli",
+      "codex",
+      "cursor",
+      "docx",
+      "excel",
+      "gemini",
+      "mcp",
+      "office",
+      "openclaw",
+      "pptx",
+      "presentation",
+      "skills",
+      "word",
+      "xlsx"
+    ],
+    "description": "Think clearly. Think together. Think with AI. MCP server, Claude Code plugin and skills for OpenThink.",
+    "path": "openclaw/openthink-app-openthink/",
+    "type": "repo",
+    "repoUrl": "https://github.com/openthink-app/openthink",
+    "source": "github-discovery"
   }
 ]
