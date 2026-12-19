@@ -80730,5 +80730,196 @@
     "type": "repo",
     "repoUrl": "https://github.com/website-auditor/n8n-nodes-website-auditor",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1500911261",
+    "title": "parhelyx-connectors",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Official Parhelyx web extraction connectors: local MCP server for Markdown and links, plus an n8n workflow template.",
+    "path": "n8n/country-max-parhelyx-connectors/",
+    "type": "repo",
+    "repoUrl": "https://github.com/country-max/parhelyx-connectors",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1499239943",
+    "title": "systems-ai-playbook",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Runnable System Design simulations, backend resilience scripts & importable n8n AI workflow JSONs for @nodesandqueues.ai.",
+    "path": "n8n/nodesandqueues-ai-systems-ai-playbook/",
+    "type": "repo",
+    "repoUrl": "https://github.com/nodesandqueues-ai/systems-ai-playbook",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1234455561",
+    "title": "n8n-self-hosted-toolkit",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "caddy",
+      "docker",
+      "docker-compose",
+      "freight-automation",
+      "ipaas",
+      "make-alternative",
+      "n8n",
+      "open-source",
+      "postgres",
+      "queue-mode",
+      "redis",
+      "self-hosted",
+      "servicetitan",
+      "shopify-automation",
+      "smb-automation",
+      "workflow-automation",
+      "zapier-alternative"
+    ],
+    "description": "Production-ready Docker setup for self-hosted n8n with hardened defaults, queue mode, automated backups, and SMB ops workflow templates. The open source Zapier alternative. Built by Avalux.",
+    "path": "n8n/avalux-io-n8n-self-hosted-toolkit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/avalux-io/n8n-self-hosted-toolkit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1502776663",
+    "title": "n8n-image-automation-workflows",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "bannerbear-alternative",
+      "cloudflare-workers",
+      "n8n",
+      "n8n-workflows",
+      "og-image",
+      "social-media-automation"
+    ],
+    "description": "3 ready-to-import n8n workflows to auto-generate branded promo, testimonial & OG PNGs from Google Sheets, Airtable, and RSS — synchronous Bannerbear alternative.",
+    "path": "n8n/applecore2002-sketch-n8n-image-automation-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/applecore2002-sketch/n8n-image-automation-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1490620039",
+    "title": "n8n-workflow-json-auditor-studio",
+    "tool": "n8n",
+    "tags": [
+      "devsecops",
+      "json",
+      "n8n",
+      "security-audit",
+      "workflow-automation",
+      "zero-upload"
+    ],
+    "description": "Zero-upload browser auditor for n8n workflow JSON files: detects hardcoded secrets, missing retry/timeout guardrails & webhook risks.",
+    "path": "n8n/allengoldon-n8n-workflow-json-auditor-studio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/allengoldon/n8n-workflow-json-auditor-studio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1501331913",
+    "title": "n8n-cloud-automation-tool",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "api",
+      "automation",
+      "claude-code",
+      "cli",
+      "devtools",
+      "n8n",
+      "n8n-api",
+      "n8n-cloud",
+      "no-dependencies",
+      "python",
+      "self-hosted",
+      "workflow",
+      "workflow-automation"
+    ],
+    "description": "n8n Cloud Automation Tool is a managed, node-based workflow platform that connects apps, APIs, and AI agents through a visual builder with optional JavaScript or Python code. Developers and technical teams use it to automate complex business processes, sync data, and deploy AI pipelines without managing server infrastructure.",
+    "path": "n8n/symboleagleseek-n8n-cloud-automation-tool/",
+    "type": "repo",
+    "repoUrl": "https://github.com/SymbolEagleSeek/n8n-cloud-automation-tool",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1502706731",
+    "title": "gm-appsumo-geolens",
+    "tool": "n8n",
+    "tags": [
+      "ai-seo",
+      "browser-extension",
+      "geo-audit",
+      "llms-txt",
+      "manifest-v3",
+      "n8n-workflow"
+    ],
+    "description": "Edge/Chrome/Firefox MV3 browser extension, Google Sheets bulk auditor, MIT CLI, and 14-node n8n GEO workflow for AI search visibility.",
+    "path": "n8n/hyun8976-beep-gm-appsumo-geolens/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hyun8976-beep/gm-appsumo-geolens",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1502734521",
+    "title": "gm-appsumo-mcp",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "market-intelligence",
+      "mcp",
+      "model-context-protocol",
+      "n8n",
+      "streamable-http"
+    ],
+    "description": "8 production 14-node n8n workflows, 6-tool Streamable HTTP Standby MCP config, and a browser-free Python CLI for market intelligence.",
+    "path": "n8n/hyun8976-beep-gm-appsumo-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hyun8976-beep/gm-appsumo-mcp",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1501955330",
+    "title": "n8n-velin-image-workflow",
+    "tool": "n8n",
+    "tags": [
+      "ai-image-generation",
+      "automation",
+      "gpt-image",
+      "n8n",
+      "n8n-workflow",
+      "nano-banana"
+    ],
+    "description": "Importable n8n workflow for flat-rate ($0.010–$0.037) AI image generation using Nano Banana 3, GPT Image 2.6, and Midjourney v9 via VELIN REST API.",
+    "path": "n8n/omarhendricks-n8n-velin-image-workflow/",
+    "type": "repo",
+    "repoUrl": "https://github.com/omarhendricks/n8n-velin-image-workflow",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1481873425",
+    "title": "aegi-integrations",
+    "tool": "n8n",
+    "tags": [
+      "agentic-ai",
+      "ai-agents",
+      "apify",
+      "automation",
+      "data-integrity",
+      "data-validation",
+      "mcp",
+      "n8n",
+      "n8n-workflows",
+      "pre-execution"
+    ],
+    "description": "Data integrity and pre-execution validation for AI agents, autonomous systems and automated workflows.",
+    "path": "n8n/aegi-intelligence-aegi-integrations/",
+    "type": "repo",
+    "repoUrl": "https://github.com/aegi-intelligence/aegi-integrations",
+    "source": "github-discovery"
   }
 ]
