@@ -80921,5 +80921,200 @@
     "type": "repo",
     "repoUrl": "https://github.com/aegi-intelligence/aegi-integrations",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503943229",
+    "title": "strataparse-ai-integrations",
+    "tool": "n8n",
+    "tags": [
+      "1688",
+      "apify",
+      "cross-border-ecommerce",
+      "generative-engine-optimization",
+      "mcp",
+      "mcp-server",
+      "n8n",
+      "n8n-workflow",
+      "seo",
+      "shopify"
+    ],
+    "description": "Official n8n workflow templates, MCP client configs (Claude, Cursor, Windsurf) & OpenAPI 3.0.3 specs for StrataParse Labs GEO AI Search & 1688/Shopify Vision OCR APIs.",
+    "path": "n8n/yaka612-jpg-strataparse-ai-integrations/",
+    "type": "repo",
+    "repoUrl": "https://github.com/yaka612-jpg/strataparse-ai-integrations",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503828995",
+    "title": "nightshift",
+    "tool": "n8n",
+    "tags": [],
+    "description": "NightShift - Private, token-hardened local AI agent platform (Ustaad over Telegram + Tailscale, n8n, Ollama CUDA, Qdrant RAG, Speaches Voice, Gemma 4 Vision, Gemini Web Grounding, Auto-Expiring Funnels & Self-Improving Workflows)",
+    "path": "n8n/arhum24-nightshift/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Arhum24/nightshift",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1502976949",
+    "title": "enquiry-to-crm-n8n",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "crm",
+      "docker",
+      "n8n",
+      "webhook"
+    ],
+    "description": "Runnable demo: web form → n8n workflow → CRM → email alert. Fake data only.",
+    "path": "n8n/flicky-official-enquiry-to-crm-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/flicky-official/enquiry-to-crm-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1502974443",
+    "title": "n8n-xray",
+    "tool": "n8n",
+    "tags": [
+      "devtools",
+      "github-action",
+      "linter",
+      "n8n",
+      "n8n-workflow",
+      "secret-scanner",
+      "zero-dependency"
+    ],
+    "description": "X-ray vision for black-box n8n workflows: semantic diff, secret/loop lint & sanitize, 0-token offline replay. Zero dependencies.",
+    "path": "n8n/zzgtylor-n8n-xray/",
+    "type": "repo",
+    "repoUrl": "https://github.com/zzgtylor/n8n-xray",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503904592",
+    "title": "client-reporting-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow that automatically builds and emails weekly performance reports to multiple clients from Google Sheets, with insights and a report log. ",
+    "path": "n8n/emmapluz-client-reporting-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Emmapluz/client-reporting-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503351768",
+    "title": "n8n-sitewatch-templates",
+    "tool": "n8n",
+    "tags": [
+      "api-monitoring",
+      "automation",
+      "csv",
+      "monitoring",
+      "n8n",
+      "n8n-template",
+      "n8n-templates",
+      "n8n-workflow",
+      "webhook",
+      "website-change-detection",
+      "website-monitoring",
+      "workflow-automation"
+    ],
+    "description": "Importable n8n workflows: hourly site-change alert, JSON API drift alert, CSV intake with rejected-rows report. Core nodes only, no credentials.",
+    "path": "n8n/linhchicot-n8n-sitewatch-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/linhchicot/n8n-sitewatch-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492044068",
+    "title": "Flow12",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "cron",
+      "desktop-app",
+      "local-first",
+      "meaecosystem",
+      "n8n-alternative",
+      "no-code",
+      "react",
+      "rust",
+      "tauri",
+      "workflow",
+      "workflow-automation"
+    ],
+    "description": "Local-first visual workflow automation. Drag-and-drop desktop app with cron and file-watch triggers, failure alarms and tray icon. Runs on your own machine, an open-source alternative to n8n/Zapier.",
+    "path": "n8n/mea-ecosystem-flow12/",
+    "type": "repo",
+    "repoUrl": "https://github.com/MEA-Ecosystem/Flow12",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503159216",
+    "title": "alertadata-automation-templates",
+    "tool": "n8n",
+    "tags": [
+      "alertadata",
+      "apify",
+      "automation",
+      "building-permits",
+      "job-postings",
+      "make",
+      "n8n",
+      "public-tenders",
+      "workflow-templates"
+    ],
+    "description": "Free ready-to-import n8n workflows and Make blueprints for Alertadata APIs: public tenders, target company job postings, and building permits.",
+    "path": "n8n/alertadata-alertadata-automation-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/alertadata/alertadata-automation-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503890063",
+    "title": "apify-shopify-app-store-vendor-leads-n8n-mcp",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "automation",
+      "clay",
+      "data-extraction",
+      "google-sheets",
+      "lead-generation",
+      "mcp",
+      "n8n",
+      "no-code",
+      "web-scraping"
+    ],
+    "description": "n8n workflow + MCP config for the Apify Actor Shopify App Store Vendor Leads & Pricing Intelligence: push data to n8n, Make, Clay, Google Sheets & AI agents",
+    "path": "n8n/maorshabat15-apify-shopify-app-store-vendor-leads-n8n-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/maorshabat15/apify-shopify-app-store-vendor-leads-n8n-mcp",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503888986",
+    "title": "best-zapier-alternatives",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "awesome",
+      "awesome-list",
+      "integrations",
+      "n8n",
+      "no-code",
+      "open-source",
+      "self-hosted",
+      "selfhosted",
+      "workflow-automation",
+      "zapier",
+      "zapier-alternative"
+    ],
+    "description": "A curated list of the best open-source Zapier alternatives you can self-host: workflow automation and AI agents. Maintained by Appdonia.",
+    "path": "n8n/mobidonia-best-zapier-alternatives/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mobidonia/best-zapier-alternatives",
+    "source": "github-discovery"
   }
 ]
