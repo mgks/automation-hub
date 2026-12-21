@@ -81116,5 +81116,164 @@
     "type": "repo",
     "repoUrl": "https://github.com/mobidonia/best-zapier-alternatives",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1449098198",
+    "title": "bi-ai-automation-suite",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Three n8n workflows on retail and e-commerce data: automated executive reporting, a natural-language analytics chatbot, and delivery bottleneck alerts.",
+    "path": "n8n/xanhnguyen186-bi-ai-automation-suite/",
+    "type": "repo",
+    "repoUrl": "https://github.com/xanhnguyen186/bi-ai-automation-suite",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1495881983",
+    "title": "zero-llm-n8n-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n Workflow Repository",
+    "path": "n8n/sir3x-zero-llm-n8n-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Sir3x/zero-llm-n8n-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1491714333",
+    "title": "lead-router",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI lead intake built twice: an n8n workflow and a production TypeScript service (BullMQ/QStash, Postgres, rate-limited HubSpot, OTel, k6, Helm on kind).",
+    "path": "n8n/ahmadt198-lead-router/",
+    "type": "repo",
+    "repoUrl": "https://github.com/AhmadT198/lead-router",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1271341398",
+    "title": "Chat_Ai",
+    "tool": "n8n",
+    "tags": [
+      "ai",
+      "chatbot",
+      "llm",
+      "nextjs",
+      "supabase",
+      "tailwindcss",
+      "typescript"
+    ],
+    "description": "RAG-based AI chatbot interface built with Next.js, TypeScript and Supabase. Uses n8n workflows for the RAG pipeline (document retrieval + vector search) and LLM APIs to generate context-aware answers.",
+    "path": "n8n/anasdahani220-chat_ai/",
+    "type": "repo",
+    "repoUrl": "https://github.com/anasdahani220/Chat_Ai",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1211197768",
+    "title": "N8N-Projects",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n is a powerful automation tool that helps connect apps and build workflows visually ⚙️ It uses trigger nodes to start workflows and logic nodes like IF and Switch to control execution 🔄 You can integrate APIs, transform data, and automate tasks easily 🌐 With AI agents and memory, it enables smart automation 🤖🚀",
+    "path": "n8n/kushalgirdhar-n8n-projects/",
+    "type": "repo",
+    "repoUrl": "https://github.com/kushalgirdhar/N8N-Projects",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503321370",
+    "title": "z8run",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Open-source visual flow engine for workflow automation, AI pipelines, and IoT - built with Rust + React. Self-hosted alternative to n8n and Node-RED.",
+    "path": "n8n/mnphuc-z8run/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mnphuc/z8run",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1504766413",
+    "title": "n8n-nodes-papr",
+    "tool": "n8n",
+    "tags": [
+      "n8n",
+      "n8n-community-node-package",
+      "papr"
+    ],
+    "description": "Papr node for n8n: print and deliver a document in India from your workflows.",
+    "path": "n8n/jalantechnologies-n8n-nodes-papr/",
+    "type": "repo",
+    "repoUrl": "https://github.com/jalantechnologies/n8n-nodes-papr",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1505031969",
+    "title": "ai-outbound-caller",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "ai-voice-agent",
+      "conversational-ai",
+      "google-sheets",
+      "lead-generation",
+      "lead-qualification",
+      "n8n",
+      "n8n-automation",
+      "n8n-workflow",
+      "no-code",
+      "outbound-calls",
+      "sales-automation",
+      "vapi",
+      "voice-agent",
+      "voice-ai",
+      "workflow-automation"
+    ],
+    "description": "n8n workflow that calls every new form lead within seconds with a Vapi AI voice agent, qualifies them and logs each call's outcome to Google Sheets. Comes with a 13-scenario simulated test and a build that keeps your account IDs out of git.",
+    "path": "n8n/johndavecabutaje60-hue-ai-outbound-caller/",
+    "type": "repo",
+    "repoUrl": "https://github.com/johndavecabutaje60-hue/ai-outbound-caller",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1496207837",
+    "title": "ai-customer-support-rag-agent-",
+    "tool": "n8n",
+    "tags": [
+      "agentic-ai",
+      "artificial-intelligence",
+      "chatbot",
+      "customer-support",
+      "generative-ai",
+      "n8n",
+      "rag",
+      "rag-agents",
+      "retrieval-augmented-generation",
+      "workflow-automation"
+    ],
+    "description": "An AI-powered customer support automation system built with n8n, combining RAG-based knowledge retrieval, multi-format document ingestion, intelligent response generation, automated email handling, and human escalation across three progressive workflows.",
+    "path": "n8n/krishchobe-ai-customer-support-rag-agent-/",
+    "type": "repo",
+    "repoUrl": "https://github.com/krishchobe/ai-customer-support-rag-agent-",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1468380495",
+    "title": "catalog-compiler-mcp",
+    "tool": "n8n",
+    "tags": [
+      "google-merchant-center",
+      "mcp-server",
+      "model-context-protocol",
+      "n8n-workflow",
+      "product-feed",
+      "rapidapi",
+      "shopify",
+      "woocommerce"
+    ],
+    "description": "MCP server and n8n workflow to validate Shopify and WooCommerce catalogs and generate Google Merchant Center, Meta and TikTok shopping feeds.",
+    "path": "n8n/teddys09-catalog-compiler-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Teddys09/catalog-compiler-mcp",
+    "source": "github-discovery"
   }
 ]
