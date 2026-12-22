@@ -81275,5 +81275,162 @@
     "type": "repo",
     "repoUrl": "https://github.com/Teddys09/catalog-compiler-mcp",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1505007237",
+    "title": "n8n-lead-enrichment-apify-example",
+    "tool": "n8n",
+    "tags": [
+      "n8n"
+    ],
+    "description": "n8n workflow: enrich company websites with emails and phones via Apify Actors (your own token)",
+    "path": "n8n/datagleaner-n8n-lead-enrichment-apify-example/",
+    "type": "repo",
+    "repoUrl": "https://github.com/datagleaner/n8n-lead-enrichment-apify-example",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1504411291",
+    "title": "leadflow-rentalops-ai",
+    "tool": "n8n",
+    "tags": [],
+    "description": "LeadFlow AI and RentalOps AI connect a rental assistant to a leasing dashboard through eight n8n workflows, FastAPI, PostgreSQL and local Qwen inference.",
+    "path": "n8n/elaielaielai1113-leadflow-rentalops-ai/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ElaiElaiElai1113/leadflow-rentalops-ai",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1506599715",
+    "title": "ai-holiday-catering-prep-scaler",
+    "tool": "n8n",
+    "tags": [],
+    "description": "AI Holiday Catering Prep Scaler — n8n workflow that scales catering pans, supplier packs and oven batches deterministically, works backwards from serve time, and flags a late start before the oven is on. AI only drafts prep notes from verified numbers.",
+    "path": "n8n/fahadaiforge-ai-holiday-catering-prep-scaler/",
+    "type": "repo",
+    "repoUrl": "https://github.com/FahadAIForge/ai-holiday-catering-prep-scaler",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1454154920",
+    "title": "n8n-nodes-clerkfield",
+    "tool": "n8n",
+    "tags": [
+      "business-verification",
+      "kyb",
+      "n8n",
+      "n8n-community-node-package",
+      "n8n-nodes",
+      "secretary-of-state",
+      "ucc-lien-search",
+      "workflow-automation"
+    ],
+    "description": "n8n community node for Clerkfield: verify U.S. businesses against Secretary of State records (50 states + D.C.) and search UCC liens by business or by lender (35 states + D.C.) inside n8n workflows.",
+    "path": "n8n/bramontiventures-n8n-nodes-clerkfield/",
+    "type": "repo",
+    "repoUrl": "https://github.com/bramontiventures/n8n-nodes-clerkfield",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1489059650",
+    "title": "tamtree",
+    "tool": "n8n",
+    "tags": [
+      "agentic-ai",
+      "ai-agents",
+      "durable-execution",
+      "guardrails",
+      "human-in-the-loop",
+      "llm",
+      "llm-evaluation",
+      "llmops",
+      "low-code",
+      "mcp",
+      "multi-agent",
+      "n8n-alternative",
+      "python",
+      "rag",
+      "self-hosted",
+      "temporal",
+      "typescript",
+      "workflow-automation",
+      "workflow-engine",
+      "workflow-orchestration"
+    ],
+    "description": "Self-hosted workflow automation for AI agents with a person in the loop: durable runs on Temporal, approvals, guardrails, evals and MCP. Fair-source alternative to n8n and Dify.",
+    "path": "n8n/tamtree-ai-tamtree/",
+    "type": "repo",
+    "repoUrl": "https://github.com/tamtree-ai/tamtree",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1506580119",
+    "title": "n8n-ai-automations",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "claude",
+      "mcp-client",
+      "n8n",
+      "workflow-automation",
+      "zapier"
+    ],
+    "description": "Autonomous n8n & Zapier AI Workflows (#1 Ranked · 98/100) — 15-Node Lead Engine, Memory Chatbot, HTML Email & Claude MCP Agents",
+    "path": "n8n/saimparacha3121-svg-n8n-ai-automations/",
+    "type": "repo",
+    "repoUrl": "https://github.com/saimparacha3121-svg/n8n-ai-automations",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1182951611",
+    "title": "SageSwipe",
+    "tool": "n8n",
+    "tags": [],
+    "description": "This project is an automated portfolio monitoring system built using n8n workflow automation.",
+    "path": "n8n/krishnasairaj-sageswipe/",
+    "type": "repo",
+    "repoUrl": "https://github.com/KRISHNASAIRAJ/SageSwipe",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1506450246",
+    "title": "n8n-upgrade-doctor",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Find and fix n8n workflows that break in n8n 3.0",
+    "path": "n8n/joshuaadela-n8n-upgrade-doctor/",
+    "type": "repo",
+    "repoUrl": "https://github.com/joshuaadela/n8n-upgrade-doctor",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1505905893",
+    "title": "ai-search-visibility-kit",
+    "tool": "n8n",
+    "tags": [
+      "aeo",
+      "ai-search",
+      "apify",
+      "brand-monitoring",
+      "geo",
+      "n8n",
+      "seo"
+    ],
+    "description": "Real Claude web-search GEO benchmark dataset (20 checks, 195 cited URLs) and weekly n8n AI brand visibility workflow.",
+    "path": "n8n/field-drifter-ai-search-visibility-kit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/field-drifter/ai-search-visibility-kit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1506579651",
+    "title": "lendloop",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Tool-lending board for neighbors: Next.js, Clerk, Convex and signed n8n workflows",
+    "path": "n8n/merrick2000-lendloop/",
+    "type": "repo",
+    "repoUrl": "https://github.com/merrick2000/lendloop",
+    "source": "github-discovery"
   }
 ]
