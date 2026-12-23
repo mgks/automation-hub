@@ -81432,5 +81432,139 @@
     "type": "repo",
     "repoUrl": "https://github.com/merrick2000/lendloop",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508126396",
+    "title": "qrkuest-examples",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "developer-tools",
+      "javascript",
+      "n8n",
+      "python",
+      "qr-code",
+      "qr-code-api",
+      "qr-code-generator",
+      "qr-code-with-logo",
+      "qrcode",
+      "rapidapi",
+      "svg"
+    ],
+    "description": "QRKuest API examples in Python, Node.js, PHP, C# and cURL. Explore 12 verified QR designs, Postman and five n8n workflows.",
+    "path": "n8n/billionairegiddyz-qrkuest-examples/",
+    "type": "repo",
+    "repoUrl": "https://github.com/BillionaireGiddyz/qrkuest-examples",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1456798766",
+    "title": "n8n-nodes-okdata",
+    "tool": "n8n",
+    "tags": [
+      "douyin",
+      "n8n",
+      "n8n-community-node-package",
+      "n8n-nodes",
+      "rednote",
+      "social-media",
+      "tiktok",
+      "wechat",
+      "weibo",
+      "xiaohongshu"
+    ],
+    "description": "n8n community node for okdata: TikTok, RedNote (Xiaohongshu), Douyin, WeChat, Weibo, X and YouTube data in n8n workflows and AI agents, billed per call.",
+    "path": "n8n/okdataapi-n8n-nodes-okdata/",
+    "type": "repo",
+    "repoUrl": "https://github.com/okdataapi/n8n-nodes-okdata",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508110057",
+    "title": "n8n-nodes-postilon",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n nodes for Postilon: send email, manage contacts, and start workflows from email events",
+    "path": "n8n/postilon-n8n-nodes-postilon/",
+    "type": "repo",
+    "repoUrl": "https://github.com/postilon/n8n-nodes-postilon",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508105038",
+    "title": "n8n-workflows-archive",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Archived n8n automation workflows (RAG chatbots, email classification, red-teaming, AI pipelines, Guardrails and many more) built during Fall 2026.",
+    "path": "n8n/tahmidr914-maker-n8n-workflows-archive/",
+    "type": "repo",
+    "repoUrl": "https://github.com/tahmidr914-maker/n8n-workflows-archive",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508106488",
+    "title": "agent-fleet",
+    "tool": "n8n",
+    "tags": [],
+    "description": "agent-fleet, the engine, versioned like a library (v1, v2…). It holds the reusable GitHub workflows for each role, role prompts and skills, Claude Code settings and safety hooks, shared lint-rule packs, the n8n workflows, and a docker-compose file for the control plane (n8n, GlitchTip, runners)",
+    "path": "n8n/dmitrimahayana-agent-fleet/",
+    "type": "repo",
+    "repoUrl": "https://github.com/dmitrimahayana/agent-fleet",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508098049",
+    "title": "ai-faq-widget-demo",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Plumbline Support Desk: Grounded FAQ Widget, Auto-Ticketing Triage Workbench, Embed Studio (/embed + /widget.js), and n8n Workflow Blueprint (Live Interactive Demo)",
+    "path": "n8n/firsofar-ai-faq-widget-demo/",
+    "type": "repo",
+    "repoUrl": "https://github.com/firsofar/ai-faq-widget-demo",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508092316",
+    "title": "n8n-data-quality-bot",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow that validates data every morning and emails an HTML report when rules fail. Tested rules engine.",
+    "path": "n8n/sosornodev00-n8n-data-quality-bot/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Sosornodev00/n8n-data-quality-bot",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1339959427",
+    "title": "n8n-workflow-templates",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Importable n8n workflow templates for AI agents and automation — error handling, rate limiting, batch processing, multi-model fallback. Sanitized, validated, and import-tested on real n8n.",
+    "path": "n8n/qasimhammad1-n8n-workflow-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/qasimhammad1/n8n-workflow-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508086198",
+    "title": "n8n-resume-scrapes",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Resume n8n scraping workflows using saved task IDs, with separate submission and recovery steps to avoid duplicate jobs.",
+    "path": "n8n/oleyar5-n8n-resume-scrapes/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Oleyar5/n8n-resume-scrapes",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1440088214",
+    "title": "telegram_bikerental_bot",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Telegram text and voice automation for a single-bike rental workflow using n8n and Google Sheets.",
+    "path": "n8n/mohamadammar21-0518-telegram_bikerental_bot/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mohamadammar21-0518/telegram_bikerental_bot",
+    "source": "github-discovery"
   }
 ]
