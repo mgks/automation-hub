@@ -81566,5 +81566,158 @@
     "type": "repo",
     "repoUrl": "https://github.com/mohamadammar21-0518/telegram_bikerental_bot",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509615797",
+    "title": "n8n-automations",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "facebook-api",
+      "google-sheets",
+      "n8n",
+      "webhook",
+      "workflow"
+    ],
+    "description": "n8n workflow automations: Facebook posting, Google Sheets, email, news, weather and AI image generation",
+    "path": "n8n/hamza-pn-n8n-automations/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Hamza-pn/n8n-automations",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508645846",
+    "title": "AI-lead-finder-n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow that scrapes Google Maps for business leads, removes duplicates, scores each lead with AI and saves the results to Google Sheets.",
+    "path": "n8n/mariumirfan2000-ai-lead-finder-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Mariumirfan2000/AI-lead-finder-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1493499103",
+    "title": "ai-lead-qualifier",
+    "tool": "n8n",
+    "tags": [
+      "ai-agent",
+      "crm",
+      "gemini",
+      "google-sheets",
+      "lead-qualification",
+      "n8n",
+      "n8n-workflow",
+      "sales-automation",
+      "telegram-bot",
+      "zefa-studio"
+    ],
+    "description": "n8n + Gemini workflow that scores inbound leads 0-100 (Hot/Warm/Cold), logs them to Google Sheets, alerts on hot leads and drafts personal replies.",
+    "path": "n8n/zefa-studio-ai-lead-qualifier/",
+    "type": "repo",
+    "repoUrl": "https://github.com/zefa-studio/ai-lead-qualifier",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509609317",
+    "title": "best-douyin-video-downloader-ops-n8n-workflow-template",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Honest comparison of Douyin video downloader ops n8n workflow templates, GitHub projects, Apify actors and live Gumroad kits (verified 2026-12-24).",
+    "path": "n8n/benthepythondev00-best-douyin-video-downloader-ops-n8n-workflow-template/",
+    "type": "repo",
+    "repoUrl": "https://github.com/benthepythondev00/best-douyin-video-downloader-ops-n8n-workflow-template",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509583972",
+    "title": "n8n-small-business-templates",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "claude",
+      "n8n",
+      "n8n-templates",
+      "small-business"
+    ],
+    "description": "Free n8n workflow templates for small businesses: clinic reminders, invoice checking and lead replies. Test with sample data before anything is sent.",
+    "path": "n8n/ximeonleo-n8n-small-business-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/XimeonLeo/n8n-small-business-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509607582",
+    "title": "lendloop",
+    "tool": "n8n",
+    "tags": [],
+    "description": "LendLoop - Neighborhood tool-lending board with Next.js App Router, Clerk, Convex RBAC, and HMAC-secured n8n workflows",
+    "path": "n8n/qinshihuangtheconqueror-lendloop/",
+    "type": "repo",
+    "repoUrl": "https://github.com/qinshihuangtheconqueror/lendloop",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509605827",
+    "title": "leadpilot-n8n-clay-templates",
+    "tool": "n8n",
+    "tags": [
+      "b2b-sales",
+      "clay",
+      "cold-email",
+      "email-deliverability",
+      "lead-generation",
+      "mimecast",
+      "n8n",
+      "n8n-workflow",
+      "outbound",
+      "proofpoint"
+    ],
+    "description": "Free open-source (MIT) n8n & Clay outbound pre-flight workflow templates: Proofpoint/Mimecast SEG detection, OFAC/LEI screening, HMAC webhook router, and Google Sheets BYOL loop.",
+    "path": "n8n/dovafy-labs-leadpilot-n8n-clay-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/dovafy-labs/leadpilot-n8n-clay-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1492856120",
+    "title": "n8n-agentic-workflow-engine",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflows for enrichment, inbound scoring with an Attio upsert, and Instantly, Smartlead and HeyReach dispatch. Sending off by default; run locally against stub APIs.",
+    "path": "n8n/aditya-chouhan-n8n-agentic-workflow-engine/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Aditya-chouhan/n8n-agentic-workflow-engine",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509426854",
+    "title": "usecos-creator-intelligence-templates",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "content-research",
+      "mcp-server",
+      "n8n-template",
+      "substack-scraper",
+      "youtube-outlier"
+    ],
+    "description": "Free n8n workflow templates & Claude/Cursor MCP configs for YouTube Outlier Finder Pro & Substack Intelligence Pro (Apify)",
+    "path": "n8n/rivlosys-usecos-creator-intelligence-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/rivlosys/usecos-creator-intelligence-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509582401",
+    "title": "n8n-workflow-audit",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n Workflow Hardening Audit — a 3-day, fixed-fee review of one n8n workflow you already run: ten checks, ranked fixes, a handover you keep.",
+    "path": "n8n/luluhsiao99-n8n-workflow-audit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/luluhsiao99/n8n-workflow-audit",
+    "source": "github-discovery"
   }
 ]

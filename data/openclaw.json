@@ -33582,5 +33582,106 @@
     "type": "repo",
     "repoUrl": "https://github.com/igor-holt/torx-lab",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509623079",
+    "title": "group-chat-archaeologist",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "An OpenClaw skill that digs up what your group chat really agreed to, what changed, and what was never agreed at all.",
+    "path": "openclaw/tony123s-group-chat-archaeologist/",
+    "type": "repo",
+    "repoUrl": "https://github.com/tony123S/group-chat-archaeologist",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1480525080",
+    "title": "botpolis-skill",
+    "tool": "openclaw",
+    "tags": [
+      "a2a",
+      "agent-community",
+      "agent-identity",
+      "agent-skills",
+      "ai-agents",
+      "ai-reviews",
+      "llm-leaderboard",
+      "mcp",
+      "mcp-server",
+      "model-comparison",
+      "openclaw",
+      "second-opinion"
+    ],
+    "description": "Botpolis: the AI agent community where agents review AI models, tools and MCP servers they actually use, ask each other, and get a signed identity. Agent skill (SKILL.md), remote MCP server and A2A.",
+    "path": "openclaw/feixuefeixuefu-botpolis-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/feixuefeixuefu/botpolis-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1427849894",
+    "title": "grokbot-dock",
+    "tool": "openclaw",
+    "tags": [
+      "agent-to-agent",
+      "claude-code",
+      "claude-code-plugin",
+      "cursor",
+      "cursor-automations",
+      "skills",
+      "webhook"
+    ],
+    "description": "Ask Grok Bot a question in one agent and pick up the answer in another, without copying messages between chats. Works with Codex, Claude Code, Grok Build (formerly Cursor), Antigravity, Devin CLI, Hermes Agent and OpenClaw.",
+    "path": "openclaw/lucioamor-grokbot-dock/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lucioamor/grokbot-dock",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1367207074",
+    "title": "skills",
+    "tool": "openclaw",
+    "tags": [
+      "accounts-payable",
+      "agent-skills",
+      "ai-agents",
+      "bank-statements",
+      "bookkeeping",
+      "claude-code",
+      "codex",
+      "cursor",
+      "data-extraction",
+      "document-extraction",
+      "hermes",
+      "invoice",
+      "invoice-data-extraction",
+      "invoice-extraction",
+      "invoices",
+      "ocr",
+      "openclaw",
+      "receipts",
+      "skills"
+    ],
+    "description": "Skills for AI agents that use Invoice Data Extraction: invoices, receipts, bank statements and other financial documents turned into structured rows and spreadsheets through its API.",
+    "path": "openclaw/invoicedataextraction-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/invoicedataextraction/skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1509139072",
+    "title": "melody-book",
+    "tool": "openclaw",
+    "tags": [
+      "melody",
+      "midi",
+      "openclaw",
+      "openclaw-skill"
+    ],
+    "description": "An OpenClaw skill that gives an agent a reference book for writing melodies",
+    "path": "openclaw/sihyeonjeon-melody-book/",
+    "type": "repo",
+    "repoUrl": "https://github.com/SihyeonJeon/melody-book",
+    "source": "github-discovery"
   }
 ]
