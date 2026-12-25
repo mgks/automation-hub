@@ -81719,5 +81719,198 @@
     "type": "repo",
     "repoUrl": "https://github.com/luluhsiao99/n8n-workflow-audit",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1510943366",
+    "title": "n8n-nodes-ainestra",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "ainestra",
+      "llm-gateway",
+      "multimodal-ai",
+      "n8n",
+      "n8n-nodes",
+      "n8n-templates",
+      "n8n-workflow"
+    ],
+    "description": "n8n community node and 5 zero-install workflow JSON templates for multi-model Chat failover, batch Image generation, async Video quote/poll & live public pricing via Ainestra Cloud",
+    "path": "n8n/athrunchen-n8n-nodes-ainestra/",
+    "type": "repo",
+    "repoUrl": "https://github.com/AthrunChen/n8n-nodes-ainestra",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1510802399",
+    "title": "inbound-lead-desk-free",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Free MIT-licensed n8n workflows and Google Sheets templates for inbound lead capture, scoring, and SLA tracking (Inbound Lead Desk Free).",
+    "path": "n8n/a6304212002-inbound-lead-desk-free/",
+    "type": "repo",
+    "repoUrl": "https://github.com/a6304212002/inbound-lead-desk-free",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1488165088",
+    "title": "n8n-nodes-minimax-h4",
+    "tool": "n8n",
+    "tags": [
+      "ai-video",
+      "ai-video-generation",
+      "ai-video-generator",
+      "beatapi",
+      "hailuo-4",
+      "hailuo-ai",
+      "hailuo-video",
+      "image-to-video",
+      "minimax-api",
+      "minimax-h3",
+      "minimax-h4",
+      "minimax-h4-api",
+      "n8n",
+      "n8n-community-node",
+      "n8n-community-node-package",
+      "n8n-nodes",
+      "reference-to-video",
+      "text-to-video",
+      "video-api",
+      "workflow-automation"
+    ],
+    "description": "MiniMax H4 API preview with n8n workflows. Run MiniMax H3 examples today and keep a baseline for future comparisons.",
+    "path": "n8n/beatapi-n8n-nodes-minimax-h4/",
+    "type": "repo",
+    "repoUrl": "https://github.com/BeatAPI/n8n-nodes-minimax-h4",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1505976728",
+    "title": "govfiling-mcp-client",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "eu-ted",
+      "federal-register",
+      "mcp",
+      "openfda",
+      "sec-edgar",
+      "usaspending",
+      "x402"
+    ],
+    "description": "Zero-dependency MCP stdio bridge, CLI & n8n workflow for GovFiling x402 (Public-Domain SEC EDGAR, USAspending, Federal Register, openFDA, EU TED & B2B Vendor Diligence)",
+    "path": "n8n/jimmyhype-govfiling-mcp-client/",
+    "type": "repo",
+    "repoUrl": "https://github.com/jimmyhype/govfiling-mcp-client",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1505860584",
+    "title": "polyoracle-watch-alerts",
+    "tool": "n8n",
+    "tags": [
+      "discord-webhook",
+      "n8n",
+      "optimistic-oracle",
+      "polygon",
+      "polymarket",
+      "prediction-markets",
+      "uma",
+      "whale-tracker"
+    ],
+    "description": "Open-source 2026 Polygon UMA ManagedOptimisticOracleV2 decoder, Polymarket ExchangeV3 contract reference, RSS/JSON poller, and n8n Discord/Slack alert workflows.",
+    "path": "n8n/jimmyhype-polyoracle-watch-alerts/",
+    "type": "repo",
+    "repoUrl": "https://github.com/jimmyhype/polyoracle-watch-alerts",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1510933260",
+    "title": "it-automation-toolkit",
+    "tool": "n8n",
+    "tags": [],
+    "description": "IT automation toolkit: PowerShell, Bash and Python scripts for onboarding, software inventory and health checks, with an n8n alerting workflow",
+    "path": "n8n/useeph-it-automation-toolkit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/useeph/it-automation-toolkit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1500266503",
+    "title": "n8n-clay-cold-email-domain-cleaner",
+    "tool": "n8n",
+    "tags": [
+      "clay",
+      "cold-email",
+      "dmarc",
+      "email-deliverability",
+      "mailtrust",
+      "n8n",
+      "spf"
+    ],
+    "description": "MIT starter pack: n8n workflows, Clay HTTP API recipe & Python CSV cleaner to filter Proofpoint/Mimecast SEGs and RDAP burner domains via MailTrust.",
+    "path": "n8n/dovafy-labs-n8n-clay-cold-email-domain-cleaner/",
+    "type": "repo",
+    "repoUrl": "https://github.com/dovafy-labs/n8n-clay-cold-email-domain-cleaner",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1510357658",
+    "title": "n8n-ai-lead-workflows",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "google-sheets",
+      "lead-generation",
+      "n8n",
+      "n8n-workflows",
+      "openai",
+      "slack",
+      "workflow-automation",
+      "workflow-templates"
+    ],
+    "description": "3 import-ready MIT n8n AI workflow templates (lead enrichment, support ticket triage, RSS daily digest) with safe JSON parsing and zero hardcoded credentials.",
+    "path": "n8n/riwshss-n8n-ai-lead-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/riwshss/n8n-ai-lead-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1510927435",
+    "title": "apify-casa-it-scraper-n8n-make-templates",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "casa-it",
+      "casa-it-scraper",
+      "italy-real-estate",
+      "make-com",
+      "mit-license",
+      "n8n",
+      "n8n-workflow",
+      "real-estate",
+      "workflow-automation"
+    ],
+    "description": "Ready-to-import n8n workflows and Make.com blueprints for Casa.it Scraper (Italy Real Estate) on Apify, with curl/Node/Python quickstarts and live sample output",
+    "path": "n8n/benthepythondev00-apify-casa-it-scraper-n8n-make-templates/",
+    "type": "repo",
+    "repoUrl": "https://github.com/benthepythondev00/apify-casa-it-scraper-n8n-make-templates",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1510924035",
+    "title": "ai-automation-portfolio",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "n8n",
+      "ollama",
+      "python",
+      "youtube-api"
+    ],
+    "description": "AI & workflow automation portfolio: n8n, Python + local Ollama, and YouTube Data API case studies.",
+    "path": "n8n/netxak-ai-automation-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/NetXak/ai-automation-portfolio",
+    "source": "github-discovery"
   }
 ]
