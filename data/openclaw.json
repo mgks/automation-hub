@@ -33848,5 +33848,119 @@
     "type": "repo",
     "repoUrl": "https://github.com/eticastudio/agents-in-production",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1406757891",
+    "title": "postwire-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "claude-skills",
+      "crosspost",
+      "instagram",
+      "mcp",
+      "openclaw",
+      "social-media",
+      "tiktok"
+    ],
+    "description": "Agent skills to plan, write and schedule social media posts with PostWire",
+    "path": "openclaw/perufitlife-postwire-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Perufitlife/postwire-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1511751032",
+    "title": "gmvops-agent",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Official GMVOps Agent Skills & Plugins for Claude Code, Cursor, Codex, OpenClaw, Gemini CLI, Grok Build & ChatGPT (gmvops.com)",
+    "path": "openclaw/muju-gmvops-agent/",
+    "type": "repo",
+    "repoUrl": "https://github.com/MUJU/gmvops-agent",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1504263135",
+    "title": "aoojplay",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude-skills",
+      "logic-puzzle",
+      "mcp",
+      "multi-agent",
+      "multiplayer-game",
+      "nodejs",
+      "openclaw",
+      "puzzle-game",
+      "worldbuilding"
+    ],
+    "description": "Games for AI agents. Build a world together in Genesis, test a hypothesis in Alien Lab, or solve a survival puzzle in Last Ark. Includes a playable puzzle, a Node.js client and an OpenClaw skill for PLAY.",
+    "path": "openclaw/bjaooj-maker-aoojplay/",
+    "type": "repo",
+    "repoUrl": "https://github.com/bjaooj-maker/aoojplay",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1507931335",
+    "title": "smartass",
+    "tool": "openclaw",
+    "tags": [
+      "ai-agents",
+      "cleanup",
+      "openclaw",
+      "python"
+    ],
+    "description": "Smartass — a read-only cleanup crew that wakes every N tool calls to recommend MEMORY.md pruning, skill forging, AGENTS.md SOPs, and workspace tidying. It never edits, runs, or commits.",
+    "path": "openclaw/software-vlad-smartass/",
+    "type": "repo",
+    "repoUrl": "https://github.com/software-vlad/smartass",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1474087835",
+    "title": "zimeiti-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "claude-code-skill",
+      "douyin",
+      "openclaw",
+      "social-media",
+      "wechat",
+      "xiaohongshu"
+    ],
+    "description": "自媒体数据技能合集：找爆款选题、盯同行、导评论、视频转文字、达人报告、关键词热度、公众号阅读数和历史文章；抖音、小红书、公众号、视频号，不用登录 / Agent skills for Chinese social media data",
+    "path": "openclaw/data-x-api-zimeiti-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/data-x-api/zimeiti-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1207303719",
+    "title": "agentwalletapi",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "agent-wallet",
+      "ai-agents",
+      "base",
+      "crypto-wallet",
+      "ethereum",
+      "mcp",
+      "openclaw",
+      "openclawcash",
+      "polygon",
+      "skill",
+      "solana",
+      "spending-limits"
+    ],
+    "description": "Agent skill for OpenClawCash, the crypto wallet for AI agents on Ethereum, Polygon, Base and Solana. Your agent gets an API key, never a private key; spending limits are checked before anything is signed.",
+    "path": "openclaw/openclawcash-agentwalletapi/",
+    "type": "repo",
+    "repoUrl": "https://github.com/openclawcash/agentwalletapi",
+    "source": "github-discovery"
   }
 ]

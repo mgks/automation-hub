@@ -81912,5 +81912,158 @@
     "type": "repo",
     "repoUrl": "https://github.com/NetXak/ai-automation-portfolio",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1512110586",
+    "title": "content-creation-n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Web form untuk workflow content creation di n8n",
+    "path": "n8n/yoppp11-content-creation-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/yoppp11/content-creation-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1504994957",
+    "title": "luochenhe2026-boop",
+    "tool": "n8n",
+    "tags": [],
+    "description": "JHMUA-SRAS 2026 Silver Award | AI Workflow Automation (n8n/Dify/Python), RAG Optimization, QA & Edge AI Portfolio",
+    "path": "n8n/luochenhe2026-boop-luochenhe2026-boop/",
+    "type": "repo",
+    "repoUrl": "https://github.com/luochenhe2026-boop/luochenhe2026-boop",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1512102289",
+    "title": "klaviyo-bounce-monitor",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "email-marketing",
+      "klaviyo",
+      "monitoring",
+      "n8n",
+      "slack"
+    ],
+    "description": "Monitor Klaviyo campaign bounce rates and alert to Slack: an n8n workflow plus a Python monitor, with a mock Klaviyo API for credential-free demos.",
+    "path": "n8n/boheastill-klaviyo-bounce-monitor/",
+    "type": "repo",
+    "repoUrl": "https://github.com/boheastill/klaviyo-bounce-monitor",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1486750739",
+    "title": "docforge-ai-workflows",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "excel",
+      "n8n",
+      "offline",
+      "procurement",
+      "supplier-quotes"
+    ],
+    "description": "Offline supplier quote checker and n8n workflows for catching line-total errors, comparing quote versions, and exporting review workbooks.",
+    "path": "n8n/melos186-docforge-ai-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Melos186/docforge-ai-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1512099990",
+    "title": "n8n-workflow-auditor-lite",
+    "tool": "n8n",
+    "tags": [
+      "devops",
+      "n8n",
+      "python",
+      "security-audit",
+      "static-analysis",
+      "workflow-automation"
+    ],
+    "description": "Static security, idempotency, and reliability auditor CLI for exported n8n workflow JSON files.",
+    "path": "n8n/synccraftai-n8n-workflow-auditor-lite/",
+    "type": "repo",
+    "repoUrl": "https://github.com/synccraftai/n8n-workflow-auditor-lite",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1494756730",
+    "title": "n8n-suprsonic-workflows",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "automation",
+      "n8n",
+      "n8n-templates",
+      "n8n-workflows",
+      "suprsonic",
+      "video-subtitles",
+      "web-scraping"
+    ],
+    "description": "4 importable n8n JSON workflow templates for AI agents, Google Maps lead enrichment, SERP monitoring, and voice-AI lookup on one Suprsonic API key.",
+    "path": "n8n/founden-bot-n8n-suprsonic-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/founden-bot/n8n-suprsonic-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1497181730",
+    "title": "n8n-nodes-onefeedapi",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "developer-tools",
+      "douyin",
+      "market-research",
+      "n8n",
+      "n8n-community-node",
+      "n8n-nodes",
+      "n8n-workflow",
+      "onefeedapi",
+      "social-media",
+      "social-media-api",
+      "workflow"
+    ],
+    "description": "n8n 社媒查询社区节点 | Community node for social data workflows · OneFeedAPI",
+    "path": "n8n/onefeedapi-n8n-nodes-onefeedapi/",
+    "type": "repo",
+    "repoUrl": "https://github.com/onefeedapi/n8n-nodes-onefeedapi",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1511404491",
+    "title": "My-n8n-AI-Projects",
+    "tool": "n8n",
+    "tags": [],
+    "description": "My AI, Automation and Agentic AI Workflow Projects",
+    "path": "n8n/santhiya-tech-my-n8n-ai-projects/",
+    "type": "repo",
+    "repoUrl": "https://github.com/santhiya-tech/My-n8n-AI-Projects",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1511894291",
+    "title": "n8n-nodes-posttu",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Official Posttu nodes for n8n. Manage social posts, read your inbox and trigger workflows on workspace events.",
+    "path": "n8n/posttu-n8n-nodes-posttu/",
+    "type": "repo",
+    "repoUrl": "https://github.com/posttu/n8n-nodes-posttu",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1511916290",
+    "title": "roomcove",
+    "tool": "n8n",
+    "tags": [],
+    "description": "RoomCove hackathon project: room redesign app with n8n image and brief workflows",
+    "path": "n8n/smartplugins-roomcove/",
+    "type": "repo",
+    "repoUrl": "https://github.com/SmartPlugins/roomcove",
+    "source": "github-discovery"
   }
 ]
