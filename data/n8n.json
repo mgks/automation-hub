@@ -82065,5 +82065,173 @@
     "type": "repo",
     "repoUrl": "https://github.com/SmartPlugins/roomcove",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1514625743",
+    "title": "dryad-datasets-scraper-n8n-workflow",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "doi",
+      "dryad",
+      "dryad-datasets",
+      "github-actions",
+      "google-sheets",
+      "n8n",
+      "n8n-template",
+      "n8n-workflow",
+      "open-science",
+      "research-data",
+      "slack",
+      "workflow-automation"
+    ],
+    "description": "Importable n8n workflow and GitHub Action for the Dryad Datasets Scraper Apify Actor: Dryad research dataset watch with modifiedSince window, DOI snapshot diffing, keyword, author and affiliation filters, Slack digest and Google Sheets",
+    "path": "n8n/benthepythondev00-dryad-datasets-scraper-n8n-workflow/",
+    "type": "repo",
+    "repoUrl": "https://github.com/benthepythondev00/dryad-datasets-scraper-n8n-workflow",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1514625475",
+    "title": "ad-library-competitor-tracker",
+    "tool": "n8n",
+    "tags": [
+      "ad-library",
+      "apify",
+      "competitor-analysis",
+      "google-ads",
+      "marketing-automation",
+      "mcp",
+      "n8n",
+      "python"
+    ],
+    "description": "Track competitor ads across Google Ads Transparency Center, Bing & Snapchat with Python CLI, n8n workflow & MCP config (Apify)",
+    "path": "n8n/zapparelo-ad-library-competitor-tracker/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Zapparelo/ad-library-competitor-tracker",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1514621668",
+    "title": "wix-app-market-scraper-n8n-workflow",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "google-sheets",
+      "marketplace-monitor",
+      "n8n",
+      "n8n-template",
+      "n8n-workflow",
+      "slack",
+      "web-scraping",
+      "wix",
+      "wix-app-market",
+      "workflow-automation"
+    ],
+    "description": "Importable n8n workflow for the Wix App Market Scraper Apify Actor: daily app watch with snapshot change detection, Slack digest and Google Sheets rows",
+    "path": "n8n/benthepythondev00-wix-app-market-scraper-n8n-workflow/",
+    "type": "repo",
+    "repoUrl": "https://github.com/benthepythondev00/wix-app-market-scraper-n8n-workflow",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1514594961",
+    "title": "n8n-Production-Workflow-Engineer",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Design, build, debug, audit, and optimize production-ready n8n workflows with an AI engineering assistant. Get practical guidance on workflow architecture, node configuration, API integrations, error handling, security, automation costs, and reliability. Includes evidence-based debugging, production-readiness reviews, and testing strategies.",
+    "path": "n8n/nikhilesh-attal-n8n-production-workflow-engineer/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Nikhilesh-Attal/n8n-Production-Workflow-Engineer",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1514609079",
+    "title": "n8n-guardrails-audit",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow guardrails audit — US$19 pilot",
+    "path": "n8n/ayeh-muse-n8n-guardrails-audit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/ayeh-muse/n8n-guardrails-audit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1513187401",
+    "title": "factratio-apify-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Free n8n workflows, Make guides, and MCP configs for factratio Apify Actors (Wayback, PageSpeed/GEO, ATS Jobs, Tenders, Image Optimizer)",
+    "path": "n8n/factratio-factratio-apify-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/factratio/factratio-apify-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1514600952",
+    "title": "software-seat-audit",
+    "tool": "n8n",
+    "tags": [],
+    "description": "n8n workflow that finds paid software seats nobody uses, every Monday",
+    "path": "n8n/shivaniwac-software-seat-audit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/shivaniwac/software-seat-audit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1511968761",
+    "title": "apify-b2b-mcp-n8n-starters",
+    "tool": "n8n",
+    "tags": [
+      "academic-research",
+      "apify-actor",
+      "b2b-data",
+      "bodacc",
+      "eu-ted",
+      "eu-tenders",
+      "literature-review",
+      "make",
+      "mcp-server",
+      "n8n-templates",
+      "n8n-workflow",
+      "procurement",
+      "sec-edgar",
+      "sec-form-d"
+    ],
+    "description": "n8n workflows, Make payloads, MCP configs and Python/Node.js scripts for Apify Actors covering EU and UK tenders, SEC Form D, French BODACC events and academic papers.",
+    "path": "n8n/hakuitachi-apify-b2b-mcp-n8n-starters/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hakuitachi/apify-b2b-mcp-n8n-starters",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1513834468",
+    "title": "n8n-workflows-newkwlab",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Importable n8n workflows: EmailCheck validation, YouTube citations, Shopify price/stock watch. Tools by newkwlab.com",
+    "path": "n8n/binbin7418-dotcom-n8n-workflows-newkwlab/",
+    "type": "repo",
+    "repoUrl": "https://github.com/binbin7418-dotcom/n8n-workflows-newkwlab",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1363482682",
+    "title": "automation-portfolio",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "data-validation",
+      "gemini",
+      "google-sheets",
+      "llm",
+      "n8n",
+      "workflow-automation"
+    ],
+    "description": "n8n workflow that triages job postings: fetch, LLM field extraction, validation, Google Sheets append, with failure routing on every node.",
+    "path": "n8n/derpynewb-automation-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/DerpyNewb/automation-portfolio",
+    "source": "github-discovery"
   }
 ]
