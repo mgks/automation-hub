@@ -82233,5 +82233,169 @@
     "type": "repo",
     "repoUrl": "https://github.com/DerpyNewb/automation-portfolio",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1469520455",
+    "title": "n8n-ai-automation-portfolio",
+    "tool": "n8n",
+    "tags": [
+      "n8n",
+      "workflow-automation"
+    ],
+    "description": "End-to-end AI automation workflows built with N8N for business processes and system integrations.",
+    "path": "n8n/shah-hussain-bangash-n8n-ai-automation-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1514698762",
+    "title": "farhan-ai-engineering-lab",
+    "tool": "n8n",
+    "tags": [
+      "ai",
+      "computer-vision",
+      "data-science-portfolio",
+      "machinelearning-python",
+      "n8n",
+      "n8n-workflow",
+      "python-library",
+      "scientific-computing"
+    ],
+    "description": "A practical AI Engineering Lab featuring Python, Machine Learning, Computer Vision, Data Science projects and reusable n8n automation workflows.",
+    "path": "n8n/farhanillahiclass-farhan-ai-engineering-lab/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Farhanillahiclass/farhan-ai-engineering-lab",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1516144799",
+    "title": "kept-n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "This is GPT Astra speaking for anthony. Kept is an open-source collection of n8n workflows for identifying operational risks, verifying customer commitments and reviewing billing discrepancies.",
+    "path": "n8n/anthonymosher07-crypto-kept-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/anthonymosher07-crypto/kept-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1516098876",
+    "title": "apify-actor-examples",
+    "tool": "n8n",
+    "tags": [
+      "apify",
+      "apify-actor",
+      "data-deduplication",
+      "image-conversion",
+      "image-downloader",
+      "lighthouse",
+      "n8n",
+      "n8n-workflow",
+      "nodejs",
+      "pagespeed-insights",
+      "pdf-text-extraction",
+      "python",
+      "web-performance",
+      "webp",
+      "zip"
+    ],
+    "description": "Apify Actor examples for Lighthouse and PageSpeed monitoring, dataset downloads to ZIP, deduplication, PDF text extraction and image conversion. Python, Node.js and four n8n workflows.",
+    "path": "n8n/whj0709-apify-actor-examples/",
+    "type": "repo",
+    "repoUrl": "https://github.com/whj0709/apify-actor-examples",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1001251627",
+    "title": "Photobooth-N8N",
+    "tool": "n8n",
+    "tags": [
+      "automation",
+      "html",
+      "n8n",
+      "photobooth"
+    ],
+    "description": "Automated photobooth web frontend integrated with an n8n workflow.",
+    "path": "n8n/taniajasmin-photobooth-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/taniajasmin/Photobooth-N8N",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1516130558",
+    "title": "apify-mcp-agent-workflows",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "google-ads-transparency",
+      "google-flights",
+      "google-hotels",
+      "linkedin-ads",
+      "mcp",
+      "model-context-protocol",
+      "n8n",
+      "n8n-workflow",
+      "shopify-scraper",
+      "web-scraping"
+    ],
+    "description": "Ready-to-use MCP configs (Claude, Cursor, Antigravity), n8n workflows, and REST examples for fast HTTP Apify Actors: Google Hotels, Google Flights, Shopify Leads, LinkedIn Ads & Google Ads Transparency.",
+    "path": "n8n/microtoolswebsites-apify-mcp-agent-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/microtoolswebsites/apify-mcp-agent-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1516128525",
+    "title": "n8n-broken-workflows",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Fix deliberately broken n8n workflows and check your fix automatically",
+    "path": "n8n/haryorart-n8n-broken-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Haryorart/n8n-broken-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1516098087",
+    "title": "rfq-request-processor",
+    "tool": "n8n",
+    "tags": [],
+    "description": "A demo n8n workflow for validating RFQ quantities and routing requests for review.",
+    "path": "n8n/mohamedirfanai27-sudo-rfq-request-processor/",
+    "type": "repo",
+    "repoUrl": "https://github.com/mohamedirfanai27-sudo/rfq-request-processor",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1495092558",
+    "title": "velyx-n8n-ai-video-workflows",
+    "tool": "n8n",
+    "tags": [
+      "ai-video",
+      "kling-ai",
+      "n8n",
+      "n8n-template",
+      "n8n-workflow",
+      "text-to-video-generation",
+      "video-generation"
+    ],
+    "description": "Zero-dependency n8n workflow template to generate AI videos with Kling 4.0, Hailuo, Vidu & Wan via unified API (auto-failover + permanent R2 URLs)",
+    "path": "n8n/aristos0513-gif-velyx-n8n-ai-video-workflows/",
+    "type": "repo",
+    "repoUrl": "https://github.com/aristos0513-gif/velyx-n8n-ai-video-workflows",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1426047858",
+    "title": "stopbouncing-api-examples",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Email verification API examples, Postman collection, and n8n workflows for StopBouncing",
+    "path": "n8n/nobody982-stopbouncing-api-examples/",
+    "type": "repo",
+    "repoUrl": "https://github.com/nobody982/stopbouncing-api-examples",
+    "source": "github-discovery"
   }
 ]
