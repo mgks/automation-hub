@@ -82397,5 +82397,173 @@
     "type": "repo",
     "repoUrl": "https://github.com/nobody982/stopbouncing-api-examples",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517596002",
+    "title": "AI-Cover-Letter-Maker",
+    "tool": "n8n",
+    "tags": [],
+    "description": "🚀 AI Cover Letter Maker | n8n Automation Workflow Enter your details and job description, and let AI generate a professional, job-specific cover letter instantly. Built to save time and improve job applications",
+    "path": "n8n/sadiarajpoot614-sketch-ai-cover-letter-maker/",
+    "type": "repo",
+    "repoUrl": "https://github.com/sadiarajpoot614-sketch/AI-Cover-Letter-Maker",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517514354",
+    "title": "workflowbench-n8n-toolkit",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "cost-calculator",
+      "n8n",
+      "n8n-workflows",
+      "no-code",
+      "self-hosted",
+      "workflow-automation",
+      "zapier-alternative"
+    ],
+    "description": "Audited 2026 pricing dataset across 8 automation platforms (Zapier, Make, n8n, Latenode, Pabbly, Activepieces, Gumloop, Lindy) + tested n8n v3.7.6 free JSON workflow",
+    "path": "n8n/elihong0620-workflowbench-n8n-toolkit/",
+    "type": "repo",
+    "repoUrl": "https://github.com/EliHong0620/workflowbench-n8n-toolkit",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517447290",
+    "title": "n8n-automation-portfolio",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Practical n8n workflow automation projects",
+    "path": "n8n/trunghieubp90-sys-n8n-automation-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/trunghieubp90-sys/n8n-automation-portfolio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1305520302",
+    "title": "awtrix-sg-weather",
+    "tool": "n8n",
+    "tags": [
+      "awtrix",
+      "awtrix-ng",
+      "data-gov-sg",
+      "esp32",
+      "home-automation",
+      "iot",
+      "n8n",
+      "n8n-workflow",
+      "singapore",
+      "ulanzi",
+      "ulanzi-pixel-clock",
+      "weather"
+    ],
+    "description": "n8n workflow that pushes live NEA/data.gov.sg weather, AQI, and moon-phase data to a Ulanzi Pixel Clock (AWTRIX NG) for Singapore locations.",
+    "path": "n8n/aashishvanand-awtrix-sg-weather/",
+    "type": "repo",
+    "repoUrl": "https://github.com/aashishvanand/awtrix-sg-weather",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1502771603",
+    "title": "My-Portfolio",
+    "tool": "n8n",
+    "tags": [
+      "ai-automation",
+      "csp",
+      "css3",
+      "express",
+      "full-stack-developer",
+      "google-gemini",
+      "html5",
+      "javascript",
+      "mongodb",
+      "n8n",
+      "nodejs",
+      "portfolio",
+      "rate-limiting",
+      "react",
+      "resend-api",
+      "security",
+      "serverless",
+      "vercel",
+      "web-developer",
+      "xss-protection"
+    ],
+    "description": "Security-hardened Full-Stack Portfolio with AI Automation showcase (n8n + Gemini workflows), serverless contact API, CSP, and resume.",
+    "path": "n8n/hafizasadullahkhan-dev-my-portfolio/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hafizasadullahkhan-dev/My-Portfolio",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517560673",
+    "title": "n8n-nodes-magi-2-5",
+    "tool": "n8n",
+    "tags": [
+      "ai-video-automation",
+      "brioi",
+      "magi-2-5",
+      "n8n",
+      "n8n-nodes",
+      "sand-ai",
+      "video-generation"
+    ],
+    "description": "MIT-licensed n8n community node & turnkey sheet-to-video batch workflows for Sand AI MAGI-2.5 (1080p native audio, 70 refs, non-stacking 1.6x billing).",
+    "path": "n8n/brioi-ai-n8n-nodes-magi-2-5/",
+    "type": "repo",
+    "repoUrl": "https://github.com/brioi-ai/n8n-nodes-magi-2-5",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517208147",
+    "title": "buzz61-labs-domain-security-action",
+    "tool": "n8n",
+    "tags": [],
+    "description": "GitHub Action, n8n workflow template & examples for Buzz61 Labs Domain Security, Brand Watcher & Feed Monitor APIs (RapidAPI + Apify)",
+    "path": "n8n/andregibranps-buzz61-labs-domain-security-action/",
+    "type": "repo",
+    "repoUrl": "https://github.com/andregibranps/buzz61-labs-domain-security-action",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517548470",
+    "title": "n8n-workflows-fa",
+    "tool": "n8n",
+    "tags": [
+      "ai-agent",
+      "automation",
+      "n8n",
+      "n8n-workflows",
+      "persian",
+      "rag"
+    ],
+    "description": "۲۹ ورک‌فلوی آموزشی n8n به فارسی: ربات، AI Agent، رصد و RAG | 29 n8n teaching workflows with Persian guides",
+    "path": "n8n/soheiltehranipour-n8n-workflows-fa/",
+    "type": "repo",
+    "repoUrl": "https://github.com/soheiltehranipour/n8n-workflows-fa",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517545956",
+    "title": "n8n-sales-system-demo",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Demo: seven linked n8n workflows with AI lead scoring, human approval and follow-up (test data)",
+    "path": "n8n/kushalrajanwal-pinaxiz-n8n-sales-system-demo/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Kushalrajanwal-pinaxiz/n8n-sales-system-demo",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517546213",
+    "title": "ai-voice-receptionist-demo",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Unfinished demo: booking rules and n8n workflow for an AI voice receptionist",
+    "path": "n8n/kushalrajanwal-pinaxiz-ai-voice-receptionist-demo/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Kushalrajanwal-pinaxiz/ai-voice-receptionist-demo",
+    "source": "github-discovery"
   }
 ]
