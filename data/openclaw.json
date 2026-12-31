@@ -34375,5 +34375,55 @@
     "type": "repo",
     "repoUrl": "https://github.com/Presscart/presscart-aeo",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1508682047",
+    "title": "openclaw-device-lab",
+    "tool": "openclaw",
+    "tags": [
+      "completetech",
+      "python",
+      "workspace"
+    ],
+    "description": "Test and tune bounded local inference in disposable Linux workers, using an OpenClaw skill with replayable logs.",
+    "path": "openclaw/completetech-agent-tools-openclaw-device-lab/",
+    "type": "repo",
+    "repoUrl": "https://github.com/CompleteTech-Agent-Tools/openclaw-device-lab",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1518979350",
+    "title": "gaibi-deai-skill",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skill",
+      "chinese",
+      "claude-code",
+      "clawhub",
+      "de-ai",
+      "gaibi",
+      "humanizer",
+      "openclaw",
+      "skillhub",
+      "webnovel",
+      "wechat",
+      "workbuddy"
+    ],
+    "description": "改笔（Gaibi）中文网文/公众号/视频口播双模保真去AI味 Agent Skill v2.0｜免Key即享本地扫描与原创四锁三镜去味法，绑定个人API Key直连云端专训精修与红绿对照台（适配 WorkBuddy / SkillHub / ClawHub / Claude Code / Cursor / oh-story）",
+    "path": "openclaw/soiyu-gaibi-deai-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/soiyu/gaibi-deai-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1162256950",
+    "title": "clawtree",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "🌳 Talent tree + knowledge graph for OpenClaw skills — audit, gap analysis, semantic search, evolve",
+    "path": "openclaw/gzeu-clawtree/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Gzeu/clawtree",
+    "source": "github-discovery"
   }
 ]
