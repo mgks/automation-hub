@@ -82746,5 +82746,135 @@
     "type": "repo",
     "repoUrl": "https://github.com/he-tai/b2b-outbound-mcp-workflows",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1512237728",
+    "title": "AI-Powered-Business-Operations-Assistant",
+    "tool": "n8n",
+    "tags": [],
+    "description": "An AI-powered business operations assistant built with n8n, Google Gemini, and workflow automation for managing business orders.",
+    "path": "n8n/belioautomation-ai-powered-business-operations-assistant/",
+    "type": "repo",
+    "repoUrl": "https://github.com/belioautomation/AI-Powered-Business-Operations-Assistant",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1253010040",
+    "title": "Whatsapp-Agent-Workflow--n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "A practice WhatsApp AI agent workflow built using n8n automation. This project focuses on creating an automated WhatsApp chatbot with message handling, AI responses, workflow integrations, and API connections for learning and experimentation purposes.",
+    "path": "n8n/belioautomation-whatsapp-agent-workflow--n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/belioautomation/Whatsapp-Agent-Workflow--n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1519556195",
+    "title": "knowledge-ai-exact-citation-n8n",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "n8n",
+      "rag",
+      "rag-evaluation"
+    ],
+    "description": "Knowledge.AI — importable n8n workflow for deterministic RAG quotation auditing and editorial review with Apify Exact Citation.",
+    "path": "n8n/lucasnaca-knowledge-ai-exact-citation-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/lucasnaca/knowledge-ai-exact-citation-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1520187865",
+    "title": "gcc-einvoice-validator-mcp",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Public MIT companion assets, n8n preflight workflow JSON, batch CSV recipe, and Official MCP Registry server.json for GCC E-Invoice Validator (UAE PINT-AE v1.0.5 & KSA ZATCA 3.4.9)",
+    "path": "n8n/hassanaleem0-gcc-einvoice-validator-mcp/",
+    "type": "repo",
+    "repoUrl": "https://github.com/hassanaleem0/gcc-einvoice-validator-mcp",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1520161599",
+    "title": "flowsmith",
+    "tool": "n8n",
+    "tags": [],
+    "description": "🔧 AI agent skill that turns plain-English prompts into saved n8n workflows — boots the server, builds the JSON, tells you which API keys to fill in. Works in OpenCode, Claude Code, Codex, Cursor ✨",
+    "path": "n8n/preetgori09-lang-flowsmith/",
+    "type": "repo",
+    "repoUrl": "https://github.com/preetgori09-lang/flowsmith",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1285115857",
+    "title": "wayan-phantom",
+    "tool": "n8n",
+    "tags": [
+      "ai",
+      "automation",
+      "personal-portfolio",
+      "portfolio"
+    ],
+    "description": "AI Automation Specialist for founders in Bali (GMT+8). n8n Verified Creator building lead-to-CRM, meeting follow-up, and reporting workflows with n8n, Make, Zapier, and AI agents.",
+    "path": "n8n/wayphantomme-wayan-phantom/",
+    "type": "repo",
+    "repoUrl": "https://github.com/wayphantomme/wayan-phantom",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503984309",
+    "title": "n8n-ai-automation-architectures",
+    "tool": "n8n",
+    "tags": [
+      "ai-agents",
+      "ai-automation",
+      "anthropic",
+      "hubspot",
+      "n8n",
+      "openai",
+      "whatsapp",
+      "workflow-automation"
+    ],
+    "description": "Self-initiated n8n v2.50 AI workflow automation reference architectures (LeadFlow AI, ClinicDesk AI, ClipForge AI) verified in a local REST API sandbox.",
+    "path": "n8n/reyclz-n8n-ai-automation-architectures/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Reyclz/n8n-ai-automation-architectures",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1503971324",
+    "title": "international-digital-n8n-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "International Advertising Agency — Agency OS: n8n automation workflows, agent blueprint and go-live runbooks",
+    "path": "n8n/internationalgroupads-coder-international-digital-n8n-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/internationalgroupads-coder/international-digital-n8n-automation",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1520147330",
+    "title": "ai-outbound-calling-n8n",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Automated AI outbound calling workflow built with n8n, Google Sheets, and ElevenLabs Conversational AI.",
+    "path": "n8n/rajeshkandari-ai-outbound-calling-n8n/",
+    "type": "repo",
+    "repoUrl": "https://github.com/rajeshkandari/ai-outbound-calling-n8n",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1520141018",
+    "title": "n8n-linkedin-ai-automation",
+    "tool": "n8n",
+    "tags": [],
+    "description": "Free self-hosted n8n workflows to turn raw thoughts or Telegram voice notes into human-sounding LinkedIn posts with Gemini AI & 1-click human approval.",
+    "path": "n8n/soap171-n8n-linkedin-ai-automation/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Soap171/n8n-linkedin-ai-automation",
+    "source": "github-discovery"
   }
 ]

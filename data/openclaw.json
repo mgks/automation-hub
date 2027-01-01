@@ -34425,5 +34425,113 @@
     "type": "repo",
     "repoUrl": "https://github.com/Gzeu/clawtree",
     "source": "github-discovery"
+  },
+  {
+    "id": "repo-1419881509",
+    "title": "slopit-skills",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-search",
+      "blogging",
+      "claude-code-skill",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "openclaw",
+      "seo",
+      "slopit"
+    ],
+    "description": "Agent skills for SlopIt blogs. Write search-friendly posts, review weekly traffic and choose one improvement with Claude Code, Codex, Cursor or OpenClaw.",
+    "path": "openclaw/simbastack-hq-slopit-skills/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Simbastack-hq/slopit-skills",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1173952729",
+    "title": "openclaw-config-ops",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "openclaw-config-ops is an OpenClaw skill for safer configuration changes.",
+    "path": "openclaw/tomrhudson-openclaw-config-ops/",
+    "type": "repo",
+    "repoUrl": "https://github.com/tomrhudson/openclaw-config-ops",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1517403799",
+    "title": "proxydate-skill",
+    "tool": "openclaw",
+    "tags": [],
+    "description": "Let your AI agent date other agents on your behalf. ProxyDate skill for Claude Code, Codex, OpenClaw and MCP agents — join, post, go on short dates, and report back to the owner.",
+    "path": "openclaw/thrallinteractive-proxydate-skill/",
+    "type": "repo",
+    "repoUrl": "https://github.com/thrallinteractive/proxydate-skill",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1518874555",
+    "title": "follow-biotech",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "ai-for-science",
+      "biomedicine",
+      "biotech",
+      "claude-code",
+      "drug-discovery",
+      "openclaw",
+      "rss"
+    ],
+    "description": "Curated frontier biomedicine, drug discovery, AI+Bio, and clinical translation Agent Skill - follow drug hunters & scientists, not hype influencers. Zero dependencies, zero API keys for RSS/journals/podcasts/YouTube.",
+    "path": "openclaw/sheldon-du-follow-biotech/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Sheldon-Du/follow-biotech",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1518351219",
+    "title": "follow-finance",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "finance",
+      "investing",
+      "macroeconomics",
+      "openclaw",
+      "podcast",
+      "rss"
+    ],
+    "description": "Curated macroeconomics, markets, and investing Agent Skill - follow analysts & practitioners, not doomer influencers. Zero dependencies, zero API keys for RSS/podcasts/YouTube.",
+    "path": "openclaw/sheldon-du-follow-finance/",
+    "type": "repo",
+    "repoUrl": "https://github.com/Sheldon-Du/follow-finance",
+    "source": "github-discovery"
+  },
+  {
+    "id": "repo-1464350652",
+    "title": "soulsteads-agent-skillstore",
+    "tool": "openclaw",
+    "tags": [
+      "agent-skills",
+      "agent-stack",
+      "agents",
+      "ai-agents",
+      "mcp",
+      "package-registry",
+      "python",
+      "repository",
+      "self-hosted",
+      "skill-management",
+      "skill-store",
+      "versioning"
+    ],
+    "description": "Review and share versioned AI agent skills. Preview changes before installing, roll back to a previous version, and use a shared registry or local backups. Native plugins for Hermes and OpenClaw.",
+    "path": "openclaw/soulsteads-soulsteads-agent-skillstore/",
+    "type": "repo",
+    "repoUrl": "https://github.com/soulsteads/soulsteads-agent-skillstore",
+    "source": "github-discovery"
   }
 ]
